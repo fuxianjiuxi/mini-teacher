@@ -4,9 +4,21 @@
 
 | 首字母 | 地图 | 主题数 | 学习点数 |
 | --- | --- | --- | --- |
-| P | [小学](primary.md) | 24 | 141 |
-| J | [初中](junior.md) | 37 | 266 |
-| H | [高中](senior.md) | 31 | 227 |
+| P | [小学](primary.md) | 25 | 145 |
+| J | [初中](junior.md) | 38 | 270 |
+| H | [高中](senior.md) | 32 | 231 |
+
+## 按编号查讲练
+
+每个编号都对应一个同名小节。先给第一问，讲评和换题等学生作答后再用。对照[来源记录](../curriculum/sources.md)和各文件中的适用范围，尤其留意旧教材与新教材差异。
+
+| 学科 | 讲练资料 |
+| --- | --- |
+| 数学 | [小学](mathematics/primary.md) · [初中](mathematics/junior.md) · [高中](mathematics/senior.md) · [圆](mathematics/circle.md) · [跨学段重点备课卡](mathematics/bridge.md) |
+| 语言 | [语文](humanities/chinese.md) · [英语](humanities/english.md) |
+| 科学 | [小学科学](science/ps.md) · [初中物理](science/jp.md) · [高中物理](science/hp.md) · [初中化学](science/jq.md) · [高中化学](science/hq.md) · [初中生物](science/jb.md) · [高中生物](science/hb.md) |
+| 人文与社会 | [历史](humanities/history.md) · [地理](humanities/geography.md) · [道德与法治、思想政治](humanities/civics.md) |
+| 信息科技与信息技术 | [纸上小实验](technology/labs.md) |
 
 ## 怎么决定下一步
 

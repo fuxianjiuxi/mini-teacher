@@ -1,19 +1,71 @@
 """离线检查公开教学包。运行 python -B tests/check.py。"""
 import json
 import re
+import sys
+from fractions import Fraction
+from hashlib import sha256
 from pathlib import Path
 from zipfile import ZipFile
 
 root = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(root / "tools"))
+import lesson
+
 files = {"SKILL.md", "README.md", "LICENSE", "agents/openai.yaml",
-         "platforms/universal.txt", "tests/check.py", "tests/scenarios.md"}
+         "platforms/universal.txt", "tests/check.py", "tests/scenarios.md",
+         "tools/lesson.py", "tools/library.html", "visualization/circle.html",
+         "curriculum/sources.md", "questions/circle.md"}
 for folder, names in {
     "references": "teaching assessment memory examination quality",
     "templates": "student progress mistakes",
     "knowledge": "primary junior senior dependencies",
+    "knowledge/mathematics": "primary junior senior circle bridge",
+    "knowledge/science": "ps jp jq jb hp hq hb",
+    "knowledge/humanities": "chinese english history geography civics",
+    "knowledge/technology": "labs",
     "platforms": "chatgpt claude codex deepseek"
 }.items():
     files.update(f"{folder}/{s}.md" for s in names.split())
+
+
+def packages():
+    pages = {f"mini-teacher/{n}": (root / n).read_bytes() for n in files
+             if n != "README.md" and not n.startswith(("tests/", "tools/"))}
+    return {"mini-teacher-v4.0.0.zip": pages,
+            "mini-library-v4.0.0.zip": {"mini-library.html": lesson.library(*lesson.catalog()).encode(),
+                                       "LICENSE": (root / "LICENSE").read_bytes()}}
+
+
+def check_lessons(edges):
+    db, refs = lesson.catalog()
+    assert db.keys() == edges.keys()
+    labels = ("知识编号 所属学科 教材版本及章节 课程标准要求 学习目标 前置知识 核心概念 通俗解释 "
+              "原理与推导 公式与定理 成立条件 生活实例 图形与可视化 基础例题 进阶例题 综合应用 "
+              "常见误区 错因分析 解题技巧 举一反三 后续知识 掌握标准 资料来源 核验状态").split()
+    for k, item in db.items():
+        assert item["question"].strip() and item["answer"].strip() and "## " not in item["answer"], k
+        assert "https://" in refs[item["file"]], k
+        assert set(item["before"]) == edges[k] and all(k in db[b]["after"] for b in edges[k])
+        if "card" in item:
+            card = item["card"]
+            assert list(card) == labels and all(card.values()) and card["知识编号"] == k, k
+            assert item["status"] == "已核对来源", k
+        else:
+            assert item["status"] == "待核验", k
+    assert sum("card" in row for row in db.values()) == 12
+    fixed = [row.strip("| ").split(" | ") for row in lesson.read("questions/circle.md").splitlines()
+             if row.startswith("| C0")]
+    answers = [f"{14//2} cm", f"{2*6}π dm", f"{(10//2)**2}π cm²", f"(4π + {2*4}) cm",
+               f"{(5+2)**2-5**2}π m²", f"({12**2} − {4*(12//4)**2}π) cm²",
+               f"{Fraction(6**2-4**2,4**2-2**2)} 倍"]
+    assert len(fixed) == len(answers)
+    for i, (row, answer) in enumerate(zip(fixed, answers), 1):
+        assert len(row) == 10 and all(row) and row[:2] == [f"C0{i}", f"D{i}"]
+        assert row[2] in db and row[6].startswith(answer+"，"), row
+        if i <= 3:
+            assert (db[row[2]]["question"], db[row[2]]["answer"]) == (row[3], row[6])
+    html = lesson.library(db, refs)
+    assert "/*CATALOG*/" not in html and "/*CIRCLE*/" not in html and html.count("</script>") == 1
 
 
 def check():
@@ -23,9 +75,14 @@ def check():
     if download in actual:
         actual.remove(download)
         assert (root / download).resolve().is_relative_to(root)
+        assert sha256((root / download).read_bytes()).hexdigest() == "6d4831fcfc2caac4ae89966a64e19776f2650cf5dab684e4a1993dbeefd11d5c"
+    for name, packaged in packages().items():
+        download = "downloads/" + name
+        if download not in actual:
+            continue
+        actual.remove(download)
+        assert (root / download).resolve().is_relative_to(root)
         with ZipFile(root / download) as z:
-            packaged = {f"mini-teacher/{n}": (root / n).read_bytes() for n in files
-                        if n != "README.md" and not n.startswith("tests/")}
             assert len(z.namelist()) == len(packaged) and set(z.namelist()) == packaged.keys()
             assert all(z.read(k) == data for k, data in packaged.items())
     assert actual == files, actual ^ files
@@ -49,7 +106,7 @@ def check():
                 cards.append(card)
     assert len(cards) == 2 and cards[0] == cards[1]
     edges, links = {}, {}
-    for stage, prefix, count in [("primary","P",141),("junior","J",266),("senior","H",227)]:
+    for stage, prefix, count in [("primary","P",145),("junior","J",270),("senior","H",231)]:
         rows = (root / "knowledge" / (stage+".md")).read_text(encoding="utf-8").splitlines()
         before = len(edges)
         for row in rows:
@@ -67,7 +124,9 @@ def check():
         ready = {key for key in edges if edges[key] <= seen} - seen
         assert ready, "前置关系有缺失或循环"
         seen |= ready
-    print(f"OK: {len(files)} files, {len(edges)} topics, {sum(map(len, edges.values()))} prerequisites")
+    check_lessons(edges)
+    print(f"OK: {len(files)} files, {len(edges)} lessons, {sum(map(len, edges.values()))} prerequisites, "
+          f"{sum(map(len, links.values()))} links, 12 cards, 7 fixed questions")
 
 
 if __name__ == "__main__":

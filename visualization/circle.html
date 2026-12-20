@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>圆的实验室 · mini 老师</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#143934;background:#f4f7f4;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1010px;margin:auto;padding:30px 22px}header,nav,.row,.numbers,.modes{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header,.row{justify-content:space-between}header{margin-bottom:22px}small,p{color:#526c67}small{font-weight:600}button,input,select{font:inherit;accent-color:#087663}button,select{border:1px solid #cadfd8;background:white;color:#115948;border-radius:11px;padding:9px 16px;cursor:pointer;font-weight:650}button[aria-pressed=true],.main{background:#126857;color:white;border-color:#126857}button:hover{box-shadow:0 0 0 3px #13785b22}:focus-visible{outline:3px solid #2960c4;outline-offset:3px}h1,h2,p{margin:0}h1{font-size:clamp(25px,3vw,36px);letter-spacing:-1px}h2{font-size:21px}.badge{letter-spacing:1.2px;color:#076850;font-size:14px;font-weight:bold}.panel{background:#fff;border:1px solid #dfe8e2;border-radius:23px;padding:24px;margin-bottom:18px}.ink{color:#075a4a}.diagram{display:grid;grid-template-columns:40fr 60fr;align-items:center;background:#f2f9f6;border-radius:18px;margin:14px 0;min-height:285px}svg{display:block;width:100%;height:auto;max-height:315px}text{font:600 14px system-ui;fill:#184b45}svg path,svg line{stroke-linejoin:round}.controls{display:grid;grid-template-columns:1fr 1fr;gap:30px}label{font-size:15px;font-weight:650}input[type=range]{width:100%;margin:10px 0;height:23px}output{font-variant-numeric:tabular-nums;color:#066751}.numbers{align-items:stretch;margin-top:14px}.numbers div{background:#f2f6f4;border-radius:14px;padding:12px 16px;flex:1 1 220px}.numbers b{display:block;font-size:19px}.tip{margin:16px 0 0;padding:13px 16px;border-radius:12px;background:#fff5df;color:#674210}.modes button{min-width:48px;padding:7px 15px}section p{margin-top:10px}#solve{font-size:18px;color:#17483e}#out{border-left:4px solid #21917a;padding-left:14px}#challenge{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}#quiz button{padding:8px 12px}footer{text-align:center;color:#677870;font-size:13px}#feedback{color:#126857;font-weight:600}[hidden]{display:none!important}
+.controls{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}.diagram svg,.controls>*{min-width:0}input[type=range]{margin-inline:0}
+@media(max-width:680px){main{padding:15px 11px}.panel{padding:15px}.diagram,.controls{grid-template-columns:minmax(0,1fr);gap:8px}.diagram svg:first-child{height:205px}.diagram svg:last-child{height:auto}svg text{font-size:18px}.numbers div{flex:1 1 140px}h2{font-size:18px}button{font-size:14px;padding:9px 13px}header{margin-bottom:12px}.modes button{padding:7px 12px}.numbers b{font-size:16px}#quiz .row{align-items:start}select{font-size:14px;max-width:100%}}
+</style>
+</head>
+<body><main>
+<header><div><div class="badge">mini　/　数学实验室</div><h1>从一条圆周，到一片面积</h1></div>
+<nav aria-label="选择实验"><button id="flat" aria-pressed="true">扇形拼图</button><button id="solid" aria-pressed="false">圆柱观察</button></nav></header>
+<section class="panel">
+<h2 id="headline">把圆剪开，再把每一片拼回来</h2>
+<p id="intro">试着增加等分数。拼图的上下两边有什么变化？</p>
+<div class="diagram">
+<svg viewBox="0 0 324 255" role="img" aria-label="分成等大扇形的圆，标出半径" id="disc"></svg>
+<svg viewBox="0 0 443 255" role="img" aria-label="扇形交错重排图" id="model"></svg>
+</div>
+<div class="controls">
+<div><div class="row"><label for="radius">半径 r</label><output id="rr" for="radius"></output></div>
+<input id="radius" type="range" min="1" max="10" value="5" step="1"></div>
+<div id="slice"><div class="row"><label>等分数</label><small>保持半径不变</small></div><div class="modes" role="group" aria-label="等分数">
+<button data-n="8" aria-pressed="false">8</button><button data-n="16" aria-pressed="true">16</button><button data-n="32" aria-pressed="false">32</button><button data-n="64" aria-pressed="false">64</button>
+</div></div>
+<div id="depth" hidden><div class="row"><label for="height">圆柱高 h</label><output id="hh" for="height"></output></div><input id="height" type="range" min="1" max="12" value="5"></div>
+<div id="view" hidden><div class="row"><label for="tilt">俯视角（从水平起）</label><output id="angle" for="tilt"></output></div><input id="tilt" type="range" min="5" max="75" step="5" value="25"></div>
+</div>
+<div class="numbers" id="numbers" aria-live="polite"></div>
+<p class="tip" id="explain"></p>
+</section>
+<section class="panel" id="quiz">
+<div class="row"><h2>换一题，自己试试</h2><select id="level" aria-label="选练习难度"><option>D1 · 直径和半径</option><option>D2 · 一圈的长度</option><option selected>D3 · 圆片的面积</option><option>D4 · 半圆包边</option><option>D5 · 环形步道</option><option>D6 · 方纸剪圆</option><option>D7 · 面积增量</option></select></div>
+<p><small>下面的练习与上图独立，请按题目给出的数据和单位作答。</small></p>
+<p id="solve"></p>
+<div id="challenge"><button class="main" id="next">换一道</button><button id="hint">给我一点提示</button><button id="show">核对解法</button></div>
+<p hidden id="feedback" role="status"></p><p hidden id="out"></p>
+</section>
+<footer>原创练习 · 数值保留 π，近似值取两位小数 · 网页不记录成绩</footer></main>
+<script>
+'use strict';
+const $=s=>document.getElementById(s), pi=Math.PI, teal='#50bbab', gold='#ffbd60';
+let n=16, solid=false, q=4;
+const path=(d,c)=>`<path d="${d}" fill="${c}" stroke="white" stroke-width=".75"/>`;
+const txt=(x,y,s)=>`<text text-anchor="middle" x="${x}" y="${y}">${s}</text>`;
+const line=(x,y,x2,y2)=>`<line x1="${x}" y1="${y}" x2="${x2}" y2="${y2}" stroke="#194941" stroke-width="2"/>`;
+const measure=(title,v,unit)=>`<div><small>${title}</small><b>${v}π ${unit}</b>≈ ${(v*pi).toFixed(2)} ${unit}</div>`;
+function draw(){
+ const r=+$('radius').value,h=+$('height').value,R=(solid?9:10)*r;
+ $('rr').textContent=r+' cm';$('hh').textContent=h+' cm';
+ let disc='',model='';
+ if(solid)disc=`<circle cx="162" cy="118" r="${R}" fill="${gold}"/>`;
+ else for(let i=0;i<n;i++){
+  const a=i*2*pi/n,b=(i+1)*2*pi/n;
+  disc+=path(`M162 118l${R*Math.cos(a)} ${R*Math.sin(a)}a${R} ${R} 0 0 1 ${R*(Math.cos(b)-Math.cos(a))} ${R*(Math.sin(b)-Math.sin(a))}Z`,i%2?gold:teal);
+ }
+ $('disc').innerHTML=disc+line(162,118,162+R,118)+'<circle cx="162" cy="118" r="3" fill="#164a41"/>'+txt(162,240,`半径 ${r} cm　直径 ${2*r} cm`);
+ if(!solid){
+  const a=R*Math.sin(pi/n),b=R*Math.cos(pi/n),ox=221-(n+1)*a/2,oy=118-b/2;
+  for(let j=0;j<n/2;j++){
+   const x=ox+2*j*a;
+   model+=path(`M${x+a} ${oy}l${a} ${b}a${R} ${R} 0 0 1 ${-2*a} 0Z`,teal);
+   model+=path(`M${x+2*a} ${oy+b}l${-a} ${-b}a${R} ${R} 0 0 1 ${2*a} 0Z`,gold);
+  }
+  model+=txt(221,29,`上沿的弧长合计 ${r}π cm`)+txt(221,225,`${n} 片 · 每条直边长 ${r} cm`);
+ }else{
+  const deg=+$('tilt').value,theta=deg*pi/180;
+  const ry=R*Math.sin(theta),H=9*h*Math.cos(theta),x=205,y=114-H/2,k=x+R+14;
+  $('angle').textContent=deg+'°';
+  model=`<path d="M${x-R} ${y}v${H}a${R} ${ry} 0 0 0 ${2*R} 0v-${H}Z" fill="#a5e3d7" stroke="#197366"/><ellipse cx="${x}" cy="${y}" rx="${R}" ry="${ry}" fill="${gold}" stroke="#805a1e"/>`
+    +line(x,y,x+R,y)+line(k,y,k,y+H)+line(k-5,y,k+5,y)+line(k-5,y+H,k+5,y+H)
+    +txt(k+54,120,`高 ${h} cm`)+txt(221,243,`直圆柱 · 俯视 ${deg}°`);
+ }
+ $('model').innerHTML=model;
+ $('numbers').innerHTML=measure('一圈的长度 · 2πr',2*r,'cm')+measure('圆的面积 · πr²',r*r,'cm²')+(solid?measure('圆柱体积 · πr²h',r*r*h,'cm³'):measure('半圈的长度 · πr',r,'cm'));
+ $('explain').textContent=solid?'平行于底面的每个截面都和底面一样大。保持高度不变，把半径从 5 cm 调到 10 cm，体积变为原来的几倍？再只改俯视角，体积会变吗？':'上下两条波浪边各分到圆周的一半。切得越细，底越接近 πr，高越接近 r。纸片一块也没有少，所以圆面积是 πr × r。';
+}
+function mode(on){
+ solid=on;$('flat').setAttribute('aria-pressed',!on);$('solid').setAttribute('aria-pressed',on);
+ $('depth').hidden=$('view').hidden=!on;$('slice').hidden=on;
+ $('disc').setAttribute('aria-label',on?'圆柱的圆形底面，标出半径':'分成等大扇形的圆，标出半径');
+ $('model').setAttribute('aria-label',on?'可调高度和俯视角的直圆柱正投影':'扇形交错重排图');
+ $('headline').textContent=on?'同样的圆，一层一层往上叠':'把圆剪开，再把每一片拼回来';
+ $('intro').textContent=on?'保持半径不变，把高度从 5 cm 调到 10 cm。体积怎样变化？':'试着增加等分数。拼图的上下两边有什么变化？';draw();
+}
+$('flat').onclick=()=>mode(false);$('solid').onclick=()=>mode(true);
+for(const el of document.querySelectorAll('[data-n]'))el.onclick=()=>{n=+el.dataset.n;for(const b of document.querySelectorAll('[data-n]'))b.setAttribute('aria-pressed',b===el);draw()};
+$('radius').oninput=$('height').oninput=$('tilt').oninput=draw;
+function challenge(i,r){
+ const a=r*r,d=2*r,b=(r+2)**2;
+ return [
+  [`直径为 ${d} cm 的圆，圆规应张开多少厘米？`,'直径正好跨过两段半径。',`${d} ÷ 2 = ${r} cm。`],
+  [`半径 ${r} m，沿圆池走一圈有多远？`,'先求直径，再乘圆周率。',`直径是 ${d} m，一圈长 ${d}π m。`],
+  [`直径为 ${d} cm 的圆片，面积是多少？`,'平方前要先从直径求出半径。',`半径是 ${r} cm。面积是 π × ${r}² = ${a}π cm²。`],
+  [`半径为 ${r} cm 的半圆卡片，一整圈包边需要多长？`,'摸一摸边，除了弧还有哪一段？',`弧长 ${r}π cm，加直径 ${d} cm，共 (${r}π + ${d}) cm。`],
+  [`圆池半径 ${r} m，外面一圈路宽 2 m。路面面积是多少？`,'用大圆面积减去池面面积。',`π × (${r+2}² − ${r}²) = ${b-a}π m²。`],
+  [`边长 ${4*r} cm 的正方形纸，剪掉两行两列恰好相切且贴边的四个等圆，还剩多少面积？`,'两条直径刚好等于方纸的边长。',`半径是 ${r} cm。余下 (${16*a} − ${4*a}π) cm²。`],
+  [`半径从 ${r} m 变为 ${r+1} m，再到 ${r+2} m。第二次增加的面积是第一次的几倍？`,'分别求出两次新增的圆环面积。',`第一次增加 ${d+1}π m²，第二次增加 ${d+3}π m²。相除得 ${d+3}/${d+1} 倍。`]
+ ][i]
+}
+function quiz(){
+ const [prompt,hint,answer]=challenge($('level').selectedIndex,q);
+ $('solve').textContent=prompt;$('feedback').textContent=hint;$('out').textContent=answer;
+ $('feedback').hidden=$('out').hidden=true;
+}
+$('level').onchange=quiz;$('next').onclick=()=>{q=(q+2)%10+1;quiz()};
+$('hint').onclick=()=>{$('feedback').hidden=false};$('show').onclick=()=>{$('out').hidden=false};
+draw();quiz();
+</script></body></html>
