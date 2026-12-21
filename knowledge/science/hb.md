@@ -2,9 +2,9 @@
 
 状态为**待核验**。以下为原创纸上练习，先单独发题，等学生作答再按需讲解。最后的问题用于换情境检验。资料链接仅支持所注明的范围，教材册次和试题难度由教师另行核对。
 
-[教育部普通高中课标发布页](https://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)仅作 2017 年版 2020 年修订的历史版本入口，实际教学须按适用版本调整。
+[教育部普通高中课标发布页](https://hudong.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)仅作 2017 年版 2020 年修订的历史版本入口，实际教学须按适用版本调整。
 
-HB2.1 与 HB2.4 的术语见美国国家人类基因组研究所的[等位基因](https://www.genome.gov/genetics-glossary/Allele)和 [DNA 复制](https://www.genome.gov/genetics-glossary/DNA-Replication)。HB4.2 中能量跨营养级传递可读[国家地理教育资源](https://education.nationalgeographic.org/resource/energy-transfer-ecosystems/)。遗传概率仅针对题设模型。
+HB2.1 与 HB2.4 分别参考 Hillsborough College 开放教材的[遗传定律](https://pressbooks.hcfl.edu/bio1/chapter/laws-of-inheritance/)与[DNA 半保留复制（图 14.12）](https://pressbooks.hcfl.edu/bio1/chapter/basics-of-dna-replication/)。HB4.2 中能量跨营养级传递可读[国家地理教育资源](https://education.nationalgeographic.org/resource/energy-transfer-ecosystems/)。遗传概率仅针对题设模型。
 
 ## HB1.1 细胞分子组成
 
@@ -48,9 +48,9 @@ HB2.1 与 HB2.4 的术语见美国国家人类基因组研究所的[等位基因
 
 ## HB1.5 呼吸与光合作用
 
-**先问**　某叶片光下每小时净吸收 8 个单位二氧化碳，同期呼吸释放 2 个单位。忽略其他交换，总固定量多少？
+**先问**　某叶片在光照下每小时净吸收 8 个单位的二氧化碳，呼吸作用每小时释放 2 个单位的二氧化碳。忽略其他交换，光合作用每小时共固定多少个单位的二氧化碳？
 
-**讲评**　净吸收等于总固定减去呼吸释放，总固定为 8＋2＝10 个单位。
+**讲评**　每小时净吸收量＝每小时光合作用固定量−每小时呼吸释放量。因此光合作用每小时共固定 8＋2＝10 个单位的二氧化碳。
 
 **换题**　若每小时总固定和呼吸释放同为 2 个单位，光合作用停止了吗？
 

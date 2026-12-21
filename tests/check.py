@@ -31,8 +31,8 @@ for folder, names in {
 def packages():
     pages = {f"mini-teacher/{n}": (root / n).read_bytes() for n in files
              if n != "README.md" and not n.startswith(("tests/", "tools/"))}
-    return {"mini-teacher-v4.0.0.zip": pages,
-            "mini-library-v4.0.0.zip": {"mini-library.html": lesson.library(*lesson.catalog()).encode(),
+    return {"mini-teacher-v4.0.2.zip": pages,
+            "mini-library-v4.0.2.zip": {"mini-library.html": lesson.library(*lesson.catalog()).encode(),
                                        "LICENSE": (root / "LICENSE").read_bytes()}}
 
 
@@ -52,6 +52,9 @@ def check_lessons(edges):
             assert item["status"] == "已核对来源", k
         else:
             assert item["status"] == "待核验", k
+    # 单题模式只展示题干，不能依赖学科前言中的常量。
+    for code, unit in (("JP2.2", "N/kg"), ("JP2.4", "N/kg"), ("HP1.4", "m/s²"), ("HP2.1", "m/s²")):
+        assert f"g＝10 {unit}" in db[code]["question"], code
     assert sum("card" in row for row in db.values()) == 12
     fixed = [row.strip("| ").split(" | ") for row in lesson.read("questions/circle.md").splitlines()
              if row.startswith("| C0")]
@@ -71,17 +74,25 @@ def check_lessons(edges):
 def check():
     actual = {p.relative_to(root).as_posix() for p in root.rglob("*")
               if (p.is_file() or p.is_symlink()) and ".git" not in p.relative_to(root).parts}
-    download = "downloads/mini-teacher-v3.0.0.zip"
-    if download in actual:
+    archived = {
+        "downloads/mini-library-v4.0.0.zip": "5254e28d74df17f9c86907343e64f0f8f2f5509860627c599982c46ddc429af3",
+        "downloads/mini-teacher-v3.0.0.zip": "6d4831fcfc2caac4ae89966a64e19776f2650cf5dab684e4a1993dbeefd11d5c",
+        "downloads/mini-teacher-v4.0.0.zip": "861a5fb82e6b45e379cad80a463c067b081d879821faf626fab3137f0cd707e7",
+    }
+    for download, digest in archived.items():
+        if download not in actual:
+            continue
         actual.remove(download)
         assert (root / download).resolve().is_relative_to(root)
-        assert sha256((root / download).read_bytes()).hexdigest() == "6d4831fcfc2caac4ae89966a64e19776f2650cf5dab684e4a1993dbeefd11d5c"
+        assert sha256((root / download).read_bytes()).hexdigest() == digest
+    downloads = set()
     for name, packaged in packages().items():
         download = "downloads/" + name
         if download not in actual:
             continue
         actual.remove(download)
         assert (root / download).resolve().is_relative_to(root)
+        downloads.add(download)
         with ZipFile(root / download) as z:
             assert len(z.namelist()) == len(packaged) and set(z.namelist()) == packaged.keys()
             assert all(z.read(k) == data for k, data in packaged.items())
@@ -97,7 +108,7 @@ def check():
             for link in re.findall(r"\]\(([^)]+)\)", data):
                 if not link.startswith("https://"):
                     target = (path.parent / link).resolve().relative_to(root).as_posix()
-                    assert target in files, (name, link)
+                    assert target in files or target in downloads, (name, link)
         for row in data.splitlines():
             if row.startswith('{"v":'):
                 card = json.loads(row)

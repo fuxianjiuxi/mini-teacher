@@ -2,9 +2,9 @@
 
 **待核验** · 原创短课。先给学生看问题，等到作答后再给反馈。最后一问用来检验能否独立迁移。开放题按证据和理由评判，允许其他合理表达。
 
-学段参考教育部[义务教育课程标准通知（2022 年版）](https://www.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html?fromColId=194)及[普通高中课程标准通知（2017 年版 2020 年修订）](https://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)。通知仅用于核对学科范围。各题尚未逐条核对课标条目或对应教材页码，学段顺序以所用教材为准。
+学段参考教育部[义务教育课程标准通知（2022 年版）](https://hudong.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html)及[普通高中课程标准通知（2017 年版 2020 年修订）](https://hudong.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)。通知仅用于核对学科范围。各题尚未逐条核对课标条目或对应教材页码，学段顺序以所用教材为准。
 
-语法参考英国文化教育协会 LearnEnglish 的[现在时](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-present)、[过去和现在的联系](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-past)和[被动语态](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives?page=1)。分别供 PE3.1～3.3、JE2.5～2.6、JE2.7 备课。没有真实音频时，仅练文字理解与表达。
+PE3.1～3.3 参照 [LSI 一般现在时与现在进行时](https://www.lsi.edu/en/simple-present-v-present-continuous)，含 wash → washes。JE2.5 查[伊利诺伊大学斯普林菲尔德分校的过去进行时说明](https://www.uis.edu/learning-hub/writing-resources/handouts/learning-hub/verb-tenses)，JE2.6 查 [Englishpage 现在完成时](https://www.englishpage.com/verbpage/presentperfect.html)，JE2.7 查[罗切斯特理工学院的被动语态说明](https://www.rit.edu/ntid/sea/processes/passive)。没有真实音频时，仅练文字理解与表达。
 
 ## PE1.2 常见拼读规律
 

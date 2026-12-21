@@ -2,9 +2,9 @@
 
 状态为**待核验**。以下为原创纸上练习，先单独发题，等学生作答再按需讲解。最后的问题用于换情境检验。资料链接仅支持所注明的范围，教材册次和试题难度由教师另行核对。
 
-[教育部普通高中课标发布页](https://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)仅作 2017 年版 2020 年修订的历史版本入口，实际教学须按适用版本调整。
+[教育部普通高中课标发布页](https://hudong.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)仅作 2017 年版 2020 年修订的历史版本入口，实际教学须按适用版本调整。
 
-HP1.7 与 HP2.3 可参照 [NASA 运动定律](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/)和[引力与力学](https://science.nasa.gov/learn/basics-of-space-flight/chapter3-3/)。HP2.5 与 HP2.8 的公式可查 The Physics Classroom 的[机械能](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Work-Energy-and-Power/Problem-Solving-Examples/Lecture-Notes/LessonNotes.pdf?lang=en-US)及[波速](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Vibrations-and-Waves/The-Wave-Equation/Lecture-Notes/LessonNotes.pdf?lang=en-US)讲义。重力计算取 g＝10 m/s²。
+HP1.7 与 HP2.3 可参照 [NASA 运动定律](https://science.nasa.gov/learn/basics-of-space-flight/chapter3-2/)和[引力与力学](https://science.nasa.gov/learn/basics-of-space-flight/chapter3-3/)。引力公式可查[夏威夷大学开放教材第 6.5 节](https://pressbooks-dev.oer.hawaii.edu/collegephysics/chapter/6-5-newtons-universal-law-of-gravitation/)。HP2.5 合力做功与动能变化见[道格拉斯学院物理第 6.2 节](https://pressbooks.bccampus.ca/douglasphys1107v2/chapter/6-2-kinetic-energy-and-the-work-energy-theorem/)。HP2.5 与 HP2.8 另可查 The Physics Classroom 的[机械能](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Work-Energy-and-Power/Problem-Solving-Examples/Lecture-Notes/LessonNotes.pdf?lang=en-US)及[波速](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Vibrations-and-Waves/The-Wave-Equation/Lecture-Notes/LessonNotes.pdf?lang=en-US)讲义。重力计算取 g＝10 m/s²。
 
 ## HP1.1 位移与速度
 
@@ -38,13 +38,13 @@ HP1.7 与 HP2.3 可参照 [NASA 运动定律](https://www1.grc.nasa.gov/beginner
 
 ## HP1.4 自由落体
 
-**先问**　物体静止释放，自由下落 2 s，还没落地，下降多少？
+**先问**　物体从静止开始自由下落，2 s 后尚未落地。取 g＝10 m/s²，前 2 s 内下降了多少米？
 
-**讲评**　忽略空气阻力，h＝gt²/2＝20 m。
+**讲评**　忽略空气阻力，h＝gt²/2＝10×2²/2＝20 m。
 
 **换题**　只算第 2 s 内呢？
 
-**核对**　用两段累计高度相减，20−5＝15 m。
+**核对**　前 1 s 下降 10×1²/2＝5 m。用前 2 s 的总下降高度减去前 1 s 的下降高度，得 20−5＝15 m。
 
 ## HP1.5 力的合成与分解
 
@@ -58,13 +58,13 @@ HP1.7 与 HP2.3 可参照 [NASA 运动定律](https://www1.grc.nasa.gov/beginner
 
 ## HP1.6 动态平衡
 
-**先问**　两条对称绳子悬挂 100 N 重物，每条与竖直夹角 60°，各受多大拉力？
+**先问**　两根轻绳对称悬挂一个重 100 N 的物体，物体静止。每根绳与竖直方向成 60°，各绳的拉力多大？
 
 **讲评**　竖直方向 2T cos60°＝100 N，所以 T＝100 N。别把角看成与水平夹角。
 
-**换题**　保持对称，每条绳与竖直方向的夹角减到 30°，各绳拉力如何变？
+**换题**　保持两绳对称，把每根绳与竖直方向的夹角调到 30°。物体重新静止后，各绳的拉力多大？
 
-**核对**　竖直分量占比变大，T＝100/√3 N，约 57.7 N。
+**核对**　两根绳的竖直分力之和仍为 100 N。T＝100/(2 cos 30°) N＝100/√3 N，约为 57.7 N，比原来小。
 
 ## HP1.7 牛顿运动定律
 
@@ -82,15 +82,15 @@ HP1.7 与 HP2.3 可参照 [NASA 运动定律](https://www1.grc.nasa.gov/beginner
 
 **讲评**　先看整体 a＝6÷3＝2 m/s²，再看 1 kg 车，接触力为 2 N。
 
-**换题**　改由小车推大车呢？
+**换题**　若改为对 1 kg 的车施加 6 N 的水平推力，让它推着 2 kg 的车一起加速，两车间的接触力多大？
 
-**核对**　共同加速度不变，推动 2 kg 车需 4 N。
+**核对**　两车总质量和所受外力不变，共同加速度仍为 2 m/s²。2 kg 的车靠接触力加速，接触力为 2×2＝4 N。
 
 ## HP2.1 曲线运动与抛体
 
-**先问**　物体从高 5 m 处以 4 m/s 水平抛出，忽略空气阻力，水平射程多远？
+**先问**　从离水平地面 5 m 高处以 4 m/s 的速度水平抛出物体。忽略空气阻力，取 g＝10 m/s²。落地时物体在水平方向移动了多远？
 
-**讲评**　竖直方向自由落体，t＝√(2h/g)＝1 s，水平方向匀速，射程 4 m。
+**讲评**　竖直方向初速度为零，飞行时间 t＝√(2h/g)＝1 s。水平方向速度不变，射程为 4×1＝4 m。
 
 **换题**　高度变为 20 m，初速度不变呢？
 
@@ -118,13 +118,13 @@ HP1.7 与 HP2.3 可参照 [NASA 运动定律](https://www1.grc.nasa.gov/beginner
 
 ## HP2.4 功与功率
 
-**先问**　10 N 恒力与位移夹角 60°，位移 4 m，用时 2 s，平均功率是多少？
+**先问**　一个 10 N 的恒力与物体的位移成 60° 角。物体在 2 s 内的位移大小为 4 m，这个力的平均功率是多少？
 
 **讲评**　功为 10×4×cos60°＝20 J，平均功率 10 W。
 
 **换题**　夹角变成 120° 呢？
 
-**核对**　功为 −20 J，平均功率 −10 W。力阻碍运动。
+**核对**　W＝10×4×cos 120°＝−20 J，平均功率为 −10 W。这个力做负功，但还要看其他力做了多少功，才能判断物体的动能怎样变化。
 
 ## HP2.5 动能定理与机械能守恒
 
@@ -140,11 +140,11 @@ HP1.7 与 HP2.3 可参照 [NASA 运动定律](https://www1.grc.nasa.gov/beginner
 
 **先问**　沿正方向 5 N 恒定合力作用 0.4 s，动量改变量是多少？
 
-**讲评**　冲量为 5×0.4＝2 N·s，动量增加 2 kg·m/s。
+**讲评**　取指定方向为正，合力的冲量为 5×0.4＝＋2 N·s，所以动量变化量 Δp＝＋2 kg·m/s。
 
 **换题**　初动量为 −3 kg·m/s，末动量呢？
 
-**核对**　末动量为 −1 kg·m/s，仍沿负方向。
+**核对**　末动量 p＝−3＋2＝−1 kg·m/s，方向仍为负。动量的大小反而从 3 kg·m/s 减到 1 kg·m/s。
 
 ## HP2.7 动量守恒与碰撞
 
@@ -168,13 +168,13 @@ HP1.7 与 HP2.3 可参照 [NASA 运动定律](https://www1.grc.nasa.gov/beginner
 
 ## HP3.1 库仑定律与电场强度
 
-**先问**　某处试探电荷为 ＋2 μC，受向右 0.006 N 的电场力。场强是多少？
+**先问**　把 ＋2 μC 的试探电荷放在电场中的某点，它受到向右的 0.006 N 电场力。该点电场强度的大小和方向是什么？
 
-**讲评**　E＝F/q＝3000 N/C，向右。换算微库时乘 10⁻⁶。
+**讲评**　试探电荷带正电，场强方向与受力方向相同，向右。E＝F/q＝0.006/(2×10⁻⁶)＝3000 N/C。
 
-**换题**　换为 −1 μC 的试探电荷呢？
+**换题**　保持原电场不变，在同一点换用 −1 μC 的试探电荷。该点的场强和新电荷所受的电场力分别是多少？方向如何？
 
-**核对**　原场不变，受力 0.003 N，向左。
+**核对**　场强仍为 3000 N/C，向右。电场力大小为 1×10⁻⁶×3000＝0.003 N。电荷为负，受力与场强反向，向左。
 
 ## HP3.2 电势能和电势差
 
@@ -208,9 +208,9 @@ HP1.7 与 HP2.3 可参照 [NASA 运动定律](https://www1.grc.nasa.gov/beginner
 
 ## HP3.5 电学实验
 
-**先问**　图纸上电压表跨在电阻两端，电流表读到电阻与电压表的总电流。用 U/I 测电阻偏大还是偏小？
+**先问**　内阻有限的电压表并联在待测电阻两端，读数为 U。电流表读数 I 包含流过电阻和电压表的电流。用 U/I 计算的阻值偏大还是偏小？
 
-**讲评**　电压表内阻有限时会分流，分母偏大，测得值偏小。
+**讲评**　电压表会分流，I 大于流过待测电阻的电流。两端电压相同，用较大的电流作分母，测得的阻值偏小。
 
 **换题**　理想电压表会消除这项偏差吗？
 
@@ -278,13 +278,13 @@ HP1.7 与 HP2.3 可参照 [NASA 运动定律](https://www1.grc.nasa.gov/beginner
 
 ## HP4.2 气体定律
 
-**先问**　一定量理想气体体积固定，温度从 27 ℃ 升至 127 ℃，压强比约为多少？
+**先问**　一定量的理想气体保持体积不变，温度从 27 ℃ 升至 127 ℃。末压与初压之比 p₂/p₁ 约为多少？
 
-**讲评**　用绝对温度，p₂/p₁≈400/300＝4/3。不能直接用摄氏数相除。
+**讲评**　要用热力学温度。等容时 p₂/p₁＝T₂/T₁＝400.15/300.15≈4/3。
 
-**换题**　若同时使体积加倍呢？
+**换题**　若温度仍从 27 ℃ 升至 127 ℃，同时体积变为原来的 2 倍，末压与初压之比约为多少？
 
-**核对**　由 pV/T 不变，压强比变为 2/3。
+**核对**　由 pV/T 不变，p₂/p₁＝(400.15/300.15)×(1/2)≈2/3。
 
 ## HP4.3 热力学定律
 

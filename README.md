@@ -1,8 +1,10 @@
 # mini 老师
 
-**4.0 · 中文一对一全科教学技能**
+**4.0.2 · 中文一对一全科教学技能**
 
-[下载 4.0 技能包](https://github.com/fuxianjiuxi/mini-teacher/raw/refs/heads/main/downloads/mini-teacher-v4.0.0.zip) · [下载离线资料馆](https://github.com/fuxianjiuxi/mini-teacher/raw/refs/heads/main/downloads/mini-library-v4.0.0.zip) · [复制通用指令](platforms/universal.txt)
+**理工科完善版1.0**　修订 49 项讲练，涵盖物理、化学、数学、生物、小学科学和信息科技。同步更新备课来源和离线资料馆。
+
+[下载 4.0.2 技能包](downloads/mini-teacher-v4.0.2.zip) · [下载离线资料馆](downloads/mini-library-v4.0.2.zip) · [复制通用指令](platforms/universal.txt)
 
 > **你**　开始上课  
 > **mini**　今天想学什么？  
@@ -45,7 +47,7 @@
 
 [知识地图和分科讲练](knowledge/dependencies.md)收录[小学衔接](knowledge/primary.md) 145 项、[初中](knowledge/junior.md) 270 项、[高中](knowledge/senior.md) 231 项。646 个学习点都附有题目和讲解，包含信息科技与信息技术。地图覆盖常用主题，具体范围要对照实际教材。
 
-**知识从哪里来？** [来源记录](curriculum/sources.md)区分课标、教材线索、专业资料和原创练习。已为[圆](knowledge/mathematics/circle.md)和[分数、比、百分数及衔接内容](knowledge/mathematics/bridge.md)制作 12 张各含 24 项的备课卡，核对了对应的课标或原理。其余 634 项有原创讲练，尚待逐项核验。未逐页比对学生手中的教材，原创题未经过任课教师签审。
+**知识从哪里来？** [来源记录](curriculum/sources.md)区分课标、教材线索、专业资料和原创练习。已为[圆](knowledge/mathematics/circle.md)和[分数、比、百分数及衔接内容](knowledge/mathematics/bridge.md)制作 12 张各含 24 项的备课卡，核对了对应的课标或原理。其余 634 项保留“待核验”标记。4.0.2 对其中 347 项理工科讲练做了 AI 审查，修订 49 项。文科 287 项留待后续检查。未逐页比对学生手中的教材，原创题未经过任课教师签审。
 
 **先试一课。** 搜「圆的面积」或 `PM8.9`，可以从周长回顾到拼圆推导，再拓展到圆柱。[固定题库](questions/circle.md)有 D1 到 D7 七档。离线资料馆内可打开拼圆与圆柱实验，调节半径、等分数、高度和视角，另有 70 种换数练习。技能包内也能单独打开 [circle.html](visualization/circle.html)。
 

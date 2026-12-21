@@ -2,9 +2,9 @@
 
 **待核验** · 原创短课。先给学生看问题，等到作答后再给反馈。最后一问用来检验能否独立迁移。开放题按证据和理由评判，允许其他合理表达。
 
-学段参考教育部[义务教育课程标准通知（2022 年版）](https://www.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html?fromColId=194)及[普通高中课程标准通知（2017 年版 2020 年修订）](https://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)。通知仅用于核对学科范围。各题尚未逐条核对课标条目或对应教材页码，学段顺序以所用教材为准。
+学段参考教育部[义务教育课程标准通知（2022 年版）](https://hudong.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html)及[普通高中课程标准通知（2017 年版 2020 年修订）](https://hudong.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)。通知仅用于核对学科范围。各题尚未逐条核对课标条目或对应教材页码，学段顺序以所用教材为准。
 
-[人教社地理七上目录](https://www.pep.com.cn/products/jc/czjks/201510/t20151026_1250689.shtml)供主题定位，不据此指定现用单元。专题辅助资料有 [USGS 地形图](https://pubs.usgs.gov/gip/topomapping/topo.html)（JG1.3～1.4）、[NOAA 天气与气候](https://www.noaa.gov/explainers/what-s-difference-between-climate-and-weather)（JG1.6）、[NASA 四季成因](https://spaceplace.nasa.gov/seasons/en/)（HG1.2）、[USGS 地表径流](https://www.usgs.gov/water-science-school/science/surface-runoff-and-water-cycle)（HG1.6）。以下数值用于演练，不能当作地区实测数据。
+[人教社七年级地理上册旧版目录](https://www.pep.com.cn/products/jc/czjks/201510/t20151026_1250689.shtml)供主题定位，不据此指定现用单元。专题辅助资料有 [USGS 地形图](https://pubs.usgs.gov/gip/topomapping/topo.html)（JG1.3～1.4）、[英国气象局天气与气候](https://weather.metoffice.gov.uk/climate/climate-explained/what-is-climate)（JG1.6）、[NASA 四季成因](https://spaceplace.nasa.gov/seasons/en/)（HG1.2）、[美国环保署城市硬化与地表径流](https://www.epa.gov/sourcewaterprotection/urbanization-and-stormwater-runoff)（HG1.6）。以下数值用于演练，不能当作地区实测数据。
 
 ## JG1.1 地球仪与经纬网
 

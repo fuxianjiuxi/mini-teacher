@@ -2,13 +2,13 @@
 
 **待核验** · 原创短课。先给学生看问题，等到作答后再给反馈。最后一问用来检验能否独立迁移。开放题按证据和理由评判，允许其他合理表达。
 
-学段参考教育部[义务教育课程标准通知（2022 年版）](https://www.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html?fromColId=194)及[普通高中课程标准通知（2017 年版 2020 年修订）](https://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)。通知仅用于核对学科范围。各题尚未逐条核对课标条目或对应教材页码，学段顺序以所用教材为准。
+学段参考教育部[义务教育课程标准通知（2022 年版）](https://hudong.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html)及[普通高中课程标准通知（2017 年版 2020 年修订）](https://hudong.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)。通知仅用于核对学科范围。各题尚未逐条核对课标条目或对应教材页码，学段顺序以所用教材为准。
 
 备课时可按问题选择资料。模拟的账册、日记、口述等仅是练习情境，不能当作出土史料或历史引文。
 
 - 古代史按[中国历史纪年简表](https://www.locpg.gov.cn/zggq/2014-01/04/c_125956418.htm)对照先后，参考人教社旧版[七上](https://www.pep.com.cn/products/jc/czjks/201802/t20180227_1922743.shtml)、[七下](https://www.pep.com.cn/products/jc/czjks/201802/t20180226_1922741.shtml)目录定位主题。
 - 近现代史可查[近代史时间范围](https://www.locpg.gov.cn/zggq/2014-01/04/c_125956421.htm)、[八年级上册旧版目录](https://www.pep.com.cn/products/jc/czjks/201802/t20180226_1922742.shtml)和[历史时期说明](https://www.mfa.gov.cn/web/wjdt_674879/zwbd_674895/202112/t20211213_10467240.shtml)。高中模块参考[人教社 2019 年教材介绍](https://www.pep.com.cn/xw/zt/hd/zjywjytbskjc/skgl/201908/t20190828_1944668.html)。
-- 史料练习借鉴[美国国会图书馆史料分析单](https://lcweb2.loc.gov/static/programs/teachers/getting-started-with-primary-sources/documents/Primary_Source_Analysis_Tool_LOC.pdf#page=1)，依次区分所见、解释和待查证的问题。
+- 史料练习借鉴[美国国会图书馆史料分析单（科罗拉多州立大学存档）](https://historymatters.colostate.edu/wp-content/uploads/sites/48/2025/02/Primary_Source_Analysis_Tool_LOC-1.pdf#page=1)，依次区分所见、解释和待查证的问题。
 
 ## JH1.1 史料与时间轴
 

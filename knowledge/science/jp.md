@@ -2,9 +2,9 @@
 
 状态为**待核验**。以下为原创纸上练习，先单独发题，等学生作答再按需讲解。最后的问题用于换情境检验。资料链接仅支持所注明的范围，教材册次和试题难度由教师另行核对。
 
-[教育部义务教育课程标准发布页](https://www.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html?fromColId=194)供查找 2022 年版相应学科文件。
+[教育部义务教育课程标准发布页](https://hudong.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html)供查找 2022 年版相应学科文件。
 
-JP1.7 的惯性原理见 [NASA 牛顿运动定律](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/)。JP4.4 的电压、电流与电阻关系见 [The Physics Classroom 欧姆定律讲义](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Electric-Circuits/Ohms-Law/Lecture-Notes/LessonNotes.pdf?lang=en-US)。本页重力计算取 g＝10 N/kg，忽略未说明的能量损耗。
+JP1.7 的惯性原理见 [NASA 牛顿运动定律](https://science.nasa.gov/learn/basics-of-space-flight/chapter3-2/)。JP4.4 的电压、电流与电阻关系见 [The Physics Classroom 欧姆定律讲义](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Electric-Circuits/Ohms-Law/Lecture-Notes/LessonNotes.pdf?lang=en-US)。本页重力计算取 g＝10 N/kg，忽略未说明的能量损耗。
 
 ## JP1.1 单位测量与误差
 
@@ -60,7 +60,7 @@ JP1.7 的惯性原理见 [NASA 牛顿运动定律](https://www1.grc.nasa.gov/beg
 
 **先问**　2 kg 木块在水平桌上受 3 N 水平推力仍静止，摩擦力多大？
 
-**讲评**　水平方向平衡，静摩擦力为 3 N，反向。竖直重力 20 N 不能替代水平推力。
+**讲评**　木块静止，水平方向的合力为零。静摩擦力大小为 3 N，方向与推力相反。竖直方向上，重力与桌面的支持力平衡。
 
 **换题**　若推力降到 1 N 仍静止呢？
 
@@ -98,9 +98,9 @@ JP1.7 的惯性原理见 [NASA 牛顿运动定律](https://www1.grc.nasa.gov/beg
 
 ## JP2.2 液体和大气压
 
-**先问**　水面下 0.3 m，水自身产生的压强是多少？水密度 1000 kg/m³。
+**先问**　静水的密度为 1000 kg/m³，取 g＝10 N/kg。水面下 0.3 m 处，水自身产生的压强是多少？
 
-**讲评**　ρgh＝3000 Pa。深度从自由液面向下量，这里没加大气压。
+**讲评**　从水面向下量深度 h。只算水产生的压强，p＝ρgh＝1000×10×0.3＝3000 Pa。
 
 **换题**　若改为水面下 0.6 m 呢？
 
@@ -118,13 +118,13 @@ JP1.7 的惯性原理见 [NASA 牛顿运动定律](https://www1.grc.nasa.gov/beg
 
 ## JP2.4 浮力与浮沉
 
-**先问**　木块漂浮时排开 0.4 kg 水，木块重多少？
+**先问**　木块静止漂浮在水面上，只受重力和浮力。它排开了 0.4 kg 水，取 g＝10 N/kg。木块的重力是多少？
 
-**讲评**　浮力等于排开水的重力 4 N，静止漂浮时它等于木块重力。
+**讲评**　木块受到的浮力等于排开水的重力，即 0.4×10＝4 N。木块静止，这两个力平衡，所以木块的重力也是 4 N。
 
-**换题**　若另有绳向下拉，浮力还等于木块重力吗？
+**换题**　用绳子竖直向下拉木块，让它在水中重新静止，且不接触容器。浮力还等于木块的重力吗？
 
-**核对**　若仍静止，向上的浮力等于重力加上向下的绳拉力，比重力大。
+**核对**　不相等。浮力要同时平衡木块的重力和绳子的拉力，所以浮力大于 4 N，排开的水也比原来多。
 
 ## JP2.5 功与功率
 
@@ -168,11 +168,11 @@ JP1.7 的惯性原理见 [NASA 牛顿运动定律](https://www1.grc.nasa.gov/beg
 
 ## JP3.1 声现象
 
-**先问**　声速 340 m/s，听到回声间隔 2 s，正前方反射面多远？
+**先问**　一个人站在静止的峭壁正前方，发声 2 s 后听到自己的回声。声速为 340 m/s，他离峭壁多远？
 
 **讲评**　声音走了往返两程，单程 340×2÷2＝340 m。
 
-**换题**　回声间隔变为 1 s 呢？
+**换题**　换一个位置站定，发声 1 s 后听到回声。现在离峭壁多远？
 
 **核对**　声音往返用时 1 s，反射面距离为 340×1÷2＝170 m。
 

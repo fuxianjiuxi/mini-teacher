@@ -2,9 +2,9 @@
 
 状态为**待核验**。以下为原创纸上练习，先单独发题，等学生作答再按需讲解。最后的问题用于换情境检验。资料链接仅支持所注明的范围，教材册次和试题难度由教师另行核对。
 
-[教育部普通高中课标发布页](https://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)仅作 2017 年版 2020 年修订的历史版本入口，实际教学须按适用版本调整。
+[教育部普通高中课标发布页](https://hudong.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)仅作 2017 年版 2020 年修订的历史版本入口，实际教学须按适用版本调整。
 
-HQ1.4 的浓度与稀释参见 [Chemistry LibreTexts 稀释关系](https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Beginning_Chemistry_%28Ball%29/11%3A_Solutions/11.04%3A_Dilutions_and_Concentrations)。HQ2.3 参看 [ACS 动态平衡讲义](https://www.acs.org/content/dam/acsorg/education/students/highschool/olympiad/2022coaching/2022-usnco-national-prep-equilibrium.pdf#page=6)。HQ1.5、HQ3.1～2 可用 [ACS 周期表与化学键](https://www.acs.org/middleschoolchemistry/lessonplans/chapter4.html)回顾基础。本页只作符号推理。
+HQ1.4 的浓度与稀释参见 [Chemistry LibreTexts 稀释关系](https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Beginning_Chemistry_%28Ball%29/11%3A_Solutions/11.04%3A_Dilutions_and_Concentrations)。以下资料来自 BCcampus 开放教材。HQ2.3 查[动态平衡](https://opentextbc.ca/introductorychemistry/chapter/chemical-equilibrium/)和[催化剂与平衡常数](https://pressbooks.bccampus.ca/aperrott/chapter/shifting-equilibria-le-chateliers-principle/)，HQ1.5 查[原子半径的周期变化](https://pressbooks.bccampus.ca/chemistry2eengineering/chapter/6-5-periodic-variations-in-element-properties-chemistry-2e/)，HQ3.1 查[原子结构与质量数](https://pressbooks.bccampus.ca/aperrott/chapter/atomic-structure-and-symbolism/)，HQ3.2 查[分子构型与极性](https://opentextbc.ca/introductorychemistry/chapter/molecular-shapes-and-polarity/)。本页只作符号推理。
 
 ## HQ1.1 物质分类与转化
 
@@ -88,11 +88,11 @@ HQ1.4 的浓度与稀释参见 [Chemistry LibreTexts 稀释关系](https://chem.
 
 ## HQ2.1 化学反应与热能
 
-**先问**　某反应的摩尔反应焓为 −60 kJ/mol，反应进度为 0.5 mol 时焓变多少？
+**先问**　某反应的摩尔反应焓为 −60 kJ/mol，在本过程中视为恒定。反应进度增加 0.5 mol，体系的焓变是多少？
 
 **讲评**　0.5×(−60)＝−30 kJ，负号表示体系焓降低。
 
-**换题**　同条件逆反应进度 0.5 mol 呢？
+**换题**　若在相同条件下按原方程式的逆反应进行，逆反应的进度增加 0.5 mol，焓变是多少？
 
 **核对**　符号相反，＋30 kJ。
 
@@ -108,13 +108,13 @@ HQ1.4 的浓度与稀释参见 [Chemistry LibreTexts 稀释关系](https://chem.
 
 ## HQ2.3 化学平衡与调控
 
-**先问**　密闭体系 A ⇌ B 达到动态平衡，A 和 B 浓度必须相等吗？
+**先问**　密闭容器中的可逆反应 A ⇌ B 已达到动态平衡，A 和 B 的浓度必须相等吗？
 
-**讲评**　正逆反应速率相等，浓度各自稳定，可以不相等。
+**讲评**　不必相等。动态平衡时，正、逆反应速率相等，A 和 B 的浓度各自保持稳定。
 
-**换题**　其他条件不变，仅加入催化剂呢？
+**换题**　在这个已平衡的体系中加入催化剂，温度和其他条件都不变。正、逆反应速率和平衡组成会怎样变化？
 
-**核对**　改变达到平衡的快慢，不改变平衡常数。
+**核对**　正、逆反应速率都增大，且仍然相等。平衡不移动，A 和 B 的浓度以及平衡常数 K 都不变。若体系起初还没达到平衡，催化剂能缩短达到平衡所需的时间。
 
 ## HQ2.4 电离与水的平衡
 
@@ -158,13 +158,13 @@ HQ1.4 的浓度与稀释参见 [Chemistry LibreTexts 稀释关系](https://chem.
 
 ## HQ2.8 能源转化与腐蚀防护
 
-**先问**　连续致密的涂层为何能延缓铁腐蚀？
+**先问**　铁表面涂有一层连续、致密的普通防锈漆。这层漆只起隔离作用，为什么能延缓铁的腐蚀？
 
-**讲评**　减少铁与水、氧等环境物质接触，并未改变铁本身的化学性质。
+**讲评**　漆层减少了铁与水和氧气的接触，因而能减缓铁的腐蚀。
 
-**换题**　出现裂缝后保护作用怎样变？
+**换题**　若裂缝贯穿漆层，露出下面的铁，漆层的保护作用会怎样变化？
 
-**核对**　局部失去隔离作用，保护减弱。
+**核对**　裂缝处失去隔离保护，裸露的铁更容易接触水和氧气。其余完好的漆层仍能起隔离作用。
 
 ## HQ3.1 原子结构
 
@@ -242,7 +242,7 @@ HQ1.4 的浓度与稀释参见 [Chemistry LibreTexts 稀释关系](https://chem.
 
 **讲评**　恢复碳碳双键，得到乙烯 CH₂＝CH₂。
 
-**换题**　忽略端基，100 个重复单元的相对质量约多少？
+**换题**　忽略端基，100 个重复单元的相对质量之和约为多少？相对原子质量取 C＝12、H＝1。
 
-**核对**　每个单元 2×12＋4＝28，共约 2800。
+**核对**　每个重复单元含两个碳原子和四个氢原子，相对质量为 2×12＋4×1＝28。100 个单元合计约为 2800。
 
