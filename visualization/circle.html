@@ -4,14 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
-<title>圆的实验室 · mini 老师</title>
+<title>动手实验室 · mini 老师</title>
 <style>
-*{box-sizing:border-box}body{margin:0;color:#143934;background:#f4f7f4;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1010px;margin:auto;padding:30px 22px}header,nav,.row,.numbers,.modes{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header,.row{justify-content:space-between}header{margin-bottom:22px}small,p{color:#526c67}small{font-weight:600}button,input,select{font:inherit;accent-color:#087663}button,select{border:1px solid #cadfd8;background:white;color:#115948;border-radius:11px;padding:9px 16px;cursor:pointer;font-weight:650}button[aria-pressed=true],.main{background:#126857;color:white;border-color:#126857}button:hover{box-shadow:0 0 0 3px #13785b22}:focus-visible{outline:3px solid #2960c4;outline-offset:3px}h1,h2,p{margin:0}h1{font-size:clamp(25px,3vw,36px);letter-spacing:-1px}h2{font-size:21px}.badge{letter-spacing:1.2px;color:#076850;font-size:14px;font-weight:bold}.panel{background:#fff;border:1px solid #dfe8e2;border-radius:23px;padding:24px;margin-bottom:18px}.ink{color:#075a4a}.diagram{display:grid;grid-template-columns:40fr 60fr;align-items:center;background:#f2f9f6;border-radius:18px;margin:14px 0;min-height:285px}svg{display:block;width:100%;height:auto;max-height:315px}text{font:600 14px system-ui;fill:#184b45}svg path,svg line{stroke-linejoin:round}.controls{display:grid;grid-template-columns:1fr 1fr;gap:30px}label{font-size:15px;font-weight:650}input[type=range]{width:100%;margin:10px 0;height:23px}output{font-variant-numeric:tabular-nums;color:#066751}.numbers{align-items:stretch;margin-top:14px}.numbers div{background:#f2f6f4;border-radius:14px;padding:12px 16px;flex:1 1 220px}.numbers b{display:block;font-size:19px}.tip{margin:16px 0 0;padding:13px 16px;border-radius:12px;background:#fff5df;color:#674210}.modes button{min-width:48px;padding:7px 15px}section p{margin-top:10px}#solve{font-size:18px;color:#17483e}#out{border-left:4px solid #21917a;padding-left:14px}#challenge{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}#quiz button{padding:8px 12px}footer{text-align:center;color:#677870;font-size:13px}#feedback{color:#126857;font-weight:600}[hidden]{display:none!important}
+*{box-sizing:border-box}body{margin:0;color:#143934;background:#f4f7f4;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1010px;margin:auto;padding:30px 22px}header,nav,.row,.numbers,.modes{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header,.row{justify-content:space-between}header{margin-bottom:22px}small,p{color:#526c67}small{font-weight:600}button,input,select{font:inherit;accent-color:#087663}button,select{border:1px solid #cadfd8;background:white;color:#115948;border-radius:11px;padding:9px 16px;cursor:pointer;font-weight:650}button[aria-pressed=true],.main{background:#126857;color:white;border-color:#126857}button:hover{box-shadow:0 0 0 3px #13785b22}:focus-visible{outline:3px solid #2960c4;outline-offset:3px}h1,h2,p{margin:0}h1{font-size:clamp(25px,3vw,36px);letter-spacing:-1px}h2{font-size:21px}.badge{letter-spacing:1.2px;color:#076850;font-size:14px;font-weight:bold}.panel{background:#fff;border:1px solid #dfe8e2;border-radius:23px;padding:24px;margin-bottom:18px}.ink{color:#075a4a}.diagram{display:grid;grid-template-columns:40fr 60fr;align-items:center;background:#f2f9f6;border-radius:18px;margin:14px 0;min-height:285px}svg{display:block;width:100%;height:auto;max-height:315px}#original text{font:600 14px system-ui;fill:#184b45}svg path,svg line{stroke-linejoin:round}.controls{display:grid;grid-template-columns:1fr 1fr;gap:30px}label{font-size:15px;font-weight:650}input[type=range]{width:100%;margin:10px 0;height:23px}output{font-variant-numeric:tabular-nums;color:#066751}.numbers{align-items:stretch;margin-top:14px}.numbers div{background:#f2f6f4;border-radius:14px;padding:12px 16px;flex:1 1 220px}.numbers b{display:block;font-size:19px}.tip{margin:16px 0 0;padding:13px 16px;border-radius:12px;background:#fff5df;color:#674210}.modes button{min-width:48px;padding:7px 15px}section p{margin-top:10px}#solve{font-size:18px;color:#17483e}#out{border-left:4px solid #21917a;padding-left:14px}#challenge{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}#quiz button{padding:8px 12px}footer{text-align:center;color:#677870;font-size:13px}#feedback{color:#126857;font-weight:600}[hidden]{display:none!important}
 .controls{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}.diagram svg,.controls>*{min-width:0}input[type=range]{margin-inline:0}
-@media(max-width:680px){main{padding:15px 11px}.panel{padding:15px}.diagram,.controls{grid-template-columns:minmax(0,1fr);gap:8px}.diagram svg:first-child{height:205px}.diagram svg:last-child{height:auto}svg text{font-size:18px}.numbers div{flex:1 1 140px}h2{font-size:18px}button{font-size:14px;padding:9px 13px}header{margin-bottom:12px}.modes button{padding:7px 12px}.numbers b{font-size:16px}#quiz .row{align-items:start}select{font-size:14px;max-width:100%}}
+@media(max-width:680px){main{padding:15px 11px}.panel{padding:15px}.diagram,.controls{grid-template-columns:minmax(0,1fr);gap:8px}.diagram svg:first-child{height:205px}.diagram svg:last-child{height:auto}#original svg text{font-size:18px}.numbers div{flex:1 1 140px}h2{font-size:18px}button{font-size:14px;padding:9px 13px}header{margin-bottom:12px}.modes button{padding:7px 12px}.numbers b{font-size:16px}#quiz .row{align-items:start}select{font-size:14px;max-width:100%}}
+
+#studio{border-bottom:1px solid #bcded3;background:#113f39;color:white}
+#studio .row{max-width:1010px;padding:15px 22px;margin:auto}
+#studio span{color:#ffce7b;font:700 26px Georgia}#studio select{min-width:0;max-width:100%;font-size:15px}
+#studio label{flex:1}#studio label b{margin-left:10px}
+#investigate .grid{display:grid;grid-template-columns:minmax(0,1.44fr) minmax(245px,1fr);gap:26px;margin:22px 0;align-items:center}
+#viewLab{background:#f5faf9;border:1px solid #dcebe6;border-radius:18px;padding:10px 0}
+#viewLab svg{max-height:340px}#handles label{display:block}#handles label+label{margin-top:14px}
+#handles select{display:block;margin-top:7px;width:100%;max-width:100%;font-size:15px}
+#handles output{float:right}#numbersLab{color:#0c5848;font-size:18px;font-weight:650;padding:14px 18px;background:#e2f5ec;border-radius:13px}
+#principle{margin-top:16px}#principle summary{cursor:pointer;color:#096151;font-weight:600}
+#investigate .panel{margin-bottom:10px}#record{border-top:1px dashed #cadfd8;padding-top:10px;margin-top:15px}
+@media(max-width:720px){#investigate .grid{grid-template-columns:minmax(0,1fr);gap:15px;margin:14px 0}#studio .row{padding:10px 14px}#studio select{width:100%}#studio label{flex-basis:100%}#numbersLab{font-size:16px;padding:10px}#viewLab{padding:1px 0}}
 </style>
 </head>
-<body><main>
+<body data-start="circle">
+<div id="studio"><div class="row"><label for="pick"><span>mini</span><b>动手实验室</b></label><select id="pick" aria-label="选择实验"><option value="circle">数学 · 拼圆与圆柱</option></select></div></div>
+<main hidden id="investigate">
+<header><div><div class="badge" id="labNumber"></div><h1 id="labName"></h1></div>
+<button id="restore">恢复初始条件</button></header>
+<section class="panel">
+<h2 id="mission"></h2>
+<p>先猜结果，再只改一个条件。看图和读数，检验自己的想法。</p>
+<div class="grid"><div id="viewLab"><svg id="picture" viewBox="0 0 360 224" role="img" aria-labelledby="labName numbersLab"></svg></div><div id="handles"></div></div>
+<div id="numbersLab" role="status"></div>
+<details id="principle"><summary>看看背后的原理</summary><p id="reason"></p></details>
+<div id="record" class="row"><button id="keep">记下本次读数</button><button id="nextLab" class="main">换一个实验 →</button></div><p id="baseline" role="status"></p>
+</section><footer>教学模型 · 读数仅供对照，不计成绩。切换或重置实验即清除对照。</footer>
+</main><main id="original">
 <header><div><div class="badge">mini　/　数学实验室</div><h1>从一条圆周，到一片面积</h1></div>
 <nav aria-label="选择实验"><button id="flat" aria-pressed="true">扇形拼图</button><button id="solid" aria-pressed="false">圆柱观察</button></nav></header>
 <section class="panel">
@@ -110,4 +136,403 @@ function quiz(){
 $('level').onchange=quiz;$('next').onclick=()=>{q=(q+2)%10+1;quiz()};
 $('hint').onclick=()=>{$('feedback').hidden=false};$('show').onclick=()=>{$('out').hidden=false};
 draw();quiz();
+
+(()=>{
+'use strict';
+const labs=new Map(), el=id=>document.getElementById(id);
+function lab(id,title,question,controls,render){
+ labs.set(id,{title,question,controls,render});
+}
+function txt(x,y,s,c='#183449',size=13,anchor='middle'){
+ return '<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" fill="'+c+'" font-size="'+size+'" font-weight="600">'+String(s).replaceAll('&','&amp;').replaceAll('<','&lt;')+'</text>';
+}
+const line=(x,y,u,v,c='#183449',w=2)=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+c+'" stroke-width="'+w+'"/>';
+const num=(n,d=2)=>Number(n.toFixed(d));
+lab('PM5.1','分饼挑战','每张饼切得一样。拿 6 块，怎样让它们刚好拼成一整张？',
+  [['每张均分',4,12,1,8,'份'],['一共拿',1,8,1,6,'块']],([n,m])=>{
+  let svg='';
+  for(let j=0;j<2;j++){
+    const x=97+166*j, count=Math.max(0,Math.min(n,m-j*n));
+    const point=i=>[x+71*Math.sin(2*Math.PI*i/n),99-71*Math.cos(2*Math.PI*i/n)];
+    for(let i=0;i<n;i++){
+      const color=i<count?(j?'#365bb5':'#087f77'):'#dce7eb';
+      svg+=`<path d="M${x} 99L${point(i)}A71 71 0 0 1 ${point(i+1)}Z" fill="${color}" stroke="white" stroke-width="2"/>`;
+    }
+    svg+=txt(x,198,`第${j+1}张 · 取 ${count} 块`);
+  }
+  const whole=m===2*n?'够两整张。':m>n?`拼好一张还多 ${m-n} 块。`:m===n?'刚好拼满一张。':`再拿 ${n-m} 块才够一张。`;
+  return [svg,`每块占一张的 1/${n}，共取 ${m}/${n} 张。`,whole+'拿的块数不变时，每张切得越细，拿到的饼就越少。'];
+});
+
+lab('JM5.4','外角侦探','把外角固定在 125°，改变 ∠A。哪个内角会一直保持 55°？',
+  [['B 处外角',100,145,1,125,'°'],['内角 A',35,65,1,53,'°']],([e,a])=>{
+  const b=180-e,c=e-a,rad=Math.PI/180,u=1/Math.tan(a*rad),v=1/Math.tan(b*rad);
+  const h=Math.min(136,232/(u+v)),x=155-h*(u+v)/2,y=172,z=x+h*u,w=z+h*v;
+  function sector(px,py,from,to,color){
+    const p=t=>[px+29*Math.cos(t*rad),py-29*Math.sin(t*rad)];
+    return `<path d="M${px} ${py}L${p(from)}A29 29 0 0 0 ${p(to)}Z" fill="${color}" fill-opacity=".25"/>`;
+  }
+  const svg=`<path d="M${x} ${y}H${w}L${z} ${y-h}Z" fill="#eaf3ff"/>`+
+    sector(x,y,0,a,'#087f77')+sector(w,y,e,180,'#bb4d20')+sector(z,y-h,a+180,e+180,'#365bb5')+
+    sector(w,y,0,e,'#7353ac')+line(x,y,343,y)+line(x,y,z,y-h)+line(z,y-h,w,y)+
+    txt(x,196,`A · ${a}°`,'#087f77')+txt(w,196,`B · ${b}°`,'#bb4d20')+
+    txt(z,y-h-12,`C · ${c}°`,'#365bb5')+txt(w+44,132,`外角 ${e}°`,'#604298');
+  return [svg,`∠C = ${e}° − ${a}° = ${c}°，∠B = 180° − ${e}° = ${b}°。`,
+    '外角与 ∠B 合成平角，它又等于两个不相邻内角 ∠A 与 ∠C 的和。'];
+});
+
+lab('PM7.6','方程天平','调节每个方块的重量让天平平衡。两边再同时拿走 6 克，会发生什么？',
+  [['每个 x 的质量',1,7,1,2,'克'],['每侧拿走',0,6,1,0,'克']],([x,t])=>{
+  const n=6-t,r=14-t,l=2*x+n,d=(l-r)*4;
+  let svg=txt(180,21,`目标　2x${n?' + '+n:''} = ${r}`)+
+    '<path d="M180 63L165 190H195Z" fill="#b2c6d5"/>'+line(150,191,210,191,'#183449',5);
+  const dx=Math.sqrt(91**2-d*d);
+  svg+=line(180-dx,63+d,180+dx,63-d,'#365bb5',5)+'<circle cx="180" cy="63" r="6" fill="#183449"/>';
+  function tray(cx,cy,count,left){
+    const y=cy+97;
+    let s=line(cx,cy,cx-65,y,'#849fae',1.5)+line(cx,cy,cx+65,y,'#849fae',1.5)+
+      line(cx-68,y,cx+68,y,'#183449',4)+txt(cx,y+22,(left?l:r)+' 克');
+    for(let i=0;i<count;i++){
+      const row=Math.floor(i/7),cols=Math.min(count-row*7,7);
+      s+=`<rect x="${cx+(i%7-cols/2)*13+1}" y="${y-14-row*13}" width="11" height="11" rx="2" fill="#bb4d20"/>`;
+    }
+    if(left)for(const offset of [-15,15]){
+      const top=y-(count?44:30);
+      s+=`<rect x="${cx+offset-13}" y="${top}" width="26" height="26" rx="4" fill="#087f77"/>`+txt(cx+offset,top+18,'x','white',16);
+    }
+    return s;
+  }
+  svg+=tray(180-dx,63+d,n,true)+tray(180+dx,63-d,r,false);
+  return [svg,`每个小砝码 1 克。${l===r?'两侧平衡。':(l>r?'左':'右')+'边重 '+Math.abs(l-r)+' 克。'}`,
+    l!==r?'两边拿走相同的质量，差值不变。试着调整 x。':n?'两边再拿走相同数量的小砝码，平衡依然保持。':'两个相同的方块共 8 克，每个 4 克。'];
+});
+
+lab('JM4.3','直线变形记','让直线经过原点，再试着让它从左向右下降。哪些参数变了？',
+  [['斜率 k',-2,2,1,2,''],['截距 b',-3,3,1,3,''],['动点 x',-2,2,1,2,'']],([k,b,x])=>{
+  const X=i=>180+13*i,Y=i=>112-13*i,y=k*x+b;
+  let svg='';
+  for(let i=-10;i<=10;i++)svg+=line(X(i),Y(7),X(i),Y(-7),'#dae4ec',1);
+  for(let i=-7;i<=7;i++)svg+=line(X(-10),Y(i),X(10),Y(i),'#dae4ec',1);
+  svg+=line(42,112,322,112)+line(180,209,180,10)+
+    '<path d="M316 108L324 112L316 116ZM176 15L180 7L184 15Z" fill="#183449"/>'+
+    txt(336,116,'x')+txt(194,16,'y')+txt(170,127,'0',undefined,12);
+  const x1=k?Math.min((-7-b)/k,(7-b)/k):-10,x2=k?Math.max((-7-b)/k,(7-b)/k):10;
+  svg+=line(X(x1),Y(k*x1+b),X(x2),Y(k*x2+b),'#087f77',3);
+  if(x&&y)svg+=`<path d="M${X(x)} 112 V${Y(y)} H180" stroke="#bb4d20" stroke-width="1.5" stroke-dasharray="3 3" fill="none"/>`;
+  svg+='<g stroke="white" stroke-width="3" paint-order="stroke">';
+  for(let i=-8;i<=8;i+=2){
+    if(!i)continue;
+    svg+=txt(X(i),128,String(i),undefined,12);
+    if(Math.abs(i)<7)svg+=txt(173,Y(i)+4,String(i),undefined,12,'end');
+  }
+  svg+=`</g><circle cx="${X(x)}" cy="${Y(y)}" r="5" fill="#bb4d20" stroke="white" stroke-width="1.5"/>`;
+  const formula=k?(k===1?'':k===-1?'−':k)+'x'+(b>0?' + '+b:b<0?' − '+(-b):''):b;
+  return [svg,`y = ${formula}　·　动点 (${x}, ${y})　·　与纵轴交于 (0, ${b})`,
+    !k?'k = 0 时图象是水平线，此时为常数函数。':`x 每增加 1，y 就${k>0?'增加':'减少'} ${Math.abs(k)}。${b?'把 b 调到 0，观察交点。':'此时是正比例函数。'}`];
+});
+
+lab('PM9.3','搭积木算体积','先把积木搭成棱长 2 厘米的正方体。只把高度加倍和三条棱都加倍，体积各变成几倍？',
+  [['长',1,6,1,2,'厘米'],['宽',1,6,1,2,'厘米'],['高',1,6,1,2,'厘米']],([l,w,h])=>{
+  const x=180+7*(w-l),y=102-4*(l+w)-8*h;
+  const point=(a,b,c)=>[x+14*(a-b),y+8*(a+b)+16*c];
+  let svg='';
+  function face(m,n,project,fill){
+    svg+=`<polygon points="${[project(0,0),project(m,0),project(m,n),project(0,n)].join(' ')}" fill="${fill}"/>`;
+    for(let i=0;i<=m;i++)svg+=line(...project(i,0),...project(i,n),'#28546b',1);
+    for(let i=0;i<=n;i++)svg+=line(...project(0,i),...project(m,i),'#28546b',1);
+  }
+  face(l,w,(a,b)=>point(a,b,0),'#c6f1e9');
+  face(l,h,(a,c)=>point(a,w,c),'#73c9bc');
+  face(w,h,(b,c)=>point(l,b,c),'#86a6e9');
+  const [lx,ly]=point(l/2,w,h),[wx,wy]=point(l,w/2,h),[hx,hy]=point(l,0,h/2);
+  svg+=txt(lx-18,ly+21,'长 '+l)+txt(wx+18,wy+21,'宽 '+w)+txt(hx+9,hy+4,'高 '+h,undefined,13,'start');
+  return [svg,`每层 ${l*w} 块 × ${h} 层，共 ${l*w*h} 块。体积 ${l*w*h} cm³，表面积 ${2*(l*w+l*h+w*h)} cm²。`,
+    '每块占 1 cm³。长 × 宽得到一层的块数，再乘高，隐藏在内部的积木也都算上了。'];
+});
+
+{
+  const coins=Array.from({length:3},()=>{
+    let heads=0;
+    return Array.from({length:500},()=>heads+=Math.random()<0.5?1:0);
+  });
+  lab('JM8.6','抛硬币实验','换组观察。抛得越多，正面频率就一定每次都更靠近 50% 吗？',
+    [['抛掷次数',10,500,10,50,'次'],['实验组',0,2,1,0,['甲','乙','丙']]],([n,g])=>{
+    const sample=coins[g],heads=sample[n-1],Y=p=>177-140*p;
+    let svg=txt(53,20,'正面频率','#183449',13,'start')+txt(330,20,'理论值 50%','#bb4d20',13,'end');
+    for(let i=0;i<=4;i++){
+      const y=Y(i/4);
+      svg+=txt(44,y+4,(i*25)+'%',undefined,12,'end')+line(53,y,330,y,'#d4e0e7',1);
+    }
+    const path=sample.slice(0,n).map((v,i)=>[53+277*(i+1)/n,Y(v/(i+1))]);
+    svg+=`<polyline fill="none" stroke="#087f77" stroke-width="2" points="${path.join(' ')}"/>
+      <path d="M53 107H330" stroke="#bb4d20" stroke-width="2" stroke-dasharray="6 4"/>
+      <circle cx="330" cy="${Y(heads/n)}" r="4.5" fill="#087f77" stroke="white"/>`;
+    svg+=txt(53,200,'0')+txt(191,200,String(n/2))+txt(330,200,n+' 次');
+    return [svg,`正面 ${heads} 次，反面 ${n-heads} 次。正面频率约为 ${num(100*heads/n)}%。`,
+      '每组模拟一枚均匀硬币的独立抛掷。增加次数会接着原序列抛，频率通常趋于稳定，途中仍会波动。'];
+  });
+}
+
+{
+const teal='#087f77', blue='#365bb5', rust='#bb4d20', ink='#183449';
+function arrow(x,y,u,v,c){
+  const angle=Math.atan2(v-y,u-x)*180/Math.PI;
+  return line(x,y,u,v,c,3)+'<path d="M1 0L-9 -5V5Z" fill="'+c+'" transform="translate('+u+' '+v+') rotate('+angle+')"/>';
+}
+function dot(x,y,c,r=4){
+  return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';
+}
+function rayDiagram(a,b,mirror,above,below){
+  const reflected=mirror||b===null, h=mirror?161:112, length=mirror?136:99;
+  function ray(deg,dx,dy,enter,c){
+    const rad=deg*Math.PI/180, x=dx*Math.sin(rad), y=dy*Math.cos(rad);
+    const head=length*(enter ? .43 : .75), tail=head+(enter?20:-20);
+    const arc=deg?'<path d="M180 '+(h+dy*35)+' A35 35 0 0 '+(dx===dy?0:1)+' '+(180+x*35)+' '+(h+y*35)+'" fill="none" stroke="'+c+'" stroke-width="2"/>':'';
+    return arc+line(180,h,180+x*length,h+y*length,c,2.5)+arrow(180+x*tail,h+y*tail,180+x*head,h+y*head,c);
+  }
+  return '<rect x="8" y="'+h+'" width="344" height="'+(mirror?10:105)+'" fill="'+(mirror?'#bed5de':'#dbeef4')+'"/>'+
+    line(8,h,352,h,ink,2)+'<path d="M180 5V215" stroke="#5e7986" stroke-dasharray="5 4"/>'+
+    txt(46,23,above,ink,14)+txt(46,h+29,below,ink,14)+
+    txt(314,23,'入射光',rust)+txt(314,46,reflected?'反射光':'折射光',teal)+txt(314,207,'虚线为法线')+
+    ray(a,-1,-1,true,rust)+ray(b??a,1,reflected?-1:1,false,teal)+
+    (mirror&&a===0?arrow(180,104,180,128,rust):'')+dot(180,h,ink,3.5);
+}
+lab('JP3.2','镜面反射','入射光与镜面夹 30° 时，怎样调出对应的反射角？',
+  [['入射角',0,80,1,60,'°']],([a])=>[
+    rayDiagram(a,a,true,'空气','平面镜'),
+    '与镜面夹角 '+(90-a)+'° · 入射角 '+a+'° · 反射角 '+a+'°',
+    a?'角度从法线量起，法线两侧的入射角和反射角相等。':'垂直照射时，两条光线重合，光沿原路返回。'
+  ]);
+lab('JP3.4','穿过界面的光','光从玻璃射向空气，入射角从 41° 增到 42° 会怎样？',
+  [['方向',0,2,1,0,['空气入水','空气入玻璃','玻璃入空气']],['入射角',0,80,1,45,'°']],([mode,a])=>{
+    const [above,n1,below,n2]=[['空气',1,'水',1.33],['空气',1,'玻璃',1.5],['玻璃',1.5,'空气',1]][mode];
+    const s=n1*Math.sin(a*Math.PI/180)/n2, b=s>1?null:Math.asin(s)*180/Math.PI;
+    return [rayDiagram(a,b,false,above,below),
+      '折射率 '+n1+' → '+n2+' · '+(b===null?'全反射，反射角 '+a+'°':'折射角 '+num(b,1)+'°'),
+      b===null?'入射角超过临界角（约 41.81°），光在玻璃内全反射。':
+        (a===0?'垂直入射时，传播方向不变。':b<a?'进入折射率更大的介质，光靠近法线。':'进入折射率更小的介质，光远离法线。')+'图中省略部分反射光。'];
+  });
+lab('JP2.8','杠杆与动滑轮','把重物改挂在动滑轮下，再把动力臂加倍，手上的力变为原来的几分之几？',
+  [['挂法',0,1,1,0,['直接挂','动滑轮']],['动力臂',0.5,2,0.25,1,'m'],['重力',20,100,10,80,'N']],([wheel,arm,G])=>{
+    const T=G/(wheel+1), F=T/arm, left=198-80*arm, load=wheel?299:278;
+    const rope=wheel?line(295,65,345,65,ink,5)+line(320,65,320,127,ink)+
+      dot(load,127,'#9ad9d1',21)+'<path d="M278 127a21 21 0 0 0 42 0" stroke="'+ink+'" stroke-width="2" fill="none"/>'+dot(load,127,ink,4):'';
+    return [line(left,41,198,41,teal)+line(198,41,278,41,rust)+dot(198,41,ink,3)+
+      txt((left+198)/2,30,arm+' m',teal)+txt(238,30,'1 m',rust)+
+      '<path d="M198 69l-16 30h32Z" fill="#96b7c8"/>'+line(left,69,278,69,ink,8)+dot(198,69,'#fff',3)+
+      arrow(left,69,left,119,teal)+txt(left,138,'F',teal,15)+txt(198,117,'支点')+
+      line(278,69,278,127,ink)+rope+line(load,127,load,162,ink)+
+      '<rect x="'+(load-34)+'" y="162" width="68" height="38" rx="5" fill="'+blue+'"/>'+txt(load,186,G+' N','#fff',15)+
+      txt(27,176,'向下按压',teal,13,'start')+txt(27,199,'F ≈ '+num(F)+' N',teal,18,'start'),
+      '绳拉力 '+T+' N · 平衡所需按力约 '+num(F)+' N',
+      '忽略杆、绳、轮的重量和摩擦。杆水平静止，'+(wheel?'两段竖绳均分重力，':'右端绳拉力等于重力，')+'按力 × 动力臂 = 绳拉力 × 1 m。'];
+  });
+lab('JP4.2','串并联电路','断开 B 旁的开关，哪种接法能让 A 仍有电流？',
+  [['接法',0,1,1,1,['串联','并联']],['开关',0,1,1,1,['断开','闭合']],['电压',1,12,1,6,'V']],([parallel,closed,U])=>{
+    const IA=parallel?U/5:closed?U/25:0, IB=closed?(parallel?U/20:IA):0;
+    function resistor(x,y,name,I){
+      const c=I?teal:'#637880';
+      return '<rect x="'+(x-31)+'" y="'+(y-12)+'" width="62" height="24" rx="2" fill="'+c+'"/>'+
+        txt(x,y+5,name,'#fff')+txt(x,y-21,num(I)+' A',c,14);
+    }
+    const y=parallel?119:53;
+    return [line(36,183,36,53)+line(324,183,324,53)+line(36,53,parallel?324:247,53)+
+      (parallel?line(36,y,247,y)+dot(36,y,ink)+dot(324,y,ink):'')+
+      resistor(parallel?156:93,53,'A  5 Ω',IA)+resistor(parallel?156:188,y,'B  20 Ω',IB)+
+      line(290,y,324,y)+line(247,y,290,closed?y:y-25,closed?teal:rust,3)+dot(247,y,ink)+dot(290,y,ink)+
+      txt(269,y+25,closed?'闭合':'断开',closed?teal:rust)+
+      line(36,183,173,183)+line(187,183,324,183)+line(173,164,173,202,ink,3)+line(187,173,187,193,ink,6)+
+      txt(158,174,'+',rust,16)+txt(202,174,'−',blue,16)+txt(180,217,U+' V'),
+      'A 中 '+num(IA)+' A · B 中 '+num(IB)+' A · 总电流 '+num(parallel?IA+IB:IA)+' A',
+      '理想电源和导线。'+(parallel?'并联各支路独立，总电流等于各支路电流之和。':'串联只有一条通路，各处电流相等，一处断开全路无电流。')];
+  });
+lab('JP2.4','方块浮沉','同一个方块，怎样让它在一种液体中下沉，在另一种液体中漂浮？',
+  [['方块质量',400,1400,100,800,'g'],['液体',0,2,1,1,['油','水','盐水']]],([mass,fluid])=>{
+    const rho=[800,1000,1200][fluid], G=mass/100, B=Math.min(mass,rho)/100, displaced=B*100/rho;
+    const state=mass<rho?'漂浮':mass===rho?'悬浮':'下沉', y=mass<rho?80-76*(1-mass/rho):mass===rho?94:116;
+    return ['<rect x="24" y="80" width="312" height="128" fill="'+['#f9e8bd','#cce9fa','#b9e7e0'][fluid]+'"/>'+
+      '<path d="M23 41V209H337V41" stroke="#567792" stroke-width="3" fill="none"/>'+
+      '<rect x="142" y="'+y+'" width="76" height="76" fill="'+blue+'"/>'+
+      line(24,80,336,80,teal,2)+txt(180,y+43,mass+' g','#fff',15)+
+      txt(79,25,'浮力 '+B+' N',teal,14)+txt(281,25,'重力 '+G+' N',rust,14)+
+      arrow(79,122,79,122-5*B,teal)+arrow(281,122,281,122+5*G,rust)+
+      txt(79,144,'向上',teal)+txt(281,111,'向下',rust),
+      state+' · 液体密度 '+rho+' kg/m³ · 排开体积 '+num(displaced,3)+' L',
+      '体积 1 L，g = 10 N/kg。'+(B<G?'浸没时浮力小于重力，图示下沉途中，尚未触底。':mass===rho?'物体与液体等密度，完全浸没静止时可悬浮。':'漂浮时浮力等于重力，排开的液体与方块等质量。')];
+  });
+lab('HP2.1','平抛轨迹','从同一高度水平抛出小球，初速度加倍，落地时间会改变吗？',
+  [['高度',1,20,1,15,'m'],['水平初速度',1,14,1,7,'m/s'],['飞行进度',0,100,1,60,'%']],([h,v,p])=>{
+    const T=Math.sqrt(h/5), t=T*p/100, x0=45, z=8.5, y0=190-z*h, end=x0+v*T*z;
+    let grid='', marks='';
+    for(let m=0;m<=20;m+=5){
+      const y=190-m*z;
+      grid+=line(x0,y,335,y,'#d0dfe6',1)+txt(35,y+4,m,ink,12,'end');
+    }
+    for(let m=0;m<=30;m+=5){
+      const x=x0+m*z;
+      grid+=line(x,20,x,190,'#d0dfe6',1)+txt(x,208,m,ink,12);
+    }
+    for(let n=1;n<10;n++) marks+=dot(x0+v*T*z*n/10,y0+z*h*n*n/100,blue,2.8);
+    const X=x0+v*t*z,Y=y0+5*t*t*z;
+    return [grid+line(x0,15,x0,190)+line(x0,190,339,190)+txt(314,36,'高度 / m',ink,12)+txt(216,222,'水平距离 / m',ink,12)+
+      '<path d="M'+x0+' '+y0+' Q'+(end+x0)/2+' '+y0+' '+end+' 190" stroke="'+blue+'" stroke-width="2" fill="none"/>'+
+      marks+dot(x0,y0,teal,4)+dot(end,190,teal,4)+dot(X,Y,rust,6),
+      '已飞 '+num(t)+' s · 水平位移 '+num(v*t)+' m · 离地 '+num(h*(1-p*p/10000))+' m',
+      '忽略空气阻力，g = 10 m/s²。落地用时约 '+num(T)+' s，水平射程约 '+num(v*T)+' m。蓝点等时，水平间距相等。'];
+  });
+}
+
+lab('JQ1.5','原子结构','把碳 12 换成碳 13，哪种粒子的数目会变？',
+  [['原子',0,5,1,2,['氢 1','氢 2','碳 12','碳 13','氧 16','氖 20']]], ([i])=>{
+  const [symbol,p,n]=[['H',1,0],['H',1,1],['C',6,6],['C',6,7],['O',8,8],['Ne',10,10]][i]
+  const counts=[Math.min(p,2),Math.max(p-2,0)]
+  let svg='<circle cx="108" cy="112" r="27" fill="#183449"/>'+txt(108,119,symbol,'white',21)
+  counts.forEach((count,k)=>{
+    if(!count)return
+    const r=k?85:49
+    svg+='<circle cx="108" cy="112" r="'+r+'" fill="none" stroke="#9fbdd4" stroke-width="1.5"/>'
+    for(let j=0;j<count;j++){
+      const a=2*Math.PI*j/count+(k?Math.PI/4:0)
+      const x=108+r*Math.cos(a),y=112+r*Math.sin(a)
+      svg+='<circle cx="'+x+'" cy="'+y+'" r="9" fill="#365bb5"/>'+line(x-4,y,x+4,y,'white')
+    }
+  })
+  svg+=txt(274,40,'中性原子','#183449',16)
+  ;[['质子',p,'#bb4d20'],['中子',n,'#087f77'],['电子',p,'#365bb5']].forEach(([label,count,c],k)=>{
+    const y=76+k*46
+    svg+=txt(219,y,label,c,14,'start')+txt(328,y,count+' 个',c,14,'end')
+    for(let j=0;j<count;j++)svg+='<rect x="'+(219+11*j)+'" y="'+(y+7)+'" width="8" height="8" rx="2" fill="'+c+'"/>'
+  })
+  return [svg,'质量数 '+(p+n)+' ＝ '+p+' 个质子 ＋ '+n+' 个中子。电子分层数目为 '+counts.filter(Boolean).join('、')+'。','质子数决定元素种类。中性原子的电子数等于质子数。圆环只表示电子层，不代表实际轨迹。']
+})
+
+lab('JQ1.4','拼装水分子','用 5 枚氢球和 3 枚氧球，最多能拼出几个完整的水分子？',
+  [['氢球 H',0,8,1,5,'枚'],['氧球 O',0,4,1,3,'枚']], ([h,o])=>{
+  const m=Math.min(Math.floor(h/2),o)
+  const bead=(x,y,k)=>'<circle cx="'+x+'" cy="'+y+'" r="'+(k==='H'?11:14)+'" fill="'+(k==='H'?'#365bb5':'#087f77')+'"/>'+txt(x,y+5,k,'white',14)
+  let svg=txt(180,23,'H₂O  ·  一组两个 H、一个 O')
+  for(let k=0;k<4;k++){
+    const x=48+88*k
+    svg+='<rect x="'+(x-39)+'" y="38" width="78" height="79" rx="14" fill="none" stroke="#9fbdd4" stroke-dasharray="4 3"/>'
+    if(k<m)svg+=line(x-24,88,x,69)+line(x,69,x+24,88)+bead(x,69,'O')+bead(x-24,88,'H')+bead(x+24,88,'H')
+    else svg+=txt(x,82,'空位','#466071')
+  }
+  svg+=txt(58,155,'剩余 H','#365bb5',13,'end')+txt(58,199,'剩余 O','#087f77',13,'end')
+  for(let j=0;j<h-2*m;j++)svg+=bead(88+j*34,150,'H')
+  for(let j=0;j<o-m;j++)svg+=bead(88+j*34,194,'O')
+  const need=[h-2*m<2?(2-h+2*m)+' 枚氢球':'',o===m?'1 枚氧球':''].filter(Boolean)
+  return [svg,'拼成 '+m+' 组 H₂O，剩余 '+(h-2*m)+' 枚氢球、'+(o-m)+' 枚氧球。','再拼一组还差 '+need.join('和')+'。这里只数模型球，不表示实际反应过程。']
+})
+
+lab('JQ2.2','方程式配平','怎样只调系数，就让左右两边的每种原子数相等？',
+  [['H₂ 系数',1,6,1,1,''],['O₂ 系数',1,6,1,1,''],['H₂O 系数',1,6,1,1,'']], ([a,b,c])=>{
+  const coef=k=>k===1?'':k
+  const eq=coef(a)+'H₂ ＋ '+coef(b)+'O₂ → '+coef(c)+'H₂O'
+  let svg=txt(180,34,eq,'#183449',21)+txt(100,66,'左边','#365bb5')+txt(260,66,'右边','#087f77')
+  ;[['H',2*a,2*c],['O',2*b,c]].forEach(([key,l,r],i)=>{
+    const y=93+70*i
+    svg+=txt(180,y+5,key,'#183449',17)
+    for(let j=0;j<l;j++)svg+='<circle cx="'+(153-12*j)+'" cy="'+y+'" r="5" fill="#365bb5"/>'
+    for(let j=0;j<r;j++)svg+='<circle cx="'+(207+12*j)+'" cy="'+y+'" r="5" fill="#087f77"/>'
+    svg+=txt(180,y+31,l+(l===r?' ＝ ':l<r?' ＜ ':' ＞ ')+r,l===r?'#087f77':'#bb4d20',15)
+  })
+  const ok=a===c&&2*b===c
+  return [svg,'氢原子 '+2*a+' 对 '+2*c+'，氧原子 '+2*b+' 对 '+c+'。这是计数模型，省略反应条件。',ok?(b===1?'已得到最简整数比。两边各有 4 个氢原子和 2 个氧原子。':'已经配平。试试把三个系数同时除以 '+b+'，化为最简整数比。'):(a!==c?'先对齐氢。一个 H₂ 和一个 H₂O 都有两个氢原子。':'氢已对齐。一个 O₂ 对应两个 H₂O 的氧，调节时记得回查氢。')]
+})
+
+lab('JB2.5','光合与呼吸','把光照从零调高，叶片什么时候由释放二氧化碳变成吸收？',
+  [['相对光照',0,10,0.5,3,''],['相对 CO₂ 供应',1,10,1,6,'']], ([light,cap])=>{
+  const gross=x=>Math.min(1.5*x,cap),value=gross(light)-2
+  const X=x=>55+27*x,Y=y=>154-15*y
+  let svg=txt(15,20,'CO₂ 净吸收速率（相对值）','#183449',13,'start')+txt(335,20,'模型数据','#567181',12,'end')
+  for(let j=-2;j<=8;j+=2)svg+=line(55,Y(j),325,Y(j),j===0?'#183449':'#d2dfea',1)+txt(41,Y(j)+4,String(j),'#183449',12,'end')
+  svg+=line(55,Y(-2),55,Y(8),'#183449',1)
+  for(let j=0;j<=10;j+=2)svg+=txt(X(j),202,String(j),'#183449',12)
+  const x=X(light),y=Y(value),k=X(cap/1.5),top=Y(cap-2)
+  svg+=txt(190,221,'相对光照','#183449',12)+line(55,184,k,top,'#087f77',3)+line(k,top,325,top,'#087f77',3)
+  svg+='<path d="M'+x+' 184V'+y+'H55" stroke="#bb4d20" stroke-dasharray="4 3" fill="none"/><circle cx="'+x+'" cy="'+y+'" r="6" fill="#bb4d20" stroke="white" stroke-width="2"/>'
+  return [svg,'总光合固定 '+num(gross(light))+'，呼吸释放 2，净值 '+num(value)+'。'+(value>0?'叶片净吸收 CO₂。':value<0?'叶片净释放 CO₂。':'吸收与释放相抵。'),'示意模型取总光合速率为光照的 1.5 倍与 CO₂ 供应量中的较小值，呼吸速率固定为 2。真实曲线受多种因素影响。']
+})
+
+lab('JB3.3','跟着血液走','跟着一滴血走一圈，肺动脉里的血含氧量一定高吗？',
+  [['循环站点',1,10,1,1,' / 10']], ([step])=>{
+  const nodes=['右心房','右心室','肺动脉','肺部毛细血管','肺静脉','左心房','左心室','主动脉','全身毛细血管','腔静脉']
+  const pos=[[61,132],[61,94],[61,56],[180,20],[299,56],[299,94],[299,132],[299,170],[180,204],[61,170]]
+  const i=step-1,blue='#365bb5',red='#bb4d20'
+  const note=['汇入右心房','泵向肺动脉','离开心脏','吸收氧气','流回心脏','汇入左心房','泵向主动脉','离开心脏','交付氧气','流回心脏']
+  const oxygen=i===3?'氧增多':i===8?'氧减少':i<3||i===9?'含氧较少':'含氧较多'
+  let svg=''
+  pos.forEach(([x,y],j)=>{
+    const [u,v]=pos[(j+1)%10],c=j>=3&&j<8?red:blue
+    const horizontal=u!==x&&(v===20||v===204)
+    const d=horizontal?'M'+x+' '+y+'V'+v+'H'+u:'M'+x+' '+y+'H'+u+'V'+v
+    const angle=horizontal?(u>x?0:180):(v>y?90:-90)
+    const ax=horizontal?u+(x>u?55:-55):u,ay=horizontal?v:v+(y>v?13:-13)
+    svg+='<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="2"/><path d="M0 0L-8 -4V4Z" fill="'+c+'" transform="translate('+ax+' '+ay+') rotate('+angle+')"/>'
+  })
+  pos.forEach(([x,y],j)=>{
+    const color=j===3||j===8?'#087f77':j<3||j===9?blue:red
+    svg+='<rect x="'+(x-54)+'" y="'+(y-12)+'" width="108" height="24" rx="9" fill="'+(i===j?color:'white')+'" stroke="'+color+'" stroke-width="1.5"/>'+txt(x,y+5,nodes[j],i===j?'white':color)
+  })
+  svg+=txt(180,85,'第 '+step+' 站','#567181')+txt(180,115,oxygen,'#183449',16)+txt(180,140,note[i])
+  return [svg,nodes[i]+' → '+nodes[(i+1)%10]+'。'+(i===3?'血液在肺部吸收氧气。':i===8?'血液向组织供氧。':'这里的血液'+oxygen+'。'),'简化主循环。动脉把血液送离心脏，静脉把血液送回心脏，名称由流向决定。']
+})
+
+lab('JB2.7','池塘食物网','假如池塘里的小虾消失，哪些通往鱼的食物链还能保留？',
+  [['鱼的种类',1,3,1,2,'种'],['池塘变化',0,3,1,0,['都在','小虾消失','水蚤消失','两者都消失']]], ([count,event])=>{
+  const live=[!(event&1),!(event&2)],rows=[[110],[76,144],[48,110,172]][count-1]
+  const node=(x,y,label,active=true)=>{
+    const c=active?'#087f77':'#455869'
+    return '<rect x="'+(x-37)+'" y="'+(y-17)+'" width="74" height="34" fill="'+(active?'#e3f7f2':'#edf0f3')+'" stroke="'+c+'" rx="12"/>'+txt(x,y+5,label,c,13)
+  }
+  const arrow=(x,y,u,v)=>line(x,y,u-8,v,'#365bb5',2)+'<path d="M'+u+' '+v+'l-9 -4v8Z" fill="#365bb5"/>'
+  let svg=txt(49,21,'生产者')+txt(177,21,'吃藻类')+txt(311,21,'吃小动物')+node(49,110,'水藻')
+  rows.forEach((y,j)=>{svg+=node(311,y,['鱼甲','鱼乙','鱼丙'][j])})
+  live.forEach((active,k)=>{
+    const y=69+82*k
+    svg+=node(177,y,['小虾','水蚤'][k]+(active?'':'消失'),active)
+    if(active){
+      svg+=arrow(86,110,139,y)
+      rows.forEach(v=>{svg+=arrow(214,y,273,v)})
+    }
+  })
+  const n=live.filter(Boolean).length
+  svg+=txt(180,215,'箭头从食物指向吃它的生物。','#183449',12)
+  return [svg,'可走通 '+n+' × '+count+' ＝ '+n*count+' 条从水藻到鱼的食物链。','假设每种鱼都能吃这两种小动物。图中只统计取食路径，不能据此断定鱼的数量会如何变化。']
+})
+
+const pick=el('pick'),subjects={PM:'数学',JM:'数学',JP:'物理',HP:'物理',JQ:'化学',JB:'生物'};
+for(const [id,t] of labs)pick.add(new Option(subjects[id.slice(0,2)]+' · '+t.title+'  '+id,id));
+function choose(){
+ const id=pick.value,t=labs.get(id);
+ el('original').hidden=!!t; el('investigate').hidden=!t;
+ if(!t)return;
+ el('labNumber').textContent=subjects[id.slice(0,2)]+'  /  '+id;
+ el('labName').textContent=t.title;el('mission').textContent=t.question;
+ el('baseline').textContent='';el('principle').open=false;
+ const handles=el('handles');handles.replaceChildren();
+ const controls=t.controls.map(([title,min,max,step,initial,unit],i)=>{
+  const label=document.createElement('label'),choice=Array.isArray(unit),input=document.createElement(choice?'select':'input');
+  input.id='parameter'+i;input.setAttribute('aria-label',title);label.htmlFor=input.id;
+  const value=document.createElement('output');
+  if(choice)unit.forEach((s,j)=>input.add(new Option(s,j+min)));
+  else Object.assign(input,{type:'range',min,max,step});
+  label.append(title,value,input);handles.append(label);input.value=initial;
+  input.oninput=update;
+  return {input,value,title,format:()=>choice?input.selectedOptions[0].text:input.value+' '+unit};
+ });
+ function update(){
+  const [picture,reading,why]=t.render(controls.map(c=>Number(c.input.value)));
+  controls.forEach(c=>{if(c.input.type==='range'){c.value.textContent=c.format();c.input.setAttribute('aria-valuetext',c.format())}});
+  el('picture').innerHTML=picture;el('numbersLab').textContent=reading;el('reason').textContent=why;
+ }
+ el('keep').onclick=()=>{el('baseline').textContent='对照组　'+controls.map(c=>c.title+' '+c.format()).join(' · ')+' → '+el('numbersLab').textContent};
+ update();
+}
+pick.onchange=choose;el('restore').onclick=choose;
+el('nextLab').onclick=()=>{pick.selectedIndex=pick.selectedIndex%(pick.length-1)+1;choose();el('labName').scrollIntoView({block:'nearest'})};
+const requested=location.hash.slice(1)||document.body.dataset.start;
+pick.value=labs.has(requested)?requested:'circle';
+choose();
+})();
 </script></body></html>
