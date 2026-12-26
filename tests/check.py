@@ -31,8 +31,8 @@ for folder, names in {
 def packages():
     pages = {f"mini-teacher/{n}": (root / n).read_bytes() for n in files
              if n != "README.md" and not n.startswith(("tests/", "tools/"))}
-    return {"mini-teacher-v4.2.0.zip": pages,
-            "mini-library-v4.2.0.zip": {"mini-library.html": lesson.library(*lesson.catalog()).encode(),
+    return {"mini-teacher-v4.2.1.zip": pages,
+            "mini-library-v4.2.1.zip": {"mini-library.html": lesson.library(*lesson.catalog()).encode(),
                                        "LICENSE": (root / "LICENSE").read_bytes()}}
 
 
@@ -69,13 +69,13 @@ def check_lessons(edges):
             assert (db[row[2]]["question"], db[row[2]]["answer"]) == (row[3], row[6])
     # 对照题、换题须有可展开的检查依据，课前不能把核对内容混入题干。
     for k, item in db.items():
-        if 'humanities/' in item['file']:
-            continue
         answer = item['answer']
+        if 'humanities/' in item['file']:
+            assert re.fullmatch(r'\*\*听完再讲\*\*　[^\n]+\n\n\*\*换一题\*\*　[^\n]+\n\n\*\*核对\*\*　[^\n]+', answer), k
         assert '**核对**' not in item['question'], k
         if item["status"] == "待核验":
             assert "**核对**" in answer, k
-        for prompt in re.finditer(r'\*\*(辨错|换题|再辨分布)\*\*', answer):
+        for prompt in re.finditer(r'\*\*(辨错|换题|换一题|再辨分布)\*\*', answer):
             assert '**核对**' in answer[prompt.end():], k
     labs = re.findall(r"lab\('([A-Z]+\d+\.\d+)'", lesson.read("visualization/circle.html"))
     assert len(set(labs)) == len(labs) == 18 and set(labs) <= db.keys()
@@ -89,6 +89,8 @@ def check():
     actual = {p.relative_to(root).as_posix() for p in root.rglob("*")
               if (p.is_file() or p.is_symlink()) and ".git" not in p.relative_to(root).parts}
     archived = {
+        "downloads/mini-library-v4.2.0.zip": "6940d2cb6e100cb379181d20b9c54065b332bb9abcb3109b0b3cd95639b0ea73",
+        "downloads/mini-teacher-v4.2.0.zip": "ea405a30212a4348a57e1da7b940efa199c2363e26fb8d3ce794cc6c13991a7f",
         "downloads/mini-library-v4.0.2.zip": "73aad6d3cc7466e2df08afab3e503260d1ced386fc866452238c84df0c843f96",
         "downloads/mini-teacher-v4.0.2.zip": "7f2a797a5f435f5cfd6a6de4a2af64d53f7f5cc7a759b2dea6dfa0074bee0b31",
         "downloads/mini-library-v4.0.0.zip": "5254e28d74df17f9c86907343e64f0f8f2f5509860627c599982c46ddc429af3",

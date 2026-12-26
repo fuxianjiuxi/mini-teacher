@@ -1,10 +1,22 @@
 # 英语 · 用情境判断形式和意思
 
-**待核验** · 原创短课。先给学生看问题，等到作答后再给反馈。最后一问用来检验能否独立迁移。开放题按证据和理由评判，允许其他合理表达。
+**待核验** · 原创短课。先给学生看问题，等到作答后再给反馈。发出“换一题”后先等学生作答，再用“核对”栏讲评。开放题按证据和理由评判，允许其他合理表达。
 
 学段参考教育部[义务教育课程标准通知（2022 年版）](https://hudong.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html)及[普通高中课程标准通知（2017 年版 2020 年修订）](https://hudong.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)。通知仅用于核对学科范围。各题尚未逐条核对课标条目或对应教材页码，学段顺序以所用教材为准。
 
-PE3.1～3.3 参照 [LSI 一般现在时与现在进行时](https://www.lsi.edu/en/simple-present-v-present-continuous)，含 wash → washes。JE2.5 查[伊利诺伊大学斯普林菲尔德分校的过去进行时说明](https://www.uis.edu/learning-hub/writing-resources/handouts/learning-hub/verb-tenses)，JE2.6 查 [Englishpage 现在完成时](https://www.englishpage.com/verbpage/presentperfect.html)，JE2.7 查[罗切斯特理工学院的被动语态说明](https://www.rit.edu/ntid/sea/processes/passive)。没有真实音频时，仅练文字理解与表达。
+PE3.1～3.3 参照 [LSI 一般现在时与现在进行时](https://www.lsi.edu/en/simple-present-v-present-continuous)，含 wash → washes。JE2.5 查[伊利诺伊大学斯普林菲尔德分校的过去进行时说明](https://www.uis.edu/learning-hub/writing-resources/handouts/learning-hub/verb-tenses)，JE2.6 查 [剑桥语法 · 现在完成时](https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked)，JE2.7 查[罗切斯特理工学院的被动语态说明](https://www.rit.edu/ntid/sea/processes/passive)。没有真实音频时，仅练文字理解与表达。
+
+**分题核对入口**　2026-12-26 逐题检查了题意、讲评和换题。以下资料仅供核对所列知识点或背景，开放题的示例答案由本项目编写。
+
+- PE2.1　[剑桥语法 · 物主限定词与物主代词](https://dictionary.cambridge.org/us/grammar/british-grammar/pronouns-possessive-my-mine-your-yours-etc)
+- PE3.4、JE2.6　[剑桥语法 · 一般过去时与疑问句](https://dictionary.cambridge.org/grammar/british-grammar/past-simple-i-worked)
+- JE2.4　[剑桥语法 · 禁止与不必](https://dictionary.cambridge.org/grammar/british-grammar/have-to-and-must)
+- JE3.7、HE1.6　[剑桥语法 · 关系代词及其省略条件](https://dictionary.cambridge.org/us/grammar/british-grammar/relative-pronouns)
+- HE1.1　[剑桥语法 · raise 与 rise](https://dictionary.cambridge.org/grammar/british-grammar/raise-or-rise)
+- HE1.4　[普渡大学写作中心 · 分词短语与逻辑主语](https://owl.purdue.edu/owl/general_writing/mechanics/dangling_modifiers_and_how_to_correct_them.html)
+- HE1.8　[剑桥语法 · 倒装](https://dictionary.cambridge.org/grammar/british-grammar/inversion)
+- HE1.8　[剑桥语法 · only 的位置](https://dictionary.cambridge.org/grammar/british-grammar/only)
+- HE3.3　[剑桥语法 · each 的主谓一致](https://dictionary.cambridge.org/us/grammar/british-grammar/each-)
 
 ## PE1.2 常见拼读规律
 
@@ -12,7 +24,9 @@ PE3.1～3.3 参照 [LSI 一般现在时与现在进行时](https://www.lsi.edu/e
 
 **听完再讲**　cap 的 a 常读 /æ/，cape 中末尾的 e 不单独发音，a 读 /eɪ/。拼读规律存在例外，不能只认最后一个字母。
 
-**换一题**　比较 tap 和 tape，也可听到 /æ/ 和 /eɪ/ 的变化。
+**换一题**　tap 和 tape 中的 a 分别读什么音？
+
+**核对**　tap 中读 /æ/，tape 中读 /eɪ/。这里词尾不发音的 e 提示了元音的变化。
 
 ## PE1.4 数字颜色和时间
 
@@ -20,15 +34,19 @@ The bus leaves at a quarter past seven. 写出钟面时间。
 
 **听完再讲**　7:15。quarter 是四分之一，一小时的四分之一是 15 分钟，past 表示已经过了这个整点。
 
-**换一题**　改成 a quarter to seven，就是 6:45。
+**换一题**　The bus leaves at a quarter to seven. 写出钟面时间。
+
+**核对**　6:45。to 在这里表示离七点还差 15 分钟。
 
 ## PE1.6 食物天气与地点
 
 It’s raining. Let’s have lunch in the hall. 他们选择在哪里吃饭？
 
-**听完再讲**　In the hall. 先找动作 have lunch，再看 in 引出的地点。下雨说明原因，不能把天气当地点。
+**听完再讲**　In the hall. 先找动作 have lunch，再看 in 引出的地点。下雨是天气信息，可能解释为什么选择室内，但题目问的是地点。
 
-**换一题**　改成 under a tree，地点变为树下。
+**换一题**　Let’s have lunch under a tree. 这次在哪儿吃？
+
+**核对**　Under a tree. 地点是树下，under 表示在下方。
 
 ## PE2.1 人称与物主代词
 
@@ -36,7 +54,9 @@ This is ___ pen. It is ___. 两空选择 my 和 mine。
 
 **听完再讲**　先填 my，后填 mine。my 后面有 pen，mine 可以独自表示“我的那支笔”。
 
-**换一题**　换成“她的书”，可说 This is her book. It is hers.
+**换一题**　This is ___ book. It is ___. 两空分别选 her 或 hers，表示“她的书”。
+
+**核对**　先填 her，后填 hers。her 修饰 book，hers 代替 her book。
 
 ## PE2.2 be动词与单复数
 
@@ -44,23 +64,29 @@ My sister and I ___ ready. 用 am、is 或 are 填空。
 
 **听完再讲**　are。把整个主语换成 we，就能看出是两个人。靠近空格的 I 不能单独决定动词形式。
 
-**换一题**　My sister ___ ready. 只有姐姐一个人，填 is。
+**换一题**　My sister ___ ready. 选 am、is 或 are。
+
+**核对**　is。主语只有 My sister，可以用 she 代替。
 
 ## PE2.3 冠词与名词
 
-I saw ___ owl. ___ owl was asleep. 怎么填冠词？
+第一次说起一只猫头鹰，第二句仍指同一只。I saw ___ owl. ___ owl was asleep. 怎么填冠词？
 
 **听完再讲**　an 和 The。首次提到 owl，开头是元音音素。第二句特指已说过的猫头鹰。
 
-**换一题**　首次说“一件制服”用 a uniform，开头是辅音音素 /j/。
+**换一题**　第一次提到一件制服，I need ___ uniform. 填 a 还是 an？
+
+**核对**　a。uniform 开头是辅音音素 /j/。看读音，不能只看元音字母 u。
 
 ## PE2.4 位置介词与there-be
 
 用 there be 表达“椅子下有两只猫”。
 
-**听完再讲**　There are two cats under the chair. 先看有几只猫，动词用 are。under 表示在下方。
+**听完再讲**　There are two cats under the chair. two cats 是复数，动词用 are。under 表示在下方。若不特指哪把椅子，也可说 under a chair。
 
-**换一题**　换成“桌上有一本书”，可说 There is a book on the desk.
+**换一题**　用 there be 表达“书桌上有一本书”。
+
+**核对**　There is a book on the desk. 一本书用 is，on 表示在桌面上。
 
 ## PE2.5 疑问词与简答
 
@@ -68,23 +94,29 @@ I saw ___ owl. ___ owl was asleep. 怎么填冠词？
 
 **听完再讲**　How。答句说明交通方式。Where 询问地点，不能用来对应 By bus。
 
-**换一题**　回答 At eight. 可问 What time do you go to school?
+**换一题**　“___ do you go to school?” “At eight.” 要问具体的钟点，可以怎么填？
+
+**核对**　可填 What time，也可用 When。前者明确问钟点，后者询问时间的范围更广。
 
 ## PE2.6 情态动词与祈使句
 
 Can she swims? 应怎样改？
 
-**听完再讲**　Can she swim? 情态动词 can 已经在句首，后面的实义动词用原形。
+**听完再讲**　Can she swim? 情态动词 can 后接动词原形，疑问句里 can 移到主语前，swim 也不加 s。
 
-**换一题**　把它改为肯定句，写 She can swim.
+**换一题**　把 Can she swim? 改成陈述她会游泳的肯定句。
+
+**核对**　She can swim. 主语提到 can 前面，swim 仍用原形。
 
 ## PE3.1 一般现在时
 
 I ___ to school every day. 选 walk 或 am walking，表达日常习惯。
 
-**听完再讲**　walk。日常习惯可以用一般现在时，I 后接 walk。先理解说话人想表达的时间范围。
+**听完再讲**　walk。日常习惯可以用一般现在时，这句话里主语 I 后用原形 walk。先理解说话人想表达的时间范围。
 
-**换一题**　如果是在电话里描述此刻的动作，可说 I am walking to school now.
+**换一题**　你在电话里说明此刻正步行上学。I ___ to school now. 用 walk 填空。
+
+**核对**　am walking。此处说的是眼下正在进行的动作，主语 I 搭配 am。
 
 ## PE3.2 第三人称单数
 
@@ -92,7 +124,9 @@ My brother ___ the dishes after dinner every day. 用 wash 填空。
 
 **听完再讲**　washes。主语可换成 he，一般现在时肯定句中 wash 加 es。
 
-**换一题**　改为否定句用 My brother doesn’t wash the dishes after dinner. 动词恢复原形。
+**换一题**　把 My brother washes the dishes after dinner every day. 改成否定句，保留 every day。
+
+**核对**　My brother doesn’t wash the dishes after dinner every day. does 承担第三人称单数变化，wash 用原形。意思是他并非每天晚饭后都洗碗，不能据此断定他从不洗碗。
 
 ## PE3.3 现在进行时
 
@@ -100,7 +134,9 @@ Look! Two birds ___ a nest. 现在正搭窝，用 build 填空。
 
 **听完再讲**　are building。进行中的动作要有 be 和动词的 ing 形式。two birds 对应 are。
 
-**换一题**　换成 one bird，改为 is building。
+**换一题**　Look! One bird ___ a nest. 描述正在搭窝，用 build 填空。
+
+**核对**　is building。one bird 为单数，进行时的 be 改用 is。
 
 ## PE3.4 一般过去时
 
@@ -108,7 +144,9 @@ We go to the park yesterday. 哪里需要改？
 
 **听完再讲**　go 改成 went。yesterday 把事情放在已结束的过去，go 的过去式不规则。
 
-**换一题**　改成疑问句 Did you go to the park yesterday? 注意 did 后用原形。
+**换一题**　把 We went to the park yesterday. 改成一般疑问句，保留主语 we。
+
+**核对**　Did we go to the park yesterday? 用 Did 表示过去，go 恢复原形，主语仍是 we。
 
 ## PE3.5 将来表达
 
@@ -116,15 +154,19 @@ We go to the park yesterday. 哪里需要改？
 
 **听完再讲**　I am going to visit my grandmother on Sunday. 用 am 对应 I，to 后接 visit。
 
-**换一题**　把 I 改为 We，要把 am 改为 are。
+**换一题**　用 be going to 表达“我们打算周日去看祖母”。
+
+**核对**　We are going to visit our grandmother on Sunday. 主语改成 we，be 用 are，表示“我们的”用 our。
 
 ## PE3.6 形容词比较级
 
-The red rope is 2 m long. The blue rope is 3 m long. 用 longer 比较。
+The red rope is 2 m long. The blue rope is 3 m long. 用 longer 比较两根绳子，蓝绳作主语。
 
 **听完再讲**　The blue rope is longer than the red one. 先确认哪根更长，再说比较对象。
 
-**换一题**　改用 shorter，红绳作主语，The red rope is shorter than the blue one.
+**换一题**　红绳长 2 米，蓝绳长 3 米。用 shorter 比较，红绳作主语。
+
+**核对**　The red rope is shorter than the blue one. 比较方向变了，红绳较短。
 
 ## PE4.2 日常问答与礼貌表达
 
@@ -132,7 +174,9 @@ The red rope is 2 m long. The blue rope is 3 m long. 用 longer 比较。
 
 **听完再讲**　Could I borrow your ruler, please? 用问句给同学选择的余地。Give me your ruler. 是直接命令。
 
-**换一题**　对方同意时可说 Sure. Here you are.
+**换一题**　同学问 “Could I borrow your ruler, please?” 你愿意借给他，递过去时可以说什么？
+
+**核对**　例如 Sure. Here you are. 先表示同意，再递出尺子。其他自然、礼貌的回应也可以。
 
 ## PE4.3 短文定位
 
@@ -140,7 +184,9 @@ Mia plays tennis on Friday. Her brother plays chess on Sunday. When does Mia pla
 
 **听完再讲**　On Friday. 先找 Mia 和 tennis 同时出现的句子，再提取时间。不能直接取最后出现的日期。
 
-**换一题**　问 Who plays chess? 可答 Mia’s brother.
+**换一题**　Mia plays tennis on Friday. Her brother plays chess on Sunday. Who plays chess?
+
+**核对**　Mia’s brother. 句中的 Her 指 Mia，不能把两个人的活动混在一起。
 
 ## PE4.4 语境猜词
 
@@ -148,7 +194,9 @@ The path was narrow. Only one person could walk along it at a time. narrow 最�
 
 **听完再讲**　狭窄的。后句给出一次只能走一个人的限制，指向宽度。没有证据说明路很短。
 
-**换一题**　若改为 Three cars could pass side by side. 更支持 wide。
+**换一题**　The road was ___. Three cars could pass side by side. 选 narrow 还是 wide？
+
+**核对**　wide。三辆车可以并排通过，更支持“宽阔的”。
 
 ## PE4.6 邮件与小短文
 
@@ -156,7 +204,9 @@ The path was narrow. Only one person could walk along it at a time. narrow 最�
 
 **听完再讲**　Would you like to play chess in the library at three this Friday? 活动、地点、时间都能找到，朋友可据此决定能否来。
 
-**换一题**　将地点改为线上，可用 play chess online，另约好使用的方式。
+**换一题**　邀请朋友本周五下午三点在网上对弈一局国际象棋。用英语写一句邀请。
+
+**核对**　例如 Would you like to play a game of chess online at 3 p.m. this Friday? 活动、时间和线上方式都交代清楚即可。
 
 ## JE1.3 构词与词义
 
@@ -164,7 +214,9 @@ The box is reusable. 从 reuse 和 able 推测 reusable 的意思。
 
 **听完再讲**　reuse 表示再次使用，后缀 -able 在这里表示可以。盒子可以重复使用，句子没有说已被用过。
 
-**换一题**　washable 指可以清洗，不能直接译成已经洗过。
+**换一题**　The cover is washable. 能断定这个套子已经洗过吗？
+
+**核对**　不能。washable 表示可以清洗。要说已经洗过，可说 The cover has been washed.
 
 ## JE1.4 词组搭配
 
@@ -172,39 +224,49 @@ do a decision 和 make a decision 哪个是常规搭配？
 
 **听完再讲**　make a decision 表示作决定。搭配按词组记，不能把中文“做”全部翻成 do。
 
-**换一题**　“做作业”用 do homework，也可说 do my homework。
+**换一题**　“我放学后做作业”中的“做”用 do 还是 make？试写整句。
+
+**核对**　用 do，例如 I do my homework after school. do homework 是常见搭配。
 
 ## JE2.2 介词与连词
 
 ___ it was cold, we kept playing. 要表达让步关系，怎么填？
 
-**听完再讲**　Although 或 Though。天气冷和继续玩构成反差。此句不必再加 but。
+**听完再讲**　可用 Although 或 Though，若不限一词也可用 Even though。天气冷和继续玩构成反差。标准英语里，这种让步从句后不再用 but 引出主句。
 
-**换一题**　改成并列句 It was cold, but we kept playing.
+**换一题**　用 but 把“天冷”和“我们仍继续玩”合成一句英文。
+
+**核对**　It was cold, but we kept playing. but 连接两个并列分句，保留转折意味。
 
 ## JE2.3 形容词副词与比较
 
-The runner finished the race ___. 选 quick 或 quickly。
+The runner finished the race ___. 按标准书面英语选 quick 或 quickly。
 
 **听完再讲**　quickly。这里说明完成比赛的方式，修饰动词。quick 可以放在名词前，如 a quick start。
 
-**换一题**　The runner looked tired. 这里 look 表示看起来，用形容词描述人。
+**换一题**　The runner looked ___ after the race. 表达“看起来很累”，选 tired 还是 tiredly？
+
+**核对**　tired。looked 表示“看起来”时是连系动词，后接形容词说明运动员的状态。
 
 ## JE2.5 常用时态与时间线
 
-I ___ a book when the lights went out. 强调熄灯时正读到一半，用 read 填空。
+I ___ a book when the lights went out. 强调熄灯时我正在读书，用 read 填空。
 
 **听完再讲**　was reading。熄灯是过去的一个节点，阅读是当时正在进行的背景动作。
 
-**换一题**　改成读完才熄灯，可说 I finished the book before the lights went out.
+**换一题**　用 before 表达“我读完这本书以后，灯才熄灭”。
+
+**核对**　例如 I finished reading the book before the lights went out. before 明确先后，两件事都已发生，也可用 had finished reading 强调先完成。
 
 ## JE2.6 现在完成时
 
-I have visited the museum last Sunday. 应如何修正？
+I have visited the museum last Sunday. 保留 last Sunday，怎样修正时态？
 
 **听完再讲**　I visited the museum last Sunday. 明确指向已经结束的上周日，要用一般过去时。
 
-**换一题**　强调到现在为止去过两次，可说 I have visited the museum twice.
+**换一题**　强调截至现在去过这家博物馆两次，用 visit 的现在完成时写一句话。
+
+**核对**　I have visited the museum twice. 说明截至目前的经历，不指定上周日这样的已结束时间。
 
 ## JE2.7 被动语态
 
@@ -212,7 +274,9 @@ They repaired the bridge in May. 从桥开始写，保留时间。
 
 **听完再讲**　The bridge was repaired in May. 桥承受动作，单数主语和过去时间决定用 was，repair 变过去分词。
 
-**换一题**　主语换成 two bridges，应为 Two bridges were repaired in May.
+**换一题**　They repaired two bridges in May. 用 Two bridges 作主语改为被动句，保留时间。
+
+**核对**　Two bridges were repaired in May. 复数主语搭配 were，repaired 的形式不变。
 
 ## JE3.2 主谓一致
 
@@ -220,7 +284,9 @@ The box of pencils ___ on my desk. 选 is 或 are。
 
 **听完再讲**　is。核心名词是单数 box，of pencils 描述盒里有什么。
 
-**换一题**　改成 The pencils in the box，核心名词变为 pencils，选 are。
+**换一题**　The pencils in the box ___ on my desk. 选 is 或 are。
+
+**核对**　are。主语中心词是复数 pencils，in the box 说明是哪几支铅笔。
 
 ## JE3.5 宾语从句
 
@@ -228,7 +294,9 @@ Where is the key? 接到 I wonder 后面，怎样排列？
 
 **听完再讲**　I wonder where the key is. 从句用陈述语序，主语 the key 在 is 前。
 
-**换一题**　把 When does the bus leave? 改成 I wonder when the bus leaves.
+**换一题**　把 When does the bus leave? 接在 I wonder 后，写出完整句子。
+
+**核对**　I wonder when the bus leaves. 从句使用陈述语序，去掉 does 后，动词用 leaves。
 
 ## JE3.6 状语从句
 
@@ -236,7 +304,9 @@ If it ___ tomorrow, we’ll stay home. 用 rain 表达未来可能出现的条�
 
 **听完再讲**　rains。主句说明未来的结果，这个 if 条件从句用一般现在时表达将来的可能情况。
 
-**换一题**　若 if 表示“是否”，可说 I wonder if it will rain tomorrow.
+**换一题**　用 I wonder if 和 will 表达“我想知道明天是否会下雨”。
+
+**核对**　I wonder if it will rain tomorrow. 此处 if 表示“是否”，引导宾语从句，可以用 will 表示将来。
 
 ## JE4.3 阅读主旨与细节
 
@@ -244,7 +314,9 @@ The club met twice a week. Members fixed old bikes and gave them to families in 
 
 **听完再讲**　社团修理旧自行车并赠给有需要的家庭。频率是细节，修车与捐赠才能说明活动内容。
 
-**换一题**　如果只问 How often? 答 Twice a week.
+**换一题**　The club met twice a week to fix old bikes. How often did the club meet?
+
+**核对**　Twice a week. 问的是频率，无需回答活动内容。
 
 ## JE4.5 语篇衔接
 
@@ -252,7 +324,9 @@ Nora found a kitten. She carried it home. 分别说明 She 和 it 指谁。
 
 **听完再讲**　She 回指 Nora，it 回指小猫。根据动作关系核对，携带者是 Nora。
 
-**换一题**　把第二句改为 It followed her home. 这次小猫执行动作，her 指 Nora。
+**换一题**　Nora found a kitten. It followed her home. 第二句中的 It 和 her 分别指谁？
+
+**核对**　It 指小猫，her 指 Nora。这一次跟在后面的是小猫。
 
 ## HE1.3 时态语态与主谓一致
 
@@ -260,15 +334,19 @@ A set of keys ___ found yesterday. 用 be 填空。
 
 **听完再讲**　was。主语中心词是单数 set，时间是过去，钥匙被找到，构成 was found。
 
-**换一题**　Two sets of keys 开头，改用 were found。
+**换一题**　Two sets of keys ___ found yesterday. 用 be 填空。
+
+**核对**　were。中心词 sets 是复数，yesterday 表示过去，故用 were found。
 
 ## HE1.4 非谓语动词
 
-Looking out of the window, the mountains appeared. 原意是“我向外看见山”，怎样消除歧义？
+Looking out of the window, the mountains appeared. 原意是“我向窗外望去，看到了群山”，怎样修正句首分词短语的逻辑主语问题？
 
 **听完再讲**　Looking out of the window, I saw the mountains. 句首分词短语的逻辑主语应为看风景的人。
 
-**换一题**　也可用时间从句 When I looked out of the window, I saw the mountains.
+**换一题**　把 Looking out of the window, I saw the mountains. 改为以 When 开头的完整复合句。
+
+**核对**　例如 When I looked out of the window, I saw the mountains. 从句和主句都明确写出主语 I。
 
 ## HE1.5 名词性从句
 
@@ -276,15 +354,19 @@ ___ we need is a clearer map. 空格处选 What 还是 That？
 
 **听完再讲**　What。主语从句里 need 缺宾语，what 同时引出从句并充当宾语。
 
-**换一题**　That we need a clearer map is obvious. 从句的宾语已齐全，用 That 引出事实。
+**换一题**　___ we need a clearer map is obvious. 选 What 还是 That？
+
+**核对**　That。we need a clearer map 已经成分完整。That 引出整个事实，在从句中不充当宾语。
 
 ## HE1.6 定语和状语从句
 
 This is the park ___ we visited yesterday. 可填 where 吗？
 
-**听完再讲**　这里 visit 缺宾语，可用 that、which 或省略关系词。先看从句空缺的成分，不能见地点就填 where。
+**听完再讲**　不能。这里要说“我们昨天参观了这座公园”，visit 缺宾语。这个限定性定语从句可用 that、which 或省略关系代词。先看从句空缺的成分，不能见地点就填 where。
 
-**换一题**　This is the park where we met. 从句不缺宾语，where 表示地点。
+**换一题**　This is the park ___ we first met. 表达“我们初次见面的地方”，在 where 和 which 中选一个，空前不加介词。
+
+**核对**　where。we first met 成分完整，这里需要地点状语。若加介词，也可写 in which。
 
 ## HE2.1 语篇结构与衔接
 
@@ -292,7 +374,9 @@ The first design was cheap. However, it broke easily. 第二句怎样改变读�
 
 **听完再讲**　However 引出转折，低成本的好处受到耐用性不足的限制。两句均可能属实。
 
-**换一题**　换用 Moreover, it was easy to repair. 则是在补充优点。
+**换一题**　The first design was cheap. Moreover, it was easy to repair. 第二句与第一句是什么关系？
+
+**核对**　递进或补充。Moreover 引出便于维修这一额外优点，并未转折。
 
 ## HE2.3 推断态度与写作目的
 
@@ -300,15 +384,19 @@ The trial looks promising, but the sample is small. 作者对试验态度如何�
 
 **听完再讲**　谨慎乐观。promising 表示肯定，but 后说明样本限制，不能解读成完全支持或否定。
 
-**换一题**　去掉前半句，只剩样本小的陈述，就无法确认作者是否看好结果。
+**换一题**　只看到 The sample is small. 能断定作者看好试验结果吗？
+
+**核对**　不能。这句话只说明样本小，缺少积极评价或其他表态。
 
 ## HE3.4 应用文写作
 
 活动推迟一周，要给报名者写一封简短通知，哪两项时间信息最需要说清？
 
-**听完再讲**　写明原定与新定时间。例如 Our talk has moved from 6 May to 13 May. 只说 next week 容易因阅读时间不同产生歧义。
+**听完再讲**　写明原定与新定时间。例如 Our talk has been postponed from 6 May to 13 May. 只说 next week 容易因阅读时间不同产生歧义。
 
-**换一题**　若地点不变，可加 The venue remains the same.
+**换一题**　活动延期，地点保持原样。用一句英文说明地点没有变化。
+
+**核对**　例如 The venue remains the same. 或 The event will take place at the same venue. 两句都清楚说明地点不变。
 
 ## HE3.5 叙事与读后续写
 
@@ -316,7 +404,9 @@ The trial looks promising, but the sample is small. 作者对试验态度如何�
 
 **听完再讲**　Lena felt in her bag, found the spare battery and slipped it into the torch. 用前文已出现的物品推动情节。
 
-**换一题**　若电池早已借出，就要另找前文线索，不能让它凭空回来。
+**换一题**　Lena 已把备用电池借给同伴，但包里还有一盏小灯。电筒熄灭了，怎样用一句英文续写？
+
+**核对**　例如 Lena took the little lamp out of her bag and switched it on. 续写要利用已有的小灯，不能让已借出的电池凭空回来。
 
 ## PE1.1 字母与读音
 
@@ -324,47 +414,59 @@ The trial looks promising, but the sample is small. 作者对试验态度如何�
 
 **听完再讲**　字母名读 /biː/，bag 开头只有 /b/，拼读时不加后面的长元音。
 
-**换一题**　字母 d 读 /diː/，dog 开头读 /d/。
+**换一题**　字母 d 的名称和它在 dog 开头的发音分别是什么？
+
+**核对**　字母名称读 /diː/，dog 开头的辅音是 /d/。拼读时不要把整个字母名读进去。
 
 ## PE1.3 重音语调
 
 Sam bought a RED hat. 说话人特别强调 red，可能在纠正什么？
 
-**听完再讲**　可能有人以为帽子是其他颜色。大写在此代替重读标记。
+**听完再讲**　可能有人以为帽子是其他颜色。这里用大写字母标重读。单看文字不能确认真实语调，也不能断定一定是在纠错。
 
-**换一题**　若重读 Sam，则可能在纠正买帽子的人。
+**换一题**　“SAM bought a red hat.” 重读 SAM，可能在纠正什么误会？
+
+**核对**　例如，对方以为是 Tom 买的。强调 SAM 可能是在纠正买帽子的人，具体还要看上下文。
 
 ## PE1.5 家庭学校和活动
 
-用 after school 和 play basketball 描述你的课后习惯。
+用 after school 和 play basketball 写一句描述课后习惯的英语，可以用虚构例子。
 
-**听完再讲**　I play basketball after school. 球类运动前通常不加 the。
+**听完再讲**　例如 I play basketball after school. 球类运动前通常不加 the。
 
-**换一题**　换成弹钢琴，可说 I play the piano after school.
+**换一题**　用英语说“我放学后弹钢琴”。
+
+**核对**　例如 I play the piano after school. 表示演奏乐器时，乐器名称前常用 the。
 
 ## PE4.1 听辨关键信息
 
-听力练习。老师只读 “Meet at the gate at six, not seven.” 请听集合时间。
+口头练习，有音频时先听，只有文字时改作阅读。“Meet at the gate at six, not seven.” 集合时间是几点？
 
 **听完再讲**　六点。not seven 排除了七点。老师不能播放音频时改作阅读题，不评听力。
 
-**换一题**　改为 “Not six. Let’s meet at seven.” 此时为七点。
+**换一题**　集合通知改为 “Not six. Let’s meet at seven.” 这次几点集合？
+
+**核对**　七点。第一句排除了六点。只有文字时，核对的是阅读理解。
 
 ## PE4.5 看图写句
 
 想象一幅图，两只小狗正在树下睡觉。用一句英文描述。
 
-**听完再讲**　Two dogs are sleeping under a tree. 检查数量、动作和地点。
+**听完再讲**　例如 Two puppies are sleeping under a tree. 也可用 Two dogs。检查数量、动作和地点。
 
-**换一题**　换成一只小狗，主语和动词变成 A dog is sleeping。
+**换一题**　一只小狗正在树下睡觉。用一句英文描述。
+
+**核对**　例如 A puppy is sleeping under a tree. 一只小狗作主语，用 is sleeping。用 A dog 也能表达一只狗。
 
 ## JE1.1 音标与拼读
 
-ship 和 sheep 的主要发音差别在哪里？
+按常见英式音标，ship 和 sheep 的主要发音差别在哪里？
 
 **听完再讲**　中间元音分别为 /ɪ/ 和 /iː/，音质和时长都要注意。
 
-**换一题**　比较 sit 和 seat。没有录音时可练辨认音标。
+**换一题**　按常见英式音标，sit 和 seat 中的元音分别是什么？
+
+**核对**　sit 为 /ɪ/，seat 为 /iː/。没有音频时只核对音标辨认，不能据此判断听辨或发音能力。
 
 ## JE1.2 句重音与连读
 
@@ -372,15 +474,19 @@ I asked for TWO seats. 若重读 TWO，前面可能有怎样的误会？
 
 **听完再讲**　对方可能只留了一个座位。重读帮助听者找出要纠正的部分。
 
-**换一题**　若重读 I，则可能在纠正是谁提出的要求。
+**换一题**　“I asked for two seats.” 如果突出重读 I，说话人可能在纠正什么？
+
+**核对**　例如，对方以为是别人提出的要求，说话人强调提出要求的是自己。
 
 ## JE1.5 主题词汇与语境
 
-The bank was covered with grass. bank 在这里更可能指什么？
+The river was calm, and its bank was covered with grass. bank 在这里更可能指什么？
 
-**听完再讲**　河岸。草覆盖地面与自然场景吻合，单独一个词也可以表示银行。
+**听完再讲**　河岸。its 指这条河，草覆盖河岸也符合语境。bank 在别的语境中还可表示银行。
 
-**换一题**　She went to the bank to get some cash. 此处为银行。
+**换一题**　She went to the bank to get some cash. 这里的 bank 指什么？
+
+**核对**　银行。get some cash 表示取些现金，是判断词义的线索。
 
 ## JE2.1 名代冠数
 
@@ -388,7 +494,9 @@ One child is waiting. 改成两个孩子等候。
 
 **听完再讲**　Two children are waiting. child 的复数为 children，同时改变 be 动词。
 
-**换一题**　换成一个人，One person is waiting.
+**换一题**　把 Two people are waiting. 改为一个人在等候。
+
+**核对**　One person is waiting. 人数变成一，名词和 be 动词都改为单数形式。
 
 ## JE2.4 情态动词
 
@@ -396,7 +504,9 @@ You mustn’t enter. 和 You don’t have to enter. 有何区别？
 
 **听完再讲**　前一句禁止进入，后一句表示不必进入，并未禁止。
 
-**换一题**　“你不必带书”可以说 You don’t have to bring a book.
+**换一题**　“你不必带书”可以用 don’t have to 还是 mustn’t？用英语写出来。
+
+**核对**　例如 You don’t have to bring a book. 这里允许带书，只是没有要求。
 
 ## JE2.8 非谓语初步
 
@@ -404,7 +514,9 @@ I enjoy ___ stories. 动词 read 该怎样变形？
 
 **听完再讲**　reading。enjoy 后的动作通常用动名词。
 
-**换一题**　I want to read stories. want 后常用带 to 的不定式。
+**换一题**　I want ___ stories. 用 read 表示“想读故事”。
+
+**核对**　to read。表达想做某事，常用 want to do something。
 
 ## JE3.1 基本句型
 
@@ -412,7 +524,9 @@ The soup smells good. 句中的 good 表示谁的特点？
 
 **听完再讲**　它描述 soup，smells 是连系动词，good 是表语。
 
-**换一题**　The soup tastes salty. salty 同样描述汤。
+**换一题**　The soup tastes salty. salty 描述的是什么？
+
+**核对**　描述汤的味道。tastes 在这里是连系动词，salty 是形容词作表语。
 
 ## JE3.3 祈使与感叹
 
@@ -420,23 +534,29 @@ The soup smells good. 句中的 good 表示谁的特点？
 
 **听完再讲**　Please close the door. 通常省略主语，动词用原形。
 
-**换一题**　请求别关门可说 Please don’t close the door.
+**换一题**　用礼貌的否定祈使句请求别人不要关门。
+
+**核对**　例如 Please don’t close the door. 用 don’t 加动词原形表示“不要做”。
 
 ## JE3.4 并列句
 
 I wanted to go, ___ I was too busy. 哪个连接词突出转折？
 
-**听完再讲**　but。愿望与实际限制形成反差。
+**听完再讲**　可用 but，也可用 yet。愿望与实际限制形成反差。
 
-**换一题**　I was too busy, so I stayed home. 后一句接结果。
+**换一题**　I was too busy, ___ I stayed home. 在 but 和 so 中选择表达结果的词。
+
+**核对**　so。前句说明原因，后句说由此产生的结果。
 
 ## JE3.7 定语从句初步
 
-The girl ___ won the race is my cousin. 空处需要什么词？
+The girl ___ won the race is my cousin. 空处可以填哪些关系代词？
 
 **听完再讲**　who 或 that。先行词是人，关系词作从句主语，不能直接省略。
 
-**换一题**　The book that fell is mine. 先行词为物，也可用 which。
+**换一题**　The book ___ fell off the shelf is mine. 填哪个关系词？能省略吗？
+
+**核对**　可用 that 或 which。它在从句中作 fell 的主语，不能省略。
 
 ## JE4.1 听力预测与定位
 
@@ -444,7 +564,9 @@ The girl ___ won the race is my cousin. 空处需要什么词？
 
 **听完再讲**　提前分出车次、站台和时间三栏，关注数字前面的关键词。静态材料只评记录策略。
 
-**换一题**　模拟广播 “Train K8, platform six, at nine.” 应对应 K8、6、9 点。
+**换一题**　模拟广播 “Train K8, platform six, at nine.” 按 Train / Platform / Time 三栏记录。
+
+**核对**　K8 / 6 / 9 点。没有说明上午或下午，无需补猜。只见文字时不评听力。
 
 ## JE4.2 情景口语
 
@@ -452,7 +574,9 @@ The girl ___ won the race is my cousin. 空处需要什么词？
 
 **听完再讲**　Thanks, but I’m busy today. How about tomorrow? 既回应了邀请，也留出继续商量的余地。
 
-**换一题**　若愿意参加，可说 I’d love to. What time?
+**换一题**　同学邀请你去看展。你愿意去，想进一步确认几点见面，可以怎样答？
+
+**核对**　例如 I’d love to. What time shall we meet? 接受邀请并问清见面时间即可。
 
 ## JE4.4 完形填空
 
@@ -460,15 +584,19 @@ The bag was too ___ to lift, so he took out some books. heavy 和 empty 哪个�
 
 **听完再讲**　heavy。拿出书能减轻重量，后文动作提供了判断线索。
 
-**换一题**　若改为 The bag was ___, so he filled it with books. 此处 empty 比 heavy 合适，空包才有空间装书。
+**换一题**　The bag was completely ___, so he filled it with books. 选 empty 还是 heavy？
+
+**核对**　empty 更合适。后面说把书装满包，先说明包里空着更连贯。仅凭有空间装书，不能断言包原先一定全空。
 
 ## JE4.6 任务型阅读
 
-“Open 10–5. Closed Mondays.” 完成表格中周一和周二的开放情况。
+常规公告写着 “Open 10 a.m.–5 p.m. Closed Mondays.” 请分别写出周一、周二的开放情况。
 
-**听完再讲**　Monday — closed. Tuesday — 10–5. 总规则需要结合例外条件。
+**听完再讲**　Monday — closed. Tuesday — 10 a.m. to 5 p.m. 总规则需要结合例外条件。
 
-**换一题**　若另加 Closed this Tuesday，表格中本周二也要改为关闭。
+**换一题**　招牌写着 “Open 10 a.m.–5 p.m. Closed Mondays.” 另有通知 “Closed this Tuesday.” 本周二开放吗？
+
+**核对**　本周二不开放。临时通知说明了这一天的例外，不能据此推断每周二都关闭。
 
 ## JE4.7 应用文与叙事写作
 
@@ -476,7 +604,9 @@ The bag was too ___ to lift, so he took out some books. heavy 和 empty 哪个�
 
 **听完再讲**　I missed the bus, so I walked to school. 两件事都在过去，so 引出结果。
 
-**换一题**　改用 because，可以说 I walked to school because I missed the bus.
+**换一题**　用 because 把 I missed the bus. 和 I walked to school. 合成一句话，说明步行的原因。
+
+**核对**　例如 I walked to school because I missed the bus. because 引出原因，两件事都用过去时。
 
 ## JE4.8 跨文化交流
 
@@ -484,7 +614,9 @@ The bag was too ___ to lift, so he took out some books. heavy 和 empty 哪个�
 
 **听完再讲**　What would you like me to call you? 主动确认偏好，避免只凭姓名顺序猜测。
 
-**换一题**　若没听清，可说 Could you say that again, please?
+**换一题**　同学告诉你希望使用的称呼，你没听清，可以怎么请对方再说一遍？
+
+**核对**　例如 Could you say that again, please? 礼貌地请求重复即可，不必猜测对方偏好。
 
 ## HE1.1 主题词汇与搭配
 
@@ -492,7 +624,9 @@ raise awareness 和 rise awareness 选哪一个表示“提高意识”？
 
 **听完再讲**　raise awareness。raise 能直接带宾语，rise 通常不带宾语。
 
-**换一题**　Awareness has risen. 意识本身提高，改用 rise 的过去分词。
+**换一题**　Awareness has ___ since the campaign began. 用 rise 或 raise 的适当形式表示“意识已经提高”。
+
+**核对**　risen。这里没有宾语，表示意识本身提高。rise 的过去分词是 risen，和 has 构成现在完成时。
 
 ## HE1.2 派生和语义网络
 
@@ -500,15 +634,19 @@ unpredictable 可拆出哪几层词义？
 
 **听完再讲**　predict 是预测，predictable 表示可以预测，un- 再否定，合起来是难以预测。
 
-**换一题**　unreadable 可表示难以辨认，具体含义由语境确定。
+**换一题**　His handwriting was so small that it was almost unreadable. 这里的 almost unreadable 怎样翻译较贴切？
+
+**核对**　几乎无法辨认。根据字迹太小这一线索，说的是难以看清，而非内容枯燥。
 
 ## HE1.7 虚拟语气与情态
 
 If I had more time, I would join you. 这里的 had 一定表示过去的时间吗？
 
-**听完再讲**　不一定。可以表达与当前情况有距离的假设，暗示现在时间不够。
+**听完再讲**　不一定。这里可用过去式表达对现在情况的假设，暗示眼下时间不够。
 
-**换一题**　改说过去未实现的条件，用 If I had had more time, I would have joined you.
+**换一题**　用 if 表示与过去事实相反的假设“那时如果有更多时间，我就会加入你们”。
+
+**核对**　If I had had more time, I would have joined you. 从句用过去完成时，主句用 would have 加过去分词。
 
 ## HE1.8 特殊句式与长难句
 
@@ -516,7 +654,9 @@ Only after sunset did we leave. 为什么用了 did？
 
 **听完再讲**　Only 限定的时间状语放句首，引起主句部分倒装。did 承担过去时，leave 用原形。
 
-**换一题**　还原为 We left only after sunset.
+**换一题**　把 Only after sunset did we leave. 改成 We 开头的普通语序，保留 only 的意思。
+
+**核对**　We left only after sunset. only 限定的时间状语移回句尾，过去时由 left 表示。
 
 ## HE2.2 事实细节与指代
 
@@ -524,39 +664,49 @@ The team missed two deadlines. This worried the coach. This 指什么？
 
 **听完再讲**　指整个团队两次未按期完成任务这件事。不能只摘最近的单词。
 
-**换一题**　改写为 Missing two deadlines worried the coach.
+**换一题**　把 The team missed two deadlines. This worried the coach. 合为一句，明确令教练担心的事情。
+
+**核对**　例如 The fact that the team missed two deadlines worried the coach. 既保留了动作发出者，也说清了担忧的原因。
 
 ## HE2.4 主旨概括
 
 A garden cooled the yard. It also gave pupils a place to study insects. 拟一个兼顾两句的标题。
 
-**听完再讲**　Two Benefits of a School Garden. 只写 Cooling the Yard 会漏掉学习功能。
+**听完再讲**　例如 Two Benefits of the Garden。标题兼顾降温和学习，不额外断定花园的位置或归属。只写 Cooling the Yard 会漏掉学习功能。
 
-**换一题**　若全文改为讲述种植过程，可改用 How We Built Our Garden。
+**换一题**　短文依次讲选地、播种和照料花园。拟一个能概括过程的英文标题。
+
+**核对**　例如 How to Start and Care for a Garden。标题要体现过程，不宜只写某一环节。其他概括准确的标题也可。
 
 ## HE2.5 词义推断与完形
 
-Despite the delay, the audience remained ___ and waited quietly. 填 patient 还是 impatient？
+Despite the delay, the audience remained ___ and waited quietly. 在 patient 和 impatient 中，哪个更符合上下文？
 
 **听完再讲**　patient 更符合安静等候和 despite 的让步关系。
 
-**换一题**　若改成 They demanded an immediate start，语境更支持 impatient。
+**换一题**　The audience grew ___ and demanded an immediate start. 填 patient 还是 impatient？
+
+**核对**　impatient。要求马上开始，更支持“变得不耐烦”的含义。
 
 ## HE2.6 多模态与批判阅读
 
-标题 “Sales doubled!” 配图显示销量从 1 件升至 2 件。标题有误吗？
+标题 “Sales doubled!” 配图给出销量从 1 件升至 2 件。假设比较期间等长、统计口径相同，标题的倍数有误吗？
 
 **听完再讲**　倍数正确，但绝对增量只有一件。缺少基数时容易夸大实际规模。
 
-**换一题**　补写 Sales rose from one unit to two. 便于读者判断。
+**换一题**　某产品上月售出 1 件，本月售出 2 件。用一句英文同时写清起点和终点。
+
+**核对**　例如 Sales rose from one unit last month to two this month. 给出两个实际数量，更便于判断增长规模。
 
 ## HE3.1 听辨与笔记
 
-听讲座时听到 “The fee was twenty, but it’s now twelve.” 如何记录现价？
+讲座中有一句 “The fee was twenty, but it’s now twelve.” 如何记录现价？
 
 **听完再讲**　记录 now 12，旧价 20 另列，不能只写听见的第一个数字。无音频时只评文字理解。
 
-**换一题**　记录变化量，现价比原价少 8，币种未给不猜。
+**换一题**　“The fee was twenty, but it’s now twelve.” 费用变动了多少？
+
+**核对**　减少了 8，计算为 20−12＝8。币种未给，不补写美元等单位。
 
 ## HE3.2 情景口语与讨论
 
@@ -564,20 +714,26 @@ Despite the delay, the audience remained ___ and waited quietly. 填 patient 还
 
 **听完再讲**　I agree with the goal, but could we look at the cost? 先明确共识，再提出具体顾虑。
 
-**换一题**　若需证据，可问 What evidence supports that estimate?
+**换一题**　对方刚估算了活动开支。你想知道依据，用一句英文追问。
+
+**核对**　例如 What evidence supports that estimate? 也可礼貌地询问对方如何得出估算结果。
 
 ## HE3.3 语法填空与修订
 
-Each of the students have a map. 找到并修正主谓问题。
+Each of the students have a map. 按标准书面英语修正主谓一致问题。
 
 **听完再讲**　改为 Each of the students has a map. 主语核心是单数 Each。
 
-**换一题**　The students each have a map. 此时核心是复数 students。
+**换一题**　The students each ___ a map. 选 has 或 have，并说明理由。
+
+**核对**　have。这里作主语的是复数 The students，each 表示“各自”，不改变主语的数。
 
 ## HE3.6 观点表达与跨文化沟通
 
-如何把 Everyone prefers online classes. 改成证据范围恰当的观点？
+假设 30 名受访学生中有 18 人表示更喜欢线上课。怎样改写 Everyone prefers online classes.，让结论符合调查范围？
 
-**听完再讲**　若调查确有 30 人中 18 人赞同，可写 In our survey, 18 of 30 students preferred online classes. 说明样本与人数。
+**听完再讲**　例如 In our survey, 18 of the 30 students said they preferred online classes. 交代样本与人数，避免由部分人推断所有人。
 
-**换一题**　若只有自己的体验，改成 I prefer online classes because I can replay lessons.
+**换一题**　你自己偏爱线上课，因为可以反复观看录像。没有其他人的数据，用一句英文表达观点。
+
+**核对**　例如 I prefer online classes because I can watch the recordings again. 主语 I 限定了观点范围。
