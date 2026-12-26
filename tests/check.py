@@ -31,8 +31,8 @@ for folder, names in {
 def packages():
     pages = {f"mini-teacher/{n}": (root / n).read_bytes() for n in files
              if n != "README.md" and not n.startswith(("tests/", "tools/"))}
-    return {"mini-teacher-v4.2.1.zip": pages,
-            "mini-library-v4.2.1.zip": {"mini-library.html": lesson.library(*lesson.catalog()).encode(),
+    return {"mini-teacher-v4.3.0.zip": pages,
+            "mini-library-v4.3.0.zip": {"mini-library.html": lesson.library(*lesson.catalog()).encode(),
                                        "LICENSE": (root / "LICENSE").read_bytes()}}
 
 
@@ -81,14 +81,74 @@ def check_lessons(edges):
     assert len(set(labs)) == len(labs) == 18 and set(labs) <= db.keys()
     assert all(labs.count(code) == 1 for code in ("JM5.4", "JP4.2", "JQ2.2", "JB3.3"))
     assert "license: MIT" in lesson.read("SKILL.md").split("---", 2)[1].splitlines()
+    # 单元范围按已学编号圈选，不能把 PM8 整组或其他学段的同名内容当成“圆”。
+    subjects = {(v["stage"], v["subject"]) for v in db.values()}
+    assert len(subjects) == 26 and len({(v["stage"], v["subject"], v["unit"]) for v in db.values()}) == 95
+    assert all("**" not in v["question"] for v in db.values())
+    exam = lesson.read("references/examination.md")
+    universal = lesson.read("platforms/universal.txt")
+    for _, subject in subjects:
+        assert subject in exam and subject in universal, subject
+    for word in ("随堂小测", "单元小测", "单元正式考试", "月度综合考试", "期中", "期末",
+                 "40%", "30%", "20%", "10%", "交卷", "复测", "提示", "未学"):
+        assert word in universal and word in exam, word
+    for name in ("SKILL.md", "references/examination.md", "platforms/universal.txt"):
+        text = lesson.read(name)
+        assert all(x in text for x in ("学完", "先复习", "下次", "暂停", "交卷")), name
     html = lesson.library(db, refs)
     assert "/*CATALOG*/" not in html and "/*CIRCLE*/" not in html and html.count("</script>") == 1
+
+
+def check_exam():
+    # 有 Node 时运行网页自身的组卷和评分代码。无浏览器、网络和学生记录依赖。
+    import shutil
+    import subprocess
+    node = shutil.which("node")
+    if not node:
+        print("跳过资料馆脚本测试，未找到 Node.js")
+        return
+    db, _ = lesson.catalog()
+    source = lesson.read("tools/library.html")
+    parts = [source[source.index(a):source.index(b)] for a, b in [
+        ("const modes=", "const selection="), ("const circlePaper=", "function newInput(")]]
+    script = "const db=" + json.dumps(db, ensure_ascii=False) + ";\n" + "\n".join(parts) + r"""
+const assert=require('node:assert/strict');
+assert.equal(modes.length,5);
+assert.deepEqual(circleKeys,['PM8.7','PM8.8','PM8.9']);
+for(const k of Object.keys(db)){
+ assert.ok(firstAnswer(k) && !firstAnswer(k).includes('**核对**'),k);
+ for(let m=0;m<5;m++){
+  const t=examRequest([k],m);
+  assert.ok(t.includes(k+' '+db[k].title) && t.includes(modes[m][0]) && !t.includes(db[k].answer),k)
+ }
+}
+assert.ok(!examRequest(circleKeys,1).includes('PM9.4'));
+assert.deepEqual(circlePaper.map(p=>p.a),[16/2,314*6/100,314*100/100,(314*8+1600)/100,314*(25-16)/100]);
+assert.deepEqual(circlePaper.map(p=>p.answer),[13,28.26,113.04,25.7,62.8]);
+assert.equal(numeric(' １８。８４ '),18.84);
+assert.equal(numeric(''),null);
+for(let n=0;n<243;n++){
+ let x=n,earned=0,total=0,missed=[];
+ const answers=[4,4,6,4,2].map((points,i)=>{
+  const choice=x%3;x=Math.floor(x/3);
+  if(choice===2)return null;
+  total+=points;
+  if(choice===1){missed.push(i);return 0}
+  earned+=points;return circlePaper[i].a
+ });
+ assert.deepEqual(gradeCircle(answers),{earned,total,missed})
+}
+console.log('OK: 646 x 5 exam requests, 243 grading cases');
+"""
+    subprocess.run([node, "-"], input=script.encode(), check=True)
 
 
 def check():
     actual = {p.relative_to(root).as_posix() for p in root.rglob("*")
               if (p.is_file() or p.is_symlink()) and ".git" not in p.relative_to(root).parts}
     archived = {
+        "downloads/mini-library-v4.2.1.zip": "e64e7bb81d2b0ed8e8577d8dd4e6f58264aef5851f97cdaef9ddb05d3c167aef",
+        "downloads/mini-teacher-v4.2.1.zip": "54f3b24e84f8561a09ffc0b8e40dc292610ad8010c6ccaecd8de4727958e652c",
         "downloads/mini-library-v4.2.0.zip": "6940d2cb6e100cb379181d20b9c54065b332bb9abcb3109b0b3cd95639b0ea73",
         "downloads/mini-teacher-v4.2.0.zip": "ea405a30212a4348a57e1da7b940efa199c2363e26fb8d3ce794cc6c13991a7f",
         "downloads/mini-library-v4.0.2.zip": "73aad6d3cc7466e2df08afab3e503260d1ced386fc866452238c84df0c843f96",
@@ -154,6 +214,7 @@ def check():
         assert ready, "前置关系有缺失或循环"
         seen |= ready
     check_lessons(edges)
+    check_exam()
     print(f"OK: {len(files)} files, {len(edges)} lessons, {sum(map(len, edges.values()))} prerequisites, "
           f"{sum(map(len, links.values()))} links, 12 cards, 7 fixed questions")
 

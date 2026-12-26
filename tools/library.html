@@ -31,9 +31,15 @@ button[aria-pressed=true]{background:#15594d;color:white}
 #play{padding:18px 22px;border-radius:16px;background:#fff4d8;margin-bottom:14px}#playTitle{color:#965020;font-size:15px}#brief{font-size:18px;line-height:1.6}#picks{display:flex;flex-wrap:wrap;gap:8px}#outcome:not(:empty){border-top:1px dashed #c79d60;margin-top:13px;padding-top:10px}#outcome{font-weight:500;color:#764115}
 #atlas .top{position:sticky;top:0;background:#11483e;color:white}#atlas{max-height:90vh;color:#123f38}#atlas b{font-size:20px}.canvas{padding:8px 24px 26px}#pathways section{border-left:3px solid #aaccc3;padding:1px 0 8px 18px}#pathways h3{font-size:17px;margin:14px 0 10px}#pathways h3:before{content:"";display:inline-block;margin-left:-26px;margin-right:14px;width:13px;height:13px;background:#16735e;border-radius:50%}#pathways section div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(175px,100%),1fr));gap:8px}#pathways button{line-height:1.45;text-align:left;padding:10px}#pathways small{display:block;margin-top:4px;font-size:12px;color:inherit}#pathways [aria-current=true]{box-shadow:0 0 0 2px #176b58}#pathways [data-mark="1"]{background:#fff1d7;color:#744814}#pathways [data-mark="2"]{background:#e9effe;color:#304d8f}#pathways [data-mark="3"]{background:#d7f3e9;color:#125549}#mapMsg{display:block}#self{width:auto;margin-left:8px}#mapCount{font-size:13px;color:#42615b}#reveal{padding:12px 14px;background:#f4f8f6}#change{padding:5px 12px;font-size:14px}#practice{white-space:pre-line}
 @media(max-width:510px){#pathways section div{grid-template-columns:repeat(2,minmax(0,1fr))}#pathways button{font-size:14px;padding:8px}#play{padding:14px}#brief{font-size:17px}#list{max-height:104px}.canvas{padding:5px 15px 20px}}
+#test{background:#ffce78;font-weight:700;border:none}
+#exam{width:min(760px,96vw);max-height:92vh;color:#143b37}#exam .top{background:#113f39;color:white;position:sticky;top:0;z-index:1}#examTitle{font-size:20px}#exam .canvas{padding-top:1px}
+#exam h2{margin:15px 0 7px}#exam button:disabled{cursor:default;opacity:.52}#exam input[type=checkbox]{width:auto;margin:4px 9px 4px 2px;accent-color:#15624f}#exam label{display:block;padding:4px 0;cursor:pointer}#units{max-height:30vh;overflow:auto;border:1px solid #d5e1d9;border-radius:12px;padding:0 15px 8px}
+#units details{margin:0;padding:8px 0;border-top:0}#units details+details{border-top:1px solid #e0e7e4}#units div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:3px;font-size:15px}
+#examMode{width:100%}#examMsg{color:#97501a}#examSummary,#circleDemo{border-radius:15px;padding:16px 18px;margin:15px 0;background:#e6f5ef;white-space:pre-line}
+#paper section{border-top:1px solid #d6e6db;padding:13px 0;overflow-wrap:anywhere}#paper .solution{padding:12px 16px;background:#f5f7ed;border-radius:10px;white-space:pre-line}#paper textarea:disabled,#paper input:disabled{color:#1e4542;opacity:1}#paper input[type=text]{width:155px;margin-right:9px}#paper select{width:100%}#paper small{display:block}#paper p{white-space:pre-line}
 </style></head>
 <body>
-<header><div><div class="brand">mini<span>全科学习资料馆</span></div><span>v4.2.1 · 离线版</span><nav><button id="map">知识地图</button> <button id="labs">动手实验室</button></nav></div></header>
+<header><div><div class="brand">mini<span>全科学习资料馆</span></div><span>v4.3.0 · 离线版</span><nav><button id="test">单元测评</button> <button id="map">知识地图</button> <button id="labs">动手实验室</button></nav></div></header>
 <main>
 <aside aria-label="查找课程">
 <input type="search" id="q" placeholder="搜课名、关键词或编号" aria-label="搜课名、关键词或编号">
@@ -56,7 +62,32 @@ button[aria-pressed=true]{background:#15594d;color:white}
 <details id="origin"><summary>资料来源与核对范围</summary><p>题目为原创。资料链接供核对相关主题，不能据此推断每道题均已通过审阅。具体章节以手里的教材为准。点击外部链接需要联网。</p><div id="sources"></div></details>
 </article>
 </main>
-<footer>只在此设备上查阅，页面不记录成绩，不会自动发送资料。已安装 mini 的对话中，直接说“开始上课”即可。</footer>
+<footer>本页不保存成绩，不会自动发送资料。已安装 mini 的对话中，直接说“开始上课”即可。</footer>
+<dialog id="exam" aria-labelledby="examTitle">
+<div class="top"><b id="examTitle">单元测评</b><button id="examClose">返回资料馆</button></div>
+<div class="canvas">
+<div id="examSetup">
+<h2>1　选已学内容</h2>
+<div class="line"><select aria-label="测评学段" id="examStage"><option>小学</option><option>初中</option><option>高中</option></select><select aria-label="测评学科" id="examSubject"></select></div>
+<small>主题只用来找题。请按手里的教材勾选已学小节，可跨主题选择。切换学段或学科会清空勾选。</small>
+<div class="line"><b id="chosen" role="status"></b><button id="circleRange">只选圆的三个基础点</button><button id="clearRange">清空</button></div>
+<div id="units"></div>
+<h2>2　选择测评</h2>
+<select id="examMode" aria-label="测评类型"></select>
+<p id="examPlan"></p>
+<div class="line"><button id="requestExam" class="cta">复制出卷要求给 AI</button><button id="startFixed">离线自测</button></div>
+<small>复制的指令只带范围和规则，粘贴到 AI 对话后由老师出新题、批改。离线自测每个勾选点取一道原题，交卷后自行对照，不折算正式成绩。</small>
+<div id="circleDemo" hidden><b>六年级 · 圆的应用</b><p>仅在学过半圆包边和圆环面积后选用这份独立样卷。5 题，15 分钟，20 分。交卷后按最终数值自动核对。</p><button id="startCircle">已学以上内容，试做样卷</button></div>
+</div>
+<div id="examWork" hidden>
+<h2 id="examIntro" tabindex="-1"></h2><p id="examGuide"></p>
+<div id="examSummary" hidden tabindex="-1"></div>
+<div id="paper"></div>
+<div class="line"><button id="submitPaper" class="cta">交卷核对</button><button id="newExam" hidden>重新选题</button><button id="retryAI" hidden>复制专项复练要求</button></div>
+</div>
+<p role="status" id="examMsg"></p><textarea id="examText" rows="6" hidden readonly aria-label="手动复制出卷指令"></textarea>
+<small>本页不上传、不保存答卷。返回资料馆后可点“单元测评”接着作答，刷新或关闭页面会清空。</small>
+</div></dialog>
 <dialog id="atlas" aria-labelledby="atlasTitle"><div class="top"><b id="atlasTitle">我的知识地图</b><button id="back">返回本课</button></div>
 <div class="canvas"><div class="line"><select id="mapStage" aria-label="地图学段"><option>小学</option><option>初中</option><option>高中</option></select><select id="mapSubject" aria-label="地图学科"></select><small id="areaCount"></small></div>
 <small>选知识点进入课堂。课内标记只代表自评，不是测验或掌握等级。</small>
@@ -88,6 +119,192 @@ const games={
 };
 const labIDs=new Set(Array.from(experiment.matchAll(/lab\('([A-Z]+\d+\.\d+)'/g),m=>m[1]));
 const topics=Object.keys(games);
+// 组卷只接受同一学段和学科下主动勾选的知识点。
+const modes=[
+ ['随堂练习','3～5 题，5 分钟，10 分'],
+ ['单元小测','5～10 题，15 分钟，20 分。默认 5 题，依次 4、4、6、4、2 分'],
+ ['单元正式考试','15～25 题，45 分钟，100 分'],
+ ['月度综合考试','题量按学科，60 分钟，100 分'],
+ ['期中或期末模拟','先确认期中或期末、考试范围、时长与满分，按实际要求']
+];
+const circleKeys=['PM8.7','PM8.8','PM8.9'];
+function examRequest(keys,mode,remedial=false){
+ const d=db[keys[0]],range=keys.map(k=>k+' '+db[k].title).join('、');
+ return ['请作为 mini 老师，给我出'+d.stage+d.subject+'的'+(remedial?'错因专项复练':modes[mode].join('，'))+'。',
+ '只测已学范围　'+range+'。不扩展到整章、同名跨级内容、前置或后续考点。范围不清只追问一项。'+
+ (keys.some(k=>circleKeys.includes(k))?'半圆、圆环仅在我明确说学过时出题。':''),
+ remedial?'先让我指出具体错题和错因，再针对同一困难出新情境，逐题检验，保留原分。至少隔 7 天再独立复测，其他错因仍要保留。':
+ '参考基础、应用、综合、拓展的分值比 40%、30%、20%、10%，难度适应学情。只用原创新题，先独立复算、定给分点和总分。未学内容换题。时间只作建议，不虚报计时。',
+ '直接开始，默认逐题，要求整卷就一次发全。考试中不玩游戏，交卷前不透露答案、解析、对错或给分细则。提示要先问是否改作练习。暂停或下课就停，续考保留题号和已答内容，不重复计分。',
+ '交卷后按步骤批改，接受等价解法与有依据的开放答案。提示、未学、无效和缺必要材料的题单列，扣除其满分。未交卷、无真实作答或无有效满分不报成绩。分项列得分、有效满分和错因，指出首个分歧，换题补弱并约定延时复测。不推断全章掌握，不自动写入档案。'].join('\n')
+}
+const selection=()=>Array.from($('units').querySelectorAll('input:checked'),c=>c.value);
+function picked(){
+ const keys=selection();
+ $('chosen').textContent='已选 '+keys.length+' 项';
+ $('requestExam').disabled=$('startFixed').disabled=!keys.length;
+ $('startFixed').textContent='离线自测 · '+keys.length+' 题';
+ $('circleDemo').hidden=keys.length!==3||!circleKeys.every(k=>keys.includes(k));
+ $('examText').hidden=true;$('examMsg').textContent=''
+}
+function scope(keys=[]){
+ const groups=new Map(),subject=$('examSubject').value,stage=$('examStage').value;
+ $('circleRange').hidden=subject!=='数学'||stage!=='小学';
+ for(const k of ids){
+  const d=db[k];if(stage!==d.stage||subject!==d.subject)continue;
+  if(!groups.has(d.unit))groups.set(d.unit,[]);
+  groups.get(d.unit).push(k)
+ }
+ $('units').replaceChildren();
+ for(const [title,codes] of groups){
+  const wrap=node('details',''),box=node('div',''),head=node('summary',''),all=node('button','选中本组');
+  const update=()=>{const n=box.querySelectorAll('input:checked').length;head.textContent=title+'　'+n+' / '+codes.length;all.textContent=n===codes.length?'取消本组':'选中本组'};
+  for(const k of codes){
+   const label=node('label',''),check=node('input','');
+   check.type='checkbox';check.value=k;check.checked=keys.includes(k);if(check.checked)wrap.open=true;
+   check.onchange=()=>{update();picked()};label.append(check,db[k].title);box.append(label)
+  }
+  all.onclick=()=>{const val=all.textContent==='选中本组';for(const b of box.querySelectorAll('input'))b.checked=val;update();picked()};
+  update();wrap.append(head,all,box);$('units').append(wrap)
+ }
+ $('units').scrollTop=0;picked()
+}
+function examSubjects(k){
+ const names=new Set(ids.map(i=>db[i]).filter(d=>d.stage===$('examStage').value).map(d=>d.subject));
+ $('examSubject').replaceChildren(...Array.from(names,n=>new Option(n,n)));
+ if(k)$('examSubject').value=db[k].subject;
+ scope(k?[k]:[])
+}
+function plan(){ $('examPlan').textContent=modes[$('examMode').selectedIndex][1];picked() }
+for(const [name] of modes)$('examMode').add(new Option(name,name));
+$('examMode').selectedIndex=1;$('examMode').onchange=plan;
+$('examStage').onchange=()=>examSubjects();
+$('examSubject').onchange=()=>scope();
+$('clearRange').onclick=()=>scope();$('circleRange').onclick=()=>scope(circleKeys);
+let lastLesson='';
+function setupExam(){
+ $('examWork').hidden=true;$('examSetup').hidden=false;
+ $('paper').replaceChildren();$('examText').value='';
+ lastLesson=current;$('examStage').value=db[current].stage;examSubjects(current);plan();$('exam').scrollTop=0
+}
+$('test').onclick=()=>{if($('examWork').hidden&&lastLesson!==current)setupExam();$('exam').showModal()};
+$('examClose').onclick=()=>$('exam').close();
+$('newExam').onclick=setupExam;
+async function copyExam(keys,retry){
+ if(!keys.length)return;
+ const prompt=examRequest(keys,$('examMode').selectedIndex,retry);
+ $('examText').value=prompt;$('examText').hidden=false;$('examText').select();
+ try{await navigator.clipboard.writeText(prompt);$('examMsg').textContent='已复制。请粘贴到 AI 对话中。'}
+ catch{$('examMsg').textContent='已选中出卷要求，请手动复制到 AI 对话中。'}
+}
+$('requestExam').onclick=()=>copyExam(selection(),false);
+const circlePaper=[
+ {topic:'直径和半径',q:'画一个直径为 16 厘米的圆，圆规针尖和笔尖之间应相距多少厘米？',u:'厘米',a:8,why:'圆规的张口是半径。16 ÷ 2 ＝ 8 厘米。',next:'圆规张开 6.5 厘米，画出的圆直径是多少厘米？',answer:13,how:'6.5 × 2 ＝ 13 厘米。'},
+ {topic:'圆的周长',q:'一枚圆形徽章的半径是 3 厘米，沿外边缘绕一圈金线，不计接头，至少需要多少厘米？',u:'厘米',a:18.84,why:'绕一圈求周长。直径是 6 厘米，3.14 × 6 ＝ 18.84 厘米。',next:'圆形杯垫的直径是 9 厘米，给它包一圈边，不计接头，要用多长的边条？',answer:28.26,how:'3.14 × 9 ＝ 28.26 厘米。'},
+ {topic:'圆的面积',q:'一面圆形鼓的鼓面直径是 20 厘米，鼓面的面积是多少平方厘米？',u:'平方厘米',a:314,why:'先算半径 20 ÷ 2 ＝ 10 厘米，再算面积 3.14 × 10 × 10 ＝ 314 平方厘米。',next:'圆形贴纸的直径为 12 厘米，一张贴纸的面积是多少平方厘米？',answer:113.04,how:'半径为 6 厘米，3.14 × 6 × 6 ＝ 113.04 平方厘米。'},
+ {topic:'半圆的完整边界',q:'把直径 16 厘米的圆纸片沿直径剪成两半。沿其中一片的全部边缘描一圈，线有多长？',u:'厘米',a:41.12,why:'先求半圆弧长 3.14 × 16 ÷ 2 ＝ 25.12 厘米。还要加上剪开的直边 16 厘米，合计 41.12 厘米。',next:'直径 10 厘米的半圆形卡片，沿全部边缘围一圈彩带，不计接头，共需多少厘米？',answer:25.7,how:'3.14 × 10 ÷ 2 ＋ 10 ＝ 25.7 厘米。'},
+ {topic:'圆环的面积',q:'圆形花坛的半径是 4 米。紧贴花坛向外铺一圈宽 1 米的小路，铺路面积是多少平方米？',u:'平方米',a:28.26,why:'外圆半径为 4 ＋ 1 ＝ 5 米。外圆减去花坛，3.14 ×（5 × 5 − 4 × 4）＝ 28.26 平方米。',next:'圆形喷泉外有一圈同心圆环形步道，外圆半径为 6 米，内圆半径为 4 米。步道面积是多少平方米？',answer:62.8,how:'3.14 ×（6 × 6 − 4 × 4）＝ 62.8 平方米。'}
+];
+
+const weights=[4,4,6,4,2];
+function firstAnswer(k){
+ return db[k].answer.split(/\*\*(?:换题|换一题|辨错|核对)\*\*/)[0].replaceAll('**','').trim()
+}
+function numeric(raw){
+ const t=raw.trim().normalize('NFKC').replace('。','.');
+ return /^(?:\d+(?:\.\d*)?|\.\d+)$/.test(t)?Number(t):null
+}
+function gradeCircle(answers){
+ let earned=0,total=0;const missed=[];
+ answers.forEach((a,i)=>{
+  if(a===null)return;
+  total+=weights[i];
+  if(a===circlePaper[i].a)earned+=weights[i];else missed.push(i)
+ });
+ return {earned,total,missed}
+}
+function newInput(q){
+ const input=node(q.u?'input':'textarea','');
+ if(q.u){input.type='text';input.inputMode='decimal';input.maxLength=16;input.placeholder='只填数值'}
+ else{input.rows=3;input.placeholder='写下你的思路和答案'}
+ input.autocomplete='off';input.setAttribute('aria-label',q.q);return input
+}
+function tryAgain(q,section){
+ const box=node('details',''),field=newInput(q),button=node('button','核对新题'),reply=node('p','');
+ field.setAttribute('aria-label',q.next);reply.setAttribute('role','status');
+ box.append(node('summary','练一道新题 · 不改原分'),node('p',q.next),field,q.u+'　',button,reply);
+ button.onclick=()=>{
+  const n=numeric(field.value);if(n===null){reply.textContent='请先填写数值。';return}
+  reply.textContent=(n===q.answer?'答对了。':'再看看这一步。')+q.how;button.disabled=field.disabled=true
+ };
+ section.append(box)
+}
+function startPaper(circle){
+ const tasks=circle?circlePaper.map((p,i)=>({...p,k:circleKeys[[0,1,2,1,2][i]]})):
+  selection().map(k=>({k,q:db[k].question,topic:db[k].title}));
+ if(!tasks.length)return;
+ $('examSetup').hidden=true;$('examWork').hidden=false;$('examSummary').hidden=true;
+ $('examMsg').textContent='';$('examText').hidden=true;$('paper').replaceChildren();
+ $('examIntro').textContent=circle?'圆的应用 · 20 分 · 建议 15 分钟':db[tasks[0].k].stage+db[tasks[0].k].subject+' · 离线自测 '+tasks.length+' 题';
+ $('examGuide').textContent=circle?'π 取 3.14。用纸笔演算，每题只填最终数值，单位已给出。未学题不计入满分。':'每项一道固定练习。交卷后对照讲解，开放题也可有其他合理答案。若见过原题，请用 AI 生成新卷。';
+ $('submitPaper').hidden=false;$('newExam').hidden=$('retryAI').hidden=true;
+ const rows=tasks.map((p,i)=>{
+  const section=node('section',''),field=newInput(p),skip=node('input',''),label=node('label','');
+  skip.type='checkbox';skip.onchange=()=>{field.disabled=skip.checked};
+  label.append(skip,'还没学过或材料不全，跳过');
+  section.append(node('b','第 '+(i+1)+' 题'+(circle?'　'+weights[i]+' 分':'')),node('p',p.q),field,p.u||'',label);
+  $('paper').append(section);return {section,field,skip}
+ });
+ $('examIntro').focus();$('exam').scrollTop=0;
+ $('submitPaper').onclick=()=>{
+  if($('submitPaper').hidden)return;
+  const answers=rows.map(({skip,field})=>skip.checked?null:circle?numeric(field.value):field.value.trim());
+  const gap=answers.findIndex((v,i)=>!rows[i].skip.checked&&(circle?v===null:!v));
+  if(gap>=0){const msg='请完成第 '+(gap+1)+' 题'+(circle?'的数值':'')+'，或标明跳过。';
+   rows[gap].field.setCustomValidity(msg);rows[gap].field.oninput=()=>rows[gap].field.setCustomValidity('');
+   rows[gap].field.reportValidity();return}
+  const valid=answers.filter(a=>a!==null).length;
+  if(!valid){$('examMsg').textContent='全部跳过，没有可计分的题目。可以取消勾选后作答，或重新选题。';$('newExam').hidden=false;return}
+  $('examMsg').textContent='';$('newExam').hidden=false;$('submitPaper').hidden=true;
+  const marks=[],result=circle?gradeCircle(answers):null;
+  function report(){
+   let todo=[];
+   if(circle){
+    todo=result.missed;
+    $('examSummary').textContent='本次得分　'+result.earned+' / '+result.total+' 分　·　有效 '+valid+' 题\n'+
+     (todo.length?'建议先练　'+tasks[todo[0]].topic+'。看讲评后再独立试一道新题。':'有效题均答对。换个情境再验证一次。')
+   }else{
+    const pending=marks.filter(m=>m.selectedIndex===0).length;
+    todo=tasks.map((p,i)=>i).filter(i=>marks[i]?.selectedIndex===2);
+    $('examSummary').textContent='自评进度　'+(valid-pending)+' / '+valid+' 题　·　待巩固 '+todo.length+' 项\n'+
+     (todo.length?'建议先练　'+tasks[todo[0]].topic+'。':'对照每题的讲解标记需要复练的内容。')+' 自评不会登记为测验成绩。'
+   }
+   if(valid<tasks.length)$('examSummary').textContent+='\n已跳过 '+(tasks.length-valid)+' 题，不计错。';
+   $('retryAI').hidden=!todo.length;
+   $('retryAI').onclick=()=>copyExam([...new Set(todo.map(i=>tasks[i].k))],true)
+  }
+  rows.forEach(({section,field,skip},i)=>{
+   field.disabled=skip.disabled=true;
+   if(skip.checked){section.append(node('small','未测，不计入本次结果。'));return}
+   const p=tasks[i],review=node('div','');review.className='solution';
+   if(circle){
+    const correct=answers[i]===p.a;
+    review.textContent=p.topic+'　'+(correct?weights[i]:0)+' / '+weights[i]+' 分\n'+p.why;
+    if(!correct)tryAgain(p,review)
+   }else{
+    const mark=node('select','');mark.setAttribute('aria-label','第 '+(i+1)+' 题自评');
+    for(const name of ['请对照后自评','能独立解释','还要练习'])mark.add(new Option(name,name));
+    marks[i]=mark;mark.onchange=report;
+    review.append(node('b',p.topic),node('p',firstAnswer(p.k)),mark)
+   }
+   section.append(review)
+  });
+  report();$('examSummary').hidden=false;$('examSummary').focus();$('exam').scrollTop=0
+ }
+}
+$('startFixed').onclick=()=>startPaper(false);
+$('startCircle').onclick=()=>startPaper(true);
+
 function quick(k){
  const g=games[k];$('play').hidden=!g;
  if(!g)return;
