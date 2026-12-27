@@ -6,6 +6,15 @@
 
 PS2.2 的物态变化可查 [NASA 水循环图解](https://science.nasa.gov/kids/earth/what-is-the-water-cycle/)。PS4.4 的地轴倾斜可查 [NASA 地球资料](https://science.nasa.gov/earth/facts/)。PS3.4 的箭头方向见 [霍夫斯特拉大学食物网示例（第 1 页）](https://www.hofstra.edu/pdf/Academics/Colleges/SEAS/ctl/MISP/2014/MiSP_lesson_PredatorPrey_Assessment_L1.pdf#page=1)。
 
+### 课标主题定位
+
+2026-12-27 查对课标中的主题范围。页码从 PDF 封面数起。请另核所用教材、具体题目及答案。高中课标采用历史版本，现行考纲须另查。
+
+- PS1　[科学课标 2022 · PDF 19](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512580391748349.pdf#page=19) · 探究实践学段目标。观察、记录与对照须保留条件和证据。
+- PS2　[科学课标 2022 · PDF 26](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512580391748349.pdf#page=26) · 物质性质与变化，运动和相互作用见第 41 页起，能量见第 50 页起。
+- PS3　[科学课标 2022 · PDF 55](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512580391748349.pdf#page=55) · 生物结构、生命调节、生物与环境，分别见第 55、63、68 页起。
+- PS4　[科学课标 2022 · PDF 79](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512580391748349.pdf#page=79) · 地球、宇宙与环境，地球系统见第 85 页起，技术与工程另见第 97 页起。
+
 ## PS1.1 观察和提出问题
 
 **先问**　“地上有水”和“刚下过雨”，哪句直接看得见？

@@ -96,7 +96,8 @@ def library(data, sources):
     def encode(value):
         return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     return (read("tools/library.html").replace("/*CATALOG*/", encode([data, sources]))
-            .replace("/*CIRCLE*/", encode(read("visualization/circle.html"))))
+            .replace("/*CIRCLE*/", encode(read("visualization/circle.html")))
+            .replace("/*PRACTICE*/", read("tools/practice.js")))
 
 
 if __name__ == "__main__":

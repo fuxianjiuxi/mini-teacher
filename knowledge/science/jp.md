@@ -6,6 +6,15 @@
 
 JP1.7 的惯性原理见 [NASA 牛顿运动定律](https://science.nasa.gov/learn/basics-of-space-flight/chapter3-2/)。JP4.4 的电压、电流与电阻关系见 [The Physics Classroom 欧姆定律讲义](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Electric-Circuits/Ohms-Law/Lecture-Notes/LessonNotes.pdf?lang=en-US)。本页重力计算取 g＝10 N/kg，忽略未说明的能量损耗。
 
+### 课标主题定位
+
+2026-12-27 查对课标中的主题范围。页码从 PDF 封面数起。请另核所用教材、具体题目及答案。高中课标采用历史版本，现行考纲须另查。
+
+- JP1　[物理课标 2022 · PDF 22](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512585406488643.pdf#page=22) · 第 2.2 节的测量、速度、力和平衡，物质性质另见第 15 页起。
+- JP2　[物理课标 2022 · PDF 23](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512585406488643.pdf#page=23) · 压强、浮力与简单机械，机械功、功率和效率另见第 29～30 页。
+- JP3　[物理课标 2022 · PDF 24](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512585406488643.pdf#page=24) · 声与光，物态变化见第 15 页起，内能和热机见第 30 页。
+- JP4　[物理课标 2022 · PDF 31](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512585406488643.pdf#page=31) · 电路、电能与功率，电磁相互作用另见第 25 页起。
+
 ## JP1.1 单位测量与误差
 
 **先问**　2.40 m 等于多少厘米？

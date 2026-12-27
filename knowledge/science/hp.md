@@ -6,6 +6,15 @@
 
 HP1.7 与 HP2.3 可参照 [NASA 运动定律](https://science.nasa.gov/learn/basics-of-space-flight/chapter3-2/)和[引力与力学](https://science.nasa.gov/learn/basics-of-space-flight/chapter3-3/)。引力公式可查[夏威夷大学开放教材第 6.5 节](https://pressbooks-dev.oer.hawaii.edu/collegephysics/chapter/6-5-newtons-universal-law-of-gravitation/)。HP2.5 合力做功与动能变化见[道格拉斯学院物理第 6.2 节](https://pressbooks.bccampus.ca/douglasphys1107v2/chapter/6-2-kinetic-energy-and-the-work-energy-theorem/)。HP2.5 与 HP2.8 另可查 The Physics Classroom 的[机械能](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Work-Energy-and-Power/Problem-Solving-Examples/Lecture-Notes/LessonNotes.pdf?lang=en-US)及[波速](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Vibrations-and-Waves/The-Wave-Equation/Lecture-Notes/LessonNotes.pdf?lang=en-US)讲义。重力计算取 g＝10 m/s²。
 
+### 课标主题定位
+
+2026-12-27 查对课标中的主题范围。页码从 PDF 封面数起。请另核所用教材、具体题目及答案。高中课标采用历史版本，现行考纲须另查。
+
+- HP1　[物理课标 2017（2020 修订，历史版） · PDF 20](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520664858048.pdf#page=20) · 必修 1 的运动模型、相互作用和运动定律。
+- HP2　[物理课标 2017（2020 修订，历史版） · PDF 23](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520664858048.pdf#page=23) · 必修 2 的能量、曲线运动和引力，动量及振动与波另见第 33～36 页。
+- HP3　[物理课标 2017（2020 修订，历史版） · PDF 27](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520664858048.pdf#page=27) · 必修 3 从静电到电路与电磁波，选择性必修的磁场与感应另核第 37 页起。
+- HP4　[物理课标 2017（2020 修订，历史版） · PDF 41](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520664858048.pdf#page=41) · 分子、热学与近代物理，光学另见第 34～35 页，能源议题见第 31 页。
+
 ## HP1.1 位移与速度
 
 **先问**　小车先向东 8 m 再向西 3 m，共用 5 s，平均速度如何表示？

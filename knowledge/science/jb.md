@@ -6,6 +6,15 @@
 
 JB2.5 参看 [NASA 植物利用光能合成糖](https://science.nasa.gov/missions/landsat/a-well-rooted-study/)及 [UCAR 树木中碳的来源](https://scied.ucar.edu/activity/what-can-tree-do)。JB2.7 参看 [霍夫斯特拉大学食物网示例（第 1 页）](https://www.hofstra.edu/pdf/Academics/Colleges/SEAS/ctl/MISP/2014/MiSP_lesson_PredatorPrey_Assessment_L1.pdf#page=1)。JB4.3 可查 [美国国家医学图书馆的人类 1 号染色体实例](https://medlineplus.gov/genetics/chromosome/1/)。
 
+### 课标主题定位
+
+2026-12-27 查对课标中的主题范围。页码从 PDF 封面数起。请另核所用教材、具体题目及答案。高中课标采用历史版本，现行考纲须另查。
+
+- JB1　[生物学课标 2022 · PDF 16](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512582539224892.pdf#page=16) · 生命结构层次，生物多样性见第 18 页起。
+- JB2　[生物学课标 2022 · PDF 24](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512582539224892.pdf#page=24) · 植物的生活，生态联系见第 21 页起。
+- JB3　[生物学课标 2022 · PDF 27](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512582539224892.pdf#page=27) · 人体生理与健康，见第 27～31 页。
+- JB4　[生物学课标 2022 · PDF 32](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512582539224892.pdf#page=32) · 遗传和进化，生殖发育与健康见第 27 页起，生物学与社会另见第 35 页起。
+
 ## JB1.1 生命特征与探究
 
 **先问**　会移动就是生物吗？

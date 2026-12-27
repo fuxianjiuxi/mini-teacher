@@ -6,6 +6,14 @@
 
 HQ1.4 的浓度与稀释参见 [Chemistry LibreTexts 稀释关系](https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Beginning_Chemistry_%28Ball%29/11%3A_Solutions/11.04%3A_Dilutions_and_Concentrations)。以下资料来自 BCcampus 开放教材。HQ2.3 查[动态平衡](https://opentextbc.ca/introductorychemistry/chapter/chemical-equilibrium/)和[催化剂与平衡常数](https://pressbooks.bccampus.ca/aperrott/chapter/shifting-equilibria-le-chateliers-principle/)，HQ1.5 查[原子半径的周期变化](https://pressbooks.bccampus.ca/chemistry2eengineering/chapter/6-5-periodic-variations-in-element-properties-chemistry-2e/)，HQ3.1 查[原子结构与质量数](https://pressbooks.bccampus.ca/aperrott/chapter/atomic-structure-and-symbolism/)，HQ3.2 查[分子构型与极性](https://opentextbc.ca/introductorychemistry/chapter/molecular-shapes-and-polarity/)。本页只作符号推理。
 
+### 课标主题定位
+
+2026-12-27 查对课标中的主题范围。页码从 PDF 封面数起。请另核所用教材、具体题目及答案。高中课标采用历史版本，现行考纲须另查。
+
+- HQ1　[化学课标 2017（2020 修订，历史版） · PDF 19](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517517668288401.pdf#page=19) · 必修的物质及变化、周期律、常见元素和实验探究，见第 19～35 页。
+- HQ2　[化学课标 2017（2020 修订，历史版） · PDF 36](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517517668288401.pdf#page=36) · 选择性必修的能量、反应方向、速率与平衡，见第 36～44 页。
+- HQ3　[化学课标 2017（2020 修订，历史版） · PDF 44](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517517668288401.pdf#page=44) · 物质结构与性质，另查第 53 页起的有机化学基础。
+
 ## HQ1.1 物质分类与转化
 
 **先问**　Na₂CO₃ 是碱还是盐？

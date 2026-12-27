@@ -18,6 +18,22 @@ PE3.1～3.3 参照 [LSI 一般现在时与现在进行时](https://www.lsi.edu/e
 - HE1.8　[剑桥语法 · only 的位置](https://dictionary.cambridge.org/grammar/british-grammar/only)
 - HE3.3　[剑桥语法 · each 的主谓一致](https://dictionary.cambridge.org/us/grammar/british-grammar/each-)
 
+### 课标主题定位
+
+2026-12-27 查对课标中的主题范围。页码从 PDF 封面数起。请另核所用教材、具体题目及答案。高中课标采用历史版本，现行考纲须另查。
+
+- PE1　[英语课标 2022 · PDF 26](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=26) · 表 9 的语音要求，词汇另见第 27 页表 10。
+- PE2　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · 表 11 的简单句与交际。第 145～149 页附录不能整体当成小学考试范围。
+- PE3　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · 表 11 从常用时态到将来、过去表达。比较级等按教材核对。
+- PE4　[英语课标 2022 · PDF 33](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=33) · 表 16 的二级理解与表达技能，续见第 34 页。
+- JE1　[英语课标 2022 · PDF 26](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=26) · 表 9 的三级语音要求，词汇和构词另见第 27、146～147 页。
+- JE2　[英语课标 2022 · PDF 145](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=145) · 附录 4 的词类，时态与语态见第 148 页，带加号的项目只要求理解。
+- JE3　[英语课标 2022 · PDF 147](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=147) · 简单句、复合句与主谓一致，接第 148～149 页，按附录标记区分要求。
+- JE4　[英语课标 2022 · PDF 34](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=34) · 七至九年级理解和表达技能从表 17 起分列，体裁另查第 25 页。
+- HE1　[英语课标 2017（2020 修订，历史版） · PDF 32](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=32) · 语法在语境中的使用，词汇另见第 31 页，按实际模块定难度。
+- HE2　[英语课标 2017（2020 修订，历史版） · PDF 35](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=35) · 语篇衔接与结构，理解性技能另见第 44 页起。
+- HE3　[英语课标 2017（2020 修订，历史版） · PDF 44](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=44) · 语言技能与交流活动，具体题型另核当地考试说明。
+
 ## PE1.2 常见拼读规律
 
 把 cap 改成 cape，元音怎么变？

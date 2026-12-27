@@ -13,7 +13,7 @@ import lesson
 
 files = {"SKILL.md", "README.md", "LICENSE", "agents/openai.yaml",
          "platforms/universal.txt", "tests/check.py", "tests/scenarios.md",
-         "tools/lesson.py", "tools/library.html", "visualization/circle.html",
+         "tools/lesson.py", "tools/library.html", "tools/practice.js", "visualization/circle.html",
          "curriculum/sources.md", "questions/circle.md"}
 for folder, names in {
     "references": "teaching assessment memory examination quality",
@@ -30,9 +30,9 @@ for folder, names in {
 
 def packages():
     pages = {f"mini-teacher/{n}": (root / n).read_bytes() for n in files
-             if n != "README.md" and not n.startswith(("tests/", "tools/"))}
-    return {"mini-teacher-v4.3.1.zip": pages,
-            "mini-library-v4.3.1.zip": {"mini-library.html": lesson.library(*lesson.catalog()).encode(),
+             if n == "tools/practice.js" or (n != "README.md" and not n.startswith(("tests/", "tools/")))}
+    return {"mini-teacher-v5.0.0.zip": pages,
+            "mini-library-v5.0.0.zip": {"mini-library.html": lesson.library(*lesson.catalog()).encode(),
                                        "LICENSE": (root / "LICENSE").read_bytes()}}
 
 
@@ -45,6 +45,9 @@ def check_lessons(edges):
     for k, item in db.items():
         assert item["question"].strip() and item["answer"].strip() and "## " not in item["answer"], k
         assert "https://" in refs[item["file"]], k
+        prefix = "- " + k.split(".")[0] + "　"
+        scope = [line for line in refs[item["file"]].splitlines() if line.startswith(prefix)]
+        assert len(scope) == 1 and "https://" in scope[0], (k, "缺课标查阅范围")
         assert set(item["before"]) == edges[k] and all(k in db[b]["after"] for b in edges[k])
         if "card" in item:
             card = item["card"]
@@ -115,12 +118,45 @@ def check_exam():
     if not node:
         print("跳过资料馆脚本测试，未找到 Node.js")
         return
-    db, _ = lesson.catalog()
-    source = lesson.read("tools/library.html")
+    db, refs = lesson.catalog()
+    source = lesson.library(db, refs)
     parts = [source[source.index(a):source.index(b)] for a, b in [
+        ("function practice(k,variant)", "const labIDs="), ("const book=", "async function copyTo("),
         ("const modes=", "const selection="), ("const circlePaper=", "function newInput(")]]
-    script = "const db=" + json.dumps(db, ensure_ascii=False) + ";\n" + "\n".join(parts) + r"""
+    script = "const [db,refs]=" + json.dumps([db, refs], ensure_ascii=False) + ";\n" + "\n".join(parts) + r"""
 const assert=require('node:assert/strict');
+assert.equal(Object.keys(games).length,16);
+for(const [k,g] of Object.entries(games))assert.ok(db[k] && g.length>=4 && g.slice(2).every(x=>x[0]&&x[1]));
+const school=book.flatMap(a=>a.slice(1));
+assert.equal(new Set(school).size,12);
+assert.ok(book.length===8&&school.every(k=>db[k].stage==='小学' && db[k].subject==='数学' && practice(k,0)));
+const seen=new Set(),types=tiers.flatMap(([t,...a])=>a.map(()=>t));
+assert.equal(types.length,23);
+for(const k of Object.keys(db)){
+ const prompts=new Set();
+ const covered=!!practice(k,0);
+ for(const [v,type] of types.entries()){
+  const prompt=variantRequest(k,v);
+  assert.ok(prompt.includes(k+' '+db[k].title)&&prompt.includes(type)&&!prompt.includes(db[k].answer));prompts.add(prompt);
+  const p=practice(k,v);
+  if(!covered){assert.equal(p,null);continue}
+  assert.ok(p.q&&p.solution&&p.type===type&&!seen.has(p.q));
+  assert.deepEqual(p,practice(k,v));seen.add(p.q);
+ }
+ assert.equal(prompts.size,23);
+}
+assert.equal(seen.size,437);
+for(const v of [NaN,-1,23,1.5,'1'])assert.equal(practice('PM6.2',v),null);
+assert.equal(practice('__proto__',0),null);
+for(const net of [150,180])for(const weeks of [1,4,16]){
+ const plan=studyPlan('PM8.9',weeks,net,new Map([['JM5.4',1],['PM5.5',3]]));
+ assert.equal(plan.length,weeks);assert.ok(plan[0].old.includes('JM5.4')&&plan[0].focus.includes('PM8.9'));
+ for(const p of plan){
+  assert.equal(p.minutes.reduce((a,b)=>a+b),net);assert.equal(p.minutes.length,p.blocks.length);
+  assert.equal(net+10*(p.blocks.length-1),net===150?180:220)
+ }
+}
+console.log('OK: 16 activities, 8 units, 437 offline variants, 646 x 23 AI exercise requests');
 assert.equal(modes.length,5);
 assert.deepEqual(circleKeys,['PM8.7','PM8.8','PM8.9']);
 for(const k of Object.keys(db)){
@@ -165,6 +201,8 @@ def check():
     actual = {p.relative_to(root).as_posix() for p in root.rglob("*")
               if (p.is_file() or p.is_symlink()) and ".git" not in p.relative_to(root).parts}
     archived = {
+        "downloads/mini-library-v4.3.1.zip": "689c72c82b411929042e2167ded64d0c24ab70770ef08ad103aff51a5c241168",
+        "downloads/mini-teacher-v4.3.1.zip": "c75aaa1ae3ae55e056293a47c261d6789168c19951a423eceef2da6b8fc24a80",
         "downloads/mini-library-v4.3.0.zip": "4f5343dd41f02be5c8e2e162c2f956728c89c6dc9acb66b691739ac71e238dc1",
         "downloads/mini-teacher-v4.3.0.zip": "d60dd28d6ceaa98ea42d32387993330ffe4b6a619d84a0c279c341dde8f3061c",
         "downloads/mini-library-v4.2.1.zip": "e64e7bb81d2b0ed8e8577d8dd4e6f58264aef5851f97cdaef9ddb05d3c167aef",

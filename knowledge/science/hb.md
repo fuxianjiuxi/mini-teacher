@@ -6,6 +6,15 @@
 
 HB2.1 与 HB2.4 分别参考 Hillsborough College 开放教材的[遗传定律](https://pressbooks.hcfl.edu/bio1/chapter/laws-of-inheritance/)与[DNA 半保留复制（图 14.12）](https://pressbooks.hcfl.edu/bio1/chapter/basics-of-dna-replication/)。HB4.2 中能量跨营养级传递可读[国家地理教育资源](https://education.nationalgeographic.org/resource/energy-transfer-ecosystems/)。遗传概率仅针对题设模型。
 
+### 课标主题定位
+
+2026-12-27 查对课标中的主题范围。页码从 PDF 封面数起。请另核所用教材、具体题目及答案。高中课标采用历史版本，现行考纲须另查。
+
+- HB1　[生物学课标 2017（2020 修订，历史版） · PDF 20](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517519140545267.pdf#page=20) · 分子、细胞结构、代谢与细胞历程，见第 20～24 页。
+- HB2　[生物学课标 2017（2020 修订，历史版） · PDF 24](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517519140545267.pdf#page=24) · 遗传与进化的模块目标及内容要求，见第 24～28 页。
+- HB3　[生物学课标 2017（2020 修订，历史版） · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517519140545267.pdf#page=28) · 稳态与调节，见第 28～32 页。
+- HB4　[生物学课标 2017（2020 修订，历史版） · PDF 32](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517519140545267.pdf#page=32) · 生物与环境，生物技术概念与伦理另见第 36 页起。
+
 ## HB1.1 细胞分子组成
 
 **先问**　氨基酸和蛋白质是什么关系？
