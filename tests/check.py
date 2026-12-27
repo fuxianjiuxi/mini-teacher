@@ -31,8 +31,8 @@ for folder, names in {
 def packages():
     pages = {f"mini-teacher/{n}": (root / n).read_bytes() for n in files
              if n != "README.md" and not n.startswith(("tests/", "tools/"))}
-    return {"mini-teacher-v4.3.0.zip": pages,
-            "mini-library-v4.3.0.zip": {"mini-library.html": lesson.library(*lesson.catalog()).encode(),
+    return {"mini-teacher-v4.3.1.zip": pages,
+            "mini-library-v4.3.1.zip": {"mini-library.html": lesson.library(*lesson.catalog()).encode(),
                                        "LICENSE": (root / "LICENSE").read_bytes()}}
 
 
@@ -50,6 +50,14 @@ def check_lessons(edges):
             card = item["card"]
             assert list(card) == labels and all(card.values()) and card["知识编号"] == k, k
             assert item["status"] == "已核对来源", k
+            needed = set(re.findall(r"[PJH][A-Z]\d+\.\d+", card["前置知识"]))
+            reachable = set(edges[k])
+            pending = list(reachable)
+            while pending:
+                more = edges[pending.pop()] - reachable
+                reachable.update(more)
+                pending.extend(more)
+            assert needed <= reachable, (k, "备课卡前置缺失", needed - reachable)
         else:
             assert item["status"] == "待核验", k
     # 单题模式只展示题干，不能依赖学科前言中的常量。
@@ -127,18 +135,28 @@ assert.deepEqual(circlePaper.map(p=>p.a),[16/2,314*6/100,314*100/100,(314*8+1600
 assert.deepEqual(circlePaper.map(p=>p.answer),[13,28.26,113.04,25.7,62.8]);
 assert.equal(numeric(' １８。８４ '),18.84);
 assert.equal(numeric(''),null);
-for(let n=0;n<243;n++){
+assert.equal(paperAnswer('  ',false,true),'');
+assert.equal(paperAnswer(' 0 ',false,true),0);
+assert.equal(paperAnswer('abc',false,true),undefined);
+assert.equal(paperAnswer('abc',true,true),null);
+assert.equal(paperAnswer('模拟作答',false,false),'模拟作答');
+const tasks=circlePaper.map((q,i)=>({...q,k:circleKeys[[0,1,2,1,2][i]]}));
+const retry=(todo)=>examRequest(['PM8.8'],1,practiceTargets(tasks,todo,['',18,'',25.12,'']));
+assert.notEqual(retry([1]),retry([3]));
+assert.ok(retry([1,3]).includes('整圆的周长') && retry([1,3]).includes('半圆的完整边界'));
+assert.ok(!retry([1,3]).includes('25.12') && !retry([1,3]).includes('41.12'));
+for(let n=0;n<1024;n++){
  let x=n,earned=0,total=0,missed=[];
  const answers=[4,4,6,4,2].map((points,i)=>{
-  const choice=x%3;x=Math.floor(x/3);
+  const choice=x%4;x=Math.floor(x/4);
   if(choice===2)return null;
   total+=points;
-  if(choice===1){missed.push(i);return 0}
+  if(choice===1||choice===3){missed.push(i);return choice===1?0:''}
   earned+=points;return circlePaper[i].a
  });
  assert.deepEqual(gradeCircle(answers),{earned,total,missed})
 }
-console.log('OK: 646 x 5 exam requests, 243 grading cases');
+console.log('OK: 646 x 5 exam requests, 1024 grading cases');
 """
     subprocess.run([node, "-"], input=script.encode(), check=True)
 
@@ -147,6 +165,8 @@ def check():
     actual = {p.relative_to(root).as_posix() for p in root.rglob("*")
               if (p.is_file() or p.is_symlink()) and ".git" not in p.relative_to(root).parts}
     archived = {
+        "downloads/mini-library-v4.3.0.zip": "4f5343dd41f02be5c8e2e162c2f956728c89c6dc9acb66b691739ac71e238dc1",
+        "downloads/mini-teacher-v4.3.0.zip": "d60dd28d6ceaa98ea42d32387993330ffe4b6a619d84a0c279c341dde8f3061c",
         "downloads/mini-library-v4.2.1.zip": "e64e7bb81d2b0ed8e8577d8dd4e6f58264aef5851f97cdaef9ddb05d3c167aef",
         "downloads/mini-teacher-v4.2.1.zip": "54f3b24e84f8561a09ffc0b8e40dc292610ad8010c6ccaecd8de4727958e652c",
         "downloads/mini-library-v4.2.0.zip": "6940d2cb6e100cb379181d20b9c54065b332bb9abcb3109b0b3cd95639b0ea73",
