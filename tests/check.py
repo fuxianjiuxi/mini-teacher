@@ -31,8 +31,8 @@ for folder, names in {
 def packages():
     pages = {f"mini-teacher/{n}": (root / n).read_bytes() for n in files
              if n == "tools/practice.js" or (n != "README.md" and not n.startswith(("tests/", "tools/")))}
-    return {"mini-teacher-v5.0.0.zip": pages,
-            "mini-library-v5.0.0.zip": {"mini-library.html": lesson.library(*lesson.catalog()).encode(),
+    return {"mini-teacher-v5.1.0.zip": pages,
+            "mini-library-v5.1.0.zip": {"mini-library.html": lesson.library(*lesson.catalog()).encode(),
                                        "LICENSE": (root / "LICENSE").read_bytes()}}
 
 
@@ -62,7 +62,10 @@ def check_lessons(edges):
                 pending.extend(more)
             assert needed <= reachable, (k, "备课卡前置缺失", needed - reachable)
         else:
-            assert item["status"] == "待核验", k
+            assert item["status"] == "已核对来源", k
+            note = item["evidence"]
+            assert re.search(r"\]\(https://[^)]+\)", note) and note not in refs[item["file"]], k
+            assert note not in item["question"] and note in lesson.render(k, db), k
     # 单题模式只展示题干，不能依赖学科前言中的常量。
     for code, unit in (("JP2.2", "N/kg"), ("JP2.4", "N/kg"), ("HP1.4", "m/s²"), ("HP2.1", "m/s²")):
         assert f"g＝10 {unit}" in db[code]["question"], code
@@ -84,7 +87,7 @@ def check_lessons(edges):
         if 'humanities/' in item['file']:
             assert re.fullmatch(r'\*\*听完再讲\*\*　[^\n]+\n\n\*\*换一题\*\*　[^\n]+\n\n\*\*核对\*\*　[^\n]+', answer), k
         assert '**核对**' not in item['question'], k
-        if item["status"] == "待核验":
+        if "card" not in item:
             assert "**核对**" in answer, k
         for prompt in re.finditer(r'\*\*(辨错|换题|换一题|再辨分布)\*\*', answer):
             assert '**核对**' in answer[prompt.end():], k
@@ -138,6 +141,7 @@ for(const k of Object.keys(db)){
  for(const [v,type] of types.entries()){
   const prompt=variantRequest(k,v);
   assert.ok(prompt.includes(k+' '+db[k].title)&&prompt.includes(type)&&!prompt.includes(db[k].answer));prompts.add(prompt);
+  assert.ok(!db[k].evidence||!prompt.includes(db[k].evidence),k);
   const p=practice(k,v);
   if(!covered){assert.equal(p,null);continue}
   assert.ok(p.q&&p.solution&&p.type===type&&!seen.has(p.q));
@@ -145,7 +149,10 @@ for(const k of Object.keys(db)){
  }
  assert.equal(prompts.size,23);
 }
-assert.equal(seen.size,437);
+assert.equal(seen.size,920);
+const extra=Object.keys(db).filter(k=>practice(k,0));
+assert.equal(extra.length,40);
+assert.equal(new Set(extra.map(k=>db[k].stage+db[k].subject)).size,26);
 for(const v of [NaN,-1,23,1.5,'1'])assert.equal(practice('PM6.2',v),null);
 assert.equal(practice('__proto__',0),null);
 for(const net of [150,180])for(const weeks of [1,4,16]){
@@ -156,13 +163,14 @@ for(const net of [150,180])for(const weeks of [1,4,16]){
   assert.equal(net+10*(p.blocks.length-1),net===150?180:220)
  }
 }
-console.log('OK: 16 activities, 8 units, 437 offline variants, 646 x 23 AI exercise requests');
+console.log('OK: 16 activities, 8 units, 920 offline variants, 646 x 23 AI exercise requests');
 assert.equal(modes.length,5);
 assert.deepEqual(circleKeys,['PM8.7','PM8.8','PM8.9']);
 for(const k of Object.keys(db)){
  assert.ok(firstAnswer(k) && !firstAnswer(k).includes('**核对**'),k);
  for(let m=0;m<5;m++){
   const t=examRequest([k],m);
+  assert.ok(!db[k].evidence||!t.includes(db[k].evidence),k);
   assert.ok(t.includes(k+' '+db[k].title) && t.includes(modes[m][0]) && !t.includes(db[k].answer),k)
  }
 }
@@ -201,6 +209,8 @@ def check():
     actual = {p.relative_to(root).as_posix() for p in root.rglob("*")
               if (p.is_file() or p.is_symlink()) and ".git" not in p.relative_to(root).parts}
     archived = {
+        "downloads/mini-library-v5.0.0.zip": "8fd7f203d1c0a04695b7113b356ff11736f8634362df36a3645d27f87dcb23c7",
+        "downloads/mini-teacher-v5.0.0.zip": "cb0d31d5359cb5f3d903eceb00812c7fd8ad8beb77fe33690ec45897731b5e3b",
         "downloads/mini-library-v4.3.1.zip": "689c72c82b411929042e2167ded64d0c24ab70770ef08ad103aff51a5c241168",
         "downloads/mini-teacher-v4.3.1.zip": "c75aaa1ae3ae55e056293a47c261d6789168c19951a423eceef2da6b8fc24a80",
         "downloads/mini-library-v4.3.0.zip": "4f5343dd41f02be5c8e2e162c2f956728c89c6dc9acb66b691739ac71e238dc1",

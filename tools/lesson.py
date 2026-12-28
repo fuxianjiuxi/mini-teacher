@@ -41,6 +41,12 @@ def catalog():
         matches = list(heading.finditer(text))
         assert matches, name
         preface = text[:matches[0].start()].strip()
+        preface, _, details = preface.partition("### 逐项核对")
+        verified = {}
+        for k, note in re.findall(r"^- ([PJH][A-Z]\d+\.\d+)　(.+)$", details, re.M):
+            assert k not in verified and k in data and "https://" in note, (name, k)
+            verified[k] = note
+        preface = preface.strip()
         if "### 依据与边界" in text:
             preface += "\n\n" + text.split("### 依据与边界", 1)[1].strip()
         if path.stem == "circle":
@@ -67,9 +73,14 @@ def catalog():
                 q, a = block.split("\n\n", 1)
                 row["question"] = re.sub(r"^\*\*[^*]+\*\*\s*", "", q)
                 row["answer"] = a.strip()
-                if "card" not in row:
+                if code in verified:
+                    assert "card" not in row, code
+                    row["evidence"] = verified.pop(code)
+                    row["status"] = "已核对来源"
+                elif "card" not in row:
                     row["status"] = "待核验"
             row["file"] = name
+        assert not verified, (name, "未匹配的核验记录", list(verified))
     return data, sources
 
 
@@ -77,6 +88,8 @@ def render(code, data):
     item = data[code]
     lines = [f'{code} {item["stage"]}{item["subject"]} · {item["title"]} · {item["status"]}',
              item["question"], item["answer"]]
+    if "evidence" in item:
+        lines.append("本题依据与解析　" + item["evidence"])
     for key, value in item.get("card", {}).items():
         lines.append(f"{key}　{value}")
     for field, label in [("before", "建议前置"), ("after", "后续"), ("related", "可选联系")]:

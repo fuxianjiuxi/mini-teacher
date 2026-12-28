@@ -1,8 +1,8 @@
 # 英语 · 用情境判断形式和意思
 
-**待核验** · 原创短课。先给学生看问题，等到作答后再给反馈。发出“换一题”后先等学生作答，再用“核对”栏讲评。开放题按证据和理由评判，允许其他合理表达。
+原创短课。先给学生看问题，等到作答后再给反馈。发出“换一题”后先等学生作答，再用“核对”栏讲评。开放题按证据和理由评判，允许其他合理表达。
 
-学段参考教育部[义务教育课程标准通知（2022 年版）](https://hudong.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html)及[普通高中课程标准通知（2017 年版 2020 年修订）](https://hudong.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)。通知仅用于核对学科范围。各题尚未逐条核对课标条目或对应教材页码，学段顺序以所用教材为准。
+学段参考教育部[义务教育课程标准通知（2022 年版）](https://hudong.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html)及[普通高中课程标准通知（2017 年版 2020 年修订）](https://hudong.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html)。通知仅用于核对学科范围。逐项核对见下文。教材页码与实际进度以所用版本为准。
 
 PE3.1～3.3 参照 [LSI 一般现在时与现在进行时](https://www.lsi.edu/en/simple-present-v-present-continuous)，含 wash → washes。JE2.5 查[伊利诺伊大学斯普林菲尔德分校的过去进行时说明](https://www.uis.edu/learning-hub/writing-resources/handouts/learning-hub/verb-tenses)，JE2.6 查 [剑桥语法 · 现在完成时](https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked)，JE2.7 查[罗切斯特理工学院的被动语态说明](https://www.rit.edu/ntid/sea/processes/passive)。没有真实音频时，仅练文字理解与表达。
 
@@ -13,7 +13,7 @@ PE3.1～3.3 参照 [LSI 一般现在时与现在进行时](https://www.lsi.edu/e
 - JE2.4　[剑桥语法 · 禁止与不必](https://dictionary.cambridge.org/grammar/british-grammar/have-to-and-must)
 - JE3.7、HE1.6　[剑桥语法 · 关系代词及其省略条件](https://dictionary.cambridge.org/us/grammar/british-grammar/relative-pronouns)
 - HE1.1　[剑桥语法 · raise 与 rise](https://dictionary.cambridge.org/grammar/british-grammar/raise-or-rise)
-- HE1.4　[普渡大学写作中心 · 分词短语与逻辑主语](https://owl.purdue.edu/owl/general_writing/mechanics/dangling_modifiers_and_how_to_correct_them.html)
+- HE1.4　[圣克拉拉大学写作中心 · 分词短语与逻辑主语](https://www.scu.edu/provost/writingcenter/resources/style--grammar-resources/dangling-and-misplaced-modifiers/)
 - HE1.8　[剑桥语法 · 倒装](https://dictionary.cambridge.org/grammar/british-grammar/inversion)
 - HE1.8　[剑桥语法 · only 的位置](https://dictionary.cambridge.org/grammar/british-grammar/only)
 - HE3.3　[剑桥语法 · each 的主谓一致](https://dictionary.cambridge.org/us/grammar/british-grammar/each-)
@@ -33,6 +33,85 @@ PE3.1～3.3 参照 [LSI 一般现在时与现在进行时](https://www.lsi.edu/e
 - HE1　[英语课标 2017（2020 修订，历史版） · PDF 32](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=32) · 语法在语境中的使用，词汇另见第 31 页，按实际模块定难度。
 - HE2　[英语课标 2017（2020 修订，历史版） · PDF 35](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=35) · 语篇衔接与结构，理解性技能另见第 44 页起。
 - HE3　[英语课标 2017（2020 修订，历史版） · PDF 44](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=44) · 语言技能与交流活动，具体题型另核当地考试说明。
+
+### 逐项核对
+
+2026-12-28 逐项核对课标目标、原创题与追问。所引课标页用于定位能力和方法，具体用语和答案由本项目独立推敲，部分语法另有上列分题入口。高中沿用历史版，不据此推断当前考纲。未作教师签审。
+
+- PE1.1　[英语课标 2022 · PDF 26](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=26) · 按字母与读音的关系，区分 b、d 的字母名 /biː/、/diː/ 和两个例词开头的辅音 /b/、/d/。
+- PE1.2　[英语课标 2022 · PDF 26](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=26) · 拼读要核对两组词，cap、tap 中读 /æ/，cape、tape 中读 /eɪ/，不能推及所有末尾为 e 的词。
+- PE1.3　[英语课标 2022 · PDF 26](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=26) · 句重音能提示焦点，RED 强调颜色，SAM 强调购买者，是否在纠错还要看语境。
+- PE1.4　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · 核对钟点表达，四分之一小时是 15 分钟，从七点向后算是 7:15，向前算是 6:45。
+- PE1.5　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · 描述日常活动时用一般现在时，核对搭配 play basketball 与 play the piano，二者都可接 after school。
+- PE1.6　[英语课标 2022 · PDF 33](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=33) · 提取就餐地点，分别由 in the hall 和 under a tree 定位，天气不回答地点问题。
+- PE2.1　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · 在简单句中判断所属，my、her 后跟本题名词，mine、hers 可独立代替相应名词短语。
+- PE2.2　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · 描述人物状态时先看完整主语，姐姐和我可换成 we，单说姐姐可换成 she，分别用 are、is。
+- PE2.3　[英语课标 2022 · PDF 26](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=26) · 先辨词首音，owl 前用 an，uniform 以 /j/ 起音用 a，第二次指同一只猫头鹰用 the。
+- PE2.4　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · 表达位置同时核对数量，两只猫在椅下用 are 和 under，一本书在桌上用 is 和 on。
+- PE2.5　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · 按答句选择问法，By bus 说明方式，用 How，At eight 给出时间，可问 What time 或 When。
+- PE2.6　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · 由疑问句换到陈述句时调整 she 和 can 的顺序，两个句子里的 swim 都保持原形。
+- PE3.1　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · 区分习惯和眼下的动作，日常步行用 walk，此刻正在步行用 am walking。
+- PE3.2　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · 日常习惯的肯定句用 washes，否定句用 doesn’t wash，保留 every day 后不等于从来不洗。
+- PE3.3　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · 两题都描述正在搭窝，two birds 配 are building，one bird 配 is building。
+- PE3.4　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · yesterday 指向已结束的过去，陈述句用 went，一般疑问句由 Did 标示过去，后用 go。
+- PE3.5　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · 表达既定计划，I am 和 We are 都接 going to visit，称谓前的 my 随题意换为 our。
+- PE3.6　[英语课标 2022 · PDF 28](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=28) · 比较两根绳子的长度，3 米大于 2 米，蓝绳作主语用 longer，红绳作主语用 shorter。
+- PE4.1　[英语课标 2022 · PDF 33](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=33) · 提取时间时排除被否定的数字，两则通知依次定在六点、七点，纯文字材料只核阅读。
+- PE4.2　[英语课标 2022 · PDF 30](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=30) · 借尺时用 Could I…? 礼貌请求，愿意出借时可用 Sure 表示同意，再用 Here you are 递物。
+- PE4.3　[英语课标 2022 · PDF 33](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=33) · 按提问对象定位，Mia 打网球是在周五，周日下棋的是她的兄弟。
+- PE4.4　[英语课标 2022 · PDF 33](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=33) · 根据通行条件推测宽度，一次仅容一人支持 narrow，三车并排支持 wide。
+- PE4.5　[英语课标 2022 · PDF 34](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=34) · 描述画面须兼顾数量、动作和位置，复数用 are sleeping，单数用 is sleeping，地点均在树下。
+- PE4.6　[英语课标 2022 · PDF 30](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=30) · 邀请要让对方能判断能否参加，核对活动、时间与地点，改成线上时写清 online 和周五下午三点。
+
+- JE1.1　[英语课标 2022 · PDF 26](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=26) · 两对词依常用英式音标都区分 /ɪ/ 和 /iː/，仅看转写不能判断听辨或发音水平。
+- JE1.2　[英语课标 2022 · PDF 26](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=26) · 句重音提示焦点，从 TWO 改为 I，可能纠正的信息从座位数量变为提出要求的人。
+- JE1.3　[英语课标 2022 · PDF 147](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=147) · 按派生法拆词，reusable 和 washable 中的 -able 表示可以做相应动作，不能据此断言动作已经发生。
+- JE1.4　[英语课标 2022 · PDF 27](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=27) · 按语境积累词组，作决定用 make a decision，做作业用 do homework，不能逐字套译“做”。
+- JE1.5　[英语课标 2022 · PDF 27](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=27) · 从上下文辨析一词多义，river 和 grass 支持河岸义，取现金的情境支持银行义。
+- JE2.1　[英语课标 2022 · PDF 145](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=145) · 人数改变时同时核对名词和动词，两个孩子用 children are，一个人用 person is。
+- JE2.2　[英语课标 2022 · PDF 146](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=146) · 按逻辑选连词，although 引出让步从句，改写时用 but 连接并列分句，两种结构分开用。
+- JE2.3　[英语课标 2022 · PDF 146](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=146) · 说明完成动作的方式用副词 quickly，look 表示“看起来”时用形容词 tired 说明人的状态。
+- JE2.4　[英语课标 2022 · PDF 145](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=145) · 按情态意义辨别，mustn’t 表禁止，don’t have to 表没有义务，换题不要求带书用后者。
+- JE2.5　[英语课标 2022 · PDF 148](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=148) · 核对动作的时间关系，熄灯时正在读用 was reading，先读完可用 finished reading 配 before，过去完成时仅作拓展。
+- JE2.6　[英语课标 2022 · PDF 148](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=148) · 明确的过去时间 last Sunday 对应 visited，强调截至现在的两次经历用 have visited。
+- JE2.7　[英语课标 2022 · PDF 148](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=148) · 两句都是一般过去时被动语态，一座桥用 was repaired，两座桥用 were repaired。
+- JE2.8　[英语课标 2022 · PDF 148](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=148) · 附录将非谓语的 -ing 形式列为理解项，读懂 enjoy reading 表示喜欢阅读，换题在 want 后用 to read。
+- JE3.1　[英语课标 2022 · PDF 147](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=147) · 两题都是主系表结构，good 和 salty 都描述汤，分别由 smells 和 tastes 连接。
+- JE3.2　[英语课标 2022 · PDF 149](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=149) · 主谓一致带加号，仅要求理解，核对单数 box 对应 is，复数 pencils 对应 are。
+- JE3.3　[英语课标 2022 · PDF 147](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=147) · 祈使句用动词原形 close，否定时在其前加 don’t，两个请求都可用 please 缓和语气。
+- JE3.4　[英语课标 2022 · PDF 148](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=148) · 并列分句中愿望与障碍形成转折，可用 but 或 yet，忙而留在家中则用 so 引出结果。
+- JE3.5　[英语课标 2022 · PDF 148](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=148) · 宾语从句用陈述语序，分别为 where the key is 和 when the bus leaves，去掉 does 后注意 leaves。
+- JE3.6　[英语课标 2022 · PDF 148](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=148) · 条件从句中用 rains 表将来可能出现的条件，宾语从句中 if 表“是否”，本题可接 it will rain。
+- JE3.7　[英语课标 2022 · PDF 149](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=149) · 依附录辨认限定性定语从句，who 指女孩，that 指书，两处关系词作从句主语都不能省略。
+- JE4.1　[英语课标 2022 · PDF 37](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=37) · 按表头选择性记录，K8 是车次、6 是站台、9 点是时间，材料没说上下午，文字模拟不评听力。
+- JE4.2　[英语课标 2022 · PDF 30](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=30) · 回应邀请要符合意图，婉拒时可另约明天，接受时再问几点见面。
+- JE4.3　[英语课标 2022 · PDF 36](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=36) · 区分主旨与细节，概括社团活动应写修车与捐赠，问频率时才提取每周两次。
+- JE4.4　[英语课标 2022 · PDF 36](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=36) · 看后文动作与前文的逻辑，取出书减重支持 heavy，装满书的选项中 empty 更连贯。
+- JE4.5　[英语课标 2022 · PDF 29](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=29) · 依据动作追踪指代，携带者是 Nora，被带走的是小猫，改成跟随时小猫成了动作发出者。
+- JE4.6　[英语课标 2022 · PDF 37](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=37) · 为具体日期提取信息，常规周一闭馆，周二通常开放，另行通知只改变本周二的安排。
+- JE4.7　[英语课标 2022 · PDF 38](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=38) · 用连接词写清因果，so 后是步行到校的结果，because 后是错过车的原因。
+- JE4.8　[英语课标 2022 · PDF 30](https://www.pep.com.cn/xw/zt/rjwy/yjkb2022/202205/P020220512588239545871.pdf#page=30) · 交际时先问本人希望怎样被称呼，没听清就礼貌请求重复，避免按姓名顺序猜测。
+
+- HE1.1　[英语课标 2017（2020 修订，历史版） · PDF 30](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=30) · 对照动词与名词的搭配，提高意识用 raise awareness，意识本身提高用 has risen。
+- HE1.2　[英语课标 2017（2020 修订，历史版） · PDF 30](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=30) · 结合构词与语境，un- 否定 predictable，换题中的字迹太小使 almost unreadable 指几乎无法辨认。
+- HE1.3　[英语课标 2017（2020 修订，历史版） · PDF 190](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=190) · 核对一般过去时的被动语态，单数 set 用 was found，复数 sets 用 were found，主谓一致另见第 191 页。
+- HE1.4　[英语课标 2017（2020 修订，历史版） · PDF 32](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=32) · 分词作状语时应明确看向窗外的人，改成 I saw 后主语一致，改用 When 从句也要写明 I。
+- HE1.5　[英语课标 2017（2020 修订，历史版） · PDF 32](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=32) · 选择性必修的主语从句中，need 缺宾语时选 What，已有 a clearer map 作宾语时用 That 引出事实。
+- HE1.6　[英语课标 2017（2020 修订，历史版） · PDF 32](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=32) · 限制性定语从句中，参观公园需要宾语，可用 which 或 that 或省略，初次相遇的地点用 where。
+- HE1.7　[英语课标 2017（2020 修订，历史版） · PDF 33](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=33) · 虚拟语气属选修提高类，had 可表现在的假设，换成与过去相反的假设用 had had 和 would have joined。
+- HE1.8　[英语课标 2017（2020 修订，历史版） · PDF 33](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=33) · 倒装属选修提高类，Only after sunset 前置时用 did we leave，恢复常序后用 We left only after sunset。
+- HE2.1　[英语课标 2017（2020 修订，历史版） · PDF 35](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=35) · 显性衔接关系随连接词而变，However 转入耐用性不足，Moreover 补充易维修的优点。
+- HE2.2　[英语课标 2017（2020 修订，历史版） · PDF 35](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=35) · 指代要追溯到完整事件，This 指团队两次错过期限，合句时用 The fact that… 保留这一信息。
+- HE2.3　[英语课标 2017（2020 修订，历史版） · PDF 45](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=45) · 结合态度词和限制条件，promising 加上样本小支持谨慎乐观，单说样本小无法推断肯定态度。
+- HE2.4　[英语课标 2017（2020 修订，历史版） · PDF 44](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=44) · 标题需覆盖主要信息，第一题兼顾降温和学习两项益处，换题要概括建园与照料的过程。
+- HE2.5　[英语课标 2017（2020 修订，历史版） · PDF 44](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=44) · 结合上下文推断词义，尽管延误却静候更支持 patient，要求立刻开始更支持 impatient。
+- HE2.6　[英语课标 2017（2020 修订，历史版） · PDF 44](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=44) · 同口径下从 1 件到 2 件确为翻倍，增量仅 1 件，用 from 和 to 同时写明两端数量。
+- HE3.1　[英语课标 2017（2020 修订，历史版） · PDF 44](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=44) · 按需要选择性记录，now 引出现价 12，由旧价 20 算出减少 8，文字题不评听力也不猜币种。
+- HE3.2　[英语课标 2017（2020 修订，历史版） · PDF 45](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=45) · 为维持讨论，认可目标后可提出成本顾虑，面对费用估算则追问支持该数字的依据。
+- HE3.3　[英语课标 2017（2020 修订，历史版） · PDF 191](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=191) · 主谓一致要看主语，Each of the students 配 has，The students each 的主语是复数，配 have。
+- HE3.4　[英语课标 2017（2020 修订，历史版） · PDF 35](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=35) · 应用文要传递可执行的信息，5 月 6 日推迟一周是 5 月 13 日，地点不变可说 The venue remains the same。
+- HE3.5　[英语课标 2017（2020 修订，历史版） · PDF 46](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=46) · 续写须与前文衔接，原题可用备用电池，换题已借出电池，改用仍在包里的小灯。
+- HE3.6　[英语课标 2017（2020 修订，历史版） · PDF 46](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522153664167.pdf#page=46) · 表达观点须说明依据和范围，调查只支持 30 名学生中有 18 人这样回答，个人偏好用 I 并给理由。
 
 ## PE1.2 常见拼读规律
 
@@ -272,7 +351,7 @@ I ___ a book when the lights went out. 强调熄灯时我正在读书，用 read
 
 **换一题**　用 before 表达“我读完这本书以后，灯才熄灭”。
 
-**核对**　例如 I finished reading the book before the lights went out. before 明确先后，两件事都已发生，也可用 had finished reading 强调先完成。
+**核对**　例如 I finished reading the book before the lights went out. before 明确先后，两件事都已发生，拓展时也可用 had finished reading 强调先完成，本题不要求用过去完成时。
 
 ## JE2.6 现在完成时
 
@@ -376,7 +455,7 @@ ___ we need is a clearer map. 空格处选 What 还是 That？
 
 ## HE1.6 定语和状语从句
 
-This is the park ___ we visited yesterday. 可填 where 吗？
+This is the park ___ we visited yesterday. 表达“我们昨天参观了这座公园”，可填 where 吗？
 
 **听完再讲**　不能。这里要说“我们昨天参观了这座公园”，visit 缺宾语。这个限定性定语从句可用 that、which 或省略关系代词。先看从句空缺的成分，不能见地点就填 where。
 
@@ -522,13 +601,13 @@ You mustn’t enter. 和 You don’t have to enter. 有何区别？
 
 **换一题**　“你不必带书”可以用 don’t have to 还是 mustn’t？用英语写出来。
 
-**核对**　例如 You don’t have to bring a book. 这里允许带书，只是没有要求。
+**核对**　例如 You don’t have to bring a book. 这句话只说明没有带书的要求，不能用它表达禁止带书。
 
 ## JE2.8 非谓语初步
 
-I enjoy ___ stories. 动词 read 该怎样变形？
+I enjoy reading stories. 这里的 reading 表示喜欢做什么？
 
-**听完再讲**　reading。enjoy 后的动作通常用动名词。
+**听完再讲**　喜欢读故事。reading stories 表示喜欢的活动，enjoy 后接动词时通常用动名词。
 
 **换一题**　I want ___ stories. 用 read 表示“想读故事”。
 
@@ -566,13 +645,13 @@ I wanted to go, ___ I was too busy. 哪个连接词突出转折？
 
 ## JE3.7 定语从句初步
 
-The girl ___ won the race is my cousin. 空处可以填哪些关系代词？
+The girl who won the race is my cousin. 谁赢了比赛？who 可换成 that 吗？
 
-**听完再讲**　who 或 that。先行词是人，关系词作从句主语，不能直接省略。
+**听完再讲**　赢得比赛的是那个女孩。这里 who 指人，可换成 that，作从句主语时不能直接省略。
 
-**换一题**　The book ___ fell off the shelf is mine. 填哪个关系词？能省略吗？
+**换一题**　The book that fell off the shelf is mine. 什么从架子上掉了下来？that 能省略吗？
 
-**核对**　可用 that 或 which。它在从句中作 fell 的主语，不能省略。
+**核对**　我的那本书掉了下来。that 指这本书，可换成 which。它在从句中作 fell 的主语，不能省略。
 
 ## JE4.1 听力预测与定位
 

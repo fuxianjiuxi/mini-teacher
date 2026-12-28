@@ -47,11 +47,12 @@ button[aria-pressed=true]{background:#15594d;color:white}
 @media(max-width:510px){nav{display:grid;grid-template-columns:1fr 1fr;width:100%}nav button{padding:6px 8px}#week .line select{flex:auto;width:100%}}
 </style></head>
 <body>
-<header><div><div class="brand">mini<span>全科学习资料馆</span></div><span>v5.0.0 · 离线版</span><nav><button id="weekBtn">学习计划</button><button id="test">单元测评</button> <button id="map">知识地图</button> <button id="labs">动手实验室</button></nav></div></header>
+<header><div><div class="brand">mini<span>全科学习资料馆</span></div><span>v5.1.0 · 离线版</span><nav><button id="weekBtn">学习计划</button><button id="test">单元测评</button> <button id="map">知识地图</button> <button id="labs">动手实验室</button></nav></div></header>
 <main>
 <aside aria-label="查找课程">
 <input type="search" id="q" placeholder="搜课名、关键词或编号" aria-label="搜课名、关键词或编号">
 <div class="line"><select id="stage" aria-label="学段"><option value="">全部学段</option></select><select id="subject" aria-label="学科"><option value="">全部学科</option></select></div>
+<div class="line"><select id="available" aria-label="按练习和来源筛选"><option value="">全部学习点</option><option value="offline">含离线变式</option><option value="evidence">含逐题说明</option><option value="card">含备课卡</option></select></div>
 <div class="top"><span role="status" id="count"></span><button id="clear">全部重置</button></div>
 <details id="textbook"><summary>按教材找课 · 人教六上数学</summary>
 <select id="book" aria-label="人教六年级上册数学旧版目录"><option value="">按单元名称选择</option></select>
@@ -67,7 +68,8 @@ button[aria-pressed=true]{background:#15594d;color:white}
 <div class="line"><button class="cta" id="copy">复制题目，交给 AI 老师</button><button id="open">打开本课实验</button><button id="change">换个挑战 →</button></div>
 <div role="status" id="msg"></div><textarea id="backup" hidden readonly rows="5" aria-label="手动复制本课"></textarea>
 <small>先试一题再看讲解。把题目粘贴给 AI 时，不会带上答案或自评。</small>
-<details id="solution"><summary>看讲解与练习</summary><p id="answer"></p><details id="reveal"><summary>我试过了，核对追问</summary><div id="practice"></div></details></details>
+<details id="solution"><summary>看讲解与练习</summary><p id="answer"></p><details id="reveal"><summary>我试过了，核对追问</summary><div id="practice"></div></details>
+<details id="proof"><summary>查本题依据与解析</summary><p id="proofText"></p><small>课标用于核对原理或学习目标，题目由 mini 编写。所引页码对应所标版本，不能代替当前考试说明。</small></details></details>
 <details id="studio"><summary>分层练习　·　换一道题</summary>
 <div class="line"><select id="level" aria-label="练习类型"></select><select id="variant" aria-label="题目序号"></select></div>
 <div id="variantBody"><p id="variantQuestion"></p><details id="variantCheck"><summary>查看本题思路与答案</summary><p id="variantAnswer"></p></details></div>
@@ -77,7 +79,7 @@ button[aria-pressed=true]{background:#15594d;color:white}
 <details id="more"><summary>展开 24 项备课卡</summary><dl id="fields"></dl></details>
 <h2>知识点之间的联系</h2><div id="links"></div>
 <div id="sourceHint" hidden></div>
-<details id="origin"><summary>资料来源与核对范围</summary><p>题目为原创。资料链接供核对相关主题，不能据此推断每道题均已通过审阅。具体章节以手里的教材为准。点击外部链接需要联网。</p><div id="sources"></div></details>
+<details id="origin"><summary>资料来源与核对范围</summary><p>题目为原创。资料链接供核对相关主题，不能据此推断每道题均已通过审阅。具体章节以手里的教材为准。旧版课标和目录供追溯，现行要求需另核。点击外部链接需要联网。</p><div id="sources"></div></details>
 </article>
 </main>
 <footer>本页不保存成绩，不会自动发送资料。已安装 mini 的对话中，直接说“开始上课”即可。</footer>
@@ -169,6 +171,7 @@ const games={
 };
 const labIDs=new Set(Array.from(experiment.matchAll(/lab\('([A-Z]+\d+\.\d+)'/g),m=>m[1]));
 const topics=Object.keys(games);
+const offline=new Set(ids.filter(k=>practice(k,0)));
 const book=[
  ['分数乘法','PM5.5'],['位置与方向（二）','PM9.5'],['分数除法','PM5.6'],['比','PM6.1','PM6.2'],
  ['圆','PM8.7','PM8.8','PM8.9'],['百分数（一）','PM6.3','PM6.4'],['扇形统计图','PM10.4'],['数学广角 · 数与形','PM7.7']
@@ -467,6 +470,10 @@ function startPaper(circle){
     if(!correct)tryAgain(p,review)
    }else{
     review.append(node('b',p.topic),node('p',p.solution||firstAnswer(p.k)));
+    if(!p.solution&&db[p.k].evidence){
+     const details=node('details',''),note=node('p','');
+     rich(note,db[p.k].evidence);details.append(node('summary','核对原题依据与解析'),note);review.append(details)
+    }
     if(answers[i]!==''){
      const mark=node('select','');mark.setAttribute('aria-label','第 '+(i+1)+' 题自评');
      for(const name of ['请对照后自评','能独立解释','还要练习'])mark.add(new Option(name,name));
@@ -565,14 +572,15 @@ function choices(field,keys){
 }
 function button(id,list){
  const t=db[id],b=node('button',t.title);
- if(list){b.prepend(node('small',t.stage+t.subject+' · '+id));b.dataset.id=id;b.setAttribute('aria-current',id===current)}
+ if(list){b.prepend(node('small',t.stage+t.subject+' · '+id+(offline.has(id)?' · 23 道变式':'')));b.dataset.id=id;b.setAttribute('aria-current',id===current)}
  b.onclick=()=>{if(!list)reset(id);else select(id);$('title').focus()};return b
 }
 function filter(pick){
  const s=$('stage').value,q=$('q').value.trim().toLowerCase();
  const stage=ids.filter(k=>!s||db[k].stage===s);choices('subject',stage);
  const sub=$('subject').value;
- const matches=stage.filter(k=>{const d=db[k];return (!sub||sub===d.subject)&&(k+' '+d.stage+d.subject+d.unit+d.title).toLowerCase().includes(q)});
+ const group=$('available').value;
+ const matches=stage.filter(k=>{const d=db[k];return (!group||(group==='offline'?offline.has(k):group==='card'?d.card:d.evidence))&& (!sub||sub===d.subject)&&(k+' '+d.stage+d.subject+d.unit+d.title).toLowerCase().includes(q)});
  $('count').textContent=matches.length?'找到 '+matches.length+' 个学习点':'换个关键词试试';
  $('list').replaceChildren(...matches.map(k=>button(k,true)));
  $('lesson').hidden=!matches.length;
@@ -581,18 +589,19 @@ function filter(pick){
  list.scrollTop=0;
  if(active)list.scrollTop=active.getBoundingClientRect().top-list.getBoundingClientRect().top-list.clientHeight/3
 }
-function reset(k){$('q').value=$('stage').value=$('subject').value='';filter(k)}
+function reset(k){$('available').value=$('q').value=$('stage').value=$('subject').value='';filter(k)}
 function select(k){
  const d=db[k];current=k;
  for(const b of $('list').children)b.setAttribute('aria-current',b.dataset.id===k);
  for(const det of $('lesson').querySelectorAll('details'))det.open=false;
  $('backup').hidden=true;$('backup').value='';$('msg').textContent='';
  $('subjectLine').textContent=[d.stage+d.subject,d.unit,k].join('  /  ');
- $('title').textContent=d.title;$('badge').textContent=d.status==='待核验'?'原创讲练 · 待核验':'已核对来源 · 例题原创';
+ $('title').textContent=d.title;$('badge').textContent=d.status==='待核验'?'原创讲练 · 待逐题核验':d.evidence?'已核对来源 · 有逐题说明':'已核对来源 · 备课卡';
  $('question').textContent=d.question;const boundary=d.answer.indexOf('**核对**');
  $('reveal').hidden=boundary<0;
  rich($('answer'),(boundary<0?d.answer:d.answer.slice(0,boundary)).replaceAll('**',''));
  rich($('practice'),boundary<0?'':d.answer.slice(boundary).replaceAll('**',''));
+ $('proof').hidden=!d.evidence;rich($('proofText'),d.evidence||'');
  quick(k);status();$('level').selectedIndex=0;pickTier();
  const hint=sourceLine(k);$('sourceHint').hidden=!hint;
  rich($('sourceHint'),hint?'主题依据　'+hint+'。对应范围供查阅，原创题另行核对。':'');
@@ -625,6 +634,6 @@ function openLab(k){
 $('open').onclick=()=>openLab(current);
 $('labs').onclick=()=>openLab(labIDs.has(current)?current:'JM5.4');
 $('close').onclick=()=>$('demo').close();
-choices('stage',ids);$('q').oninput=()=>filter();$('stage').onchange=$('subject').onchange=()=>filter();
+choices('stage',ids);$('q').oninput=()=>filter();$('stage').onchange=$('subject').onchange=$('available').onchange=()=>filter();
 $('clear').onclick=()=>reset('PM8.9');reset(Object.hasOwn(db,location.hash.slice(1))?location.hash.slice(1):'PM8.9');
 </script></body></html>
