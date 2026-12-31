@@ -67,7 +67,7 @@ function practice(k,variant){
    [`原有 200 元，增加 ${5*n}%，增加了多少钱？`,`以原有的 200 元为基数，增加 200 × ${5*n}%＝${10*n} 元。`],
    [`从 100 人增加到 ${100+10*n} 人，“增长率”的分母取哪个数？增长率是多少？`,`取原人数 100。增长率为 ${10*n}÷100＝${10*n}%。`],
    [`售价 ${50*n} 元的商品打八折，现价是多少元？`,`八折是按原价的 80% 出售，${50*n} × 80%＝${40*n} 元。`],
-   [`100 元先涨 ${10*n}% 再降 ${10*n}%，会回到原价吗？`,`不会。先涨到 ${100+10*n} 元，降价按新价算，再乘 ${100-10*n}% 得 ${100-n*n} 元。`],
+   [`200 元先涨 ${10*n}% 再降 ${10*n}%，会回到原价吗？`,`不会。先涨到 ${200+20*n} 元，降价按新价算，再乘 ${100-10*n}% 得 ${200-2*n*n} 元。`],
    [`打八折后又减 ${n} 元，现价 ${39*n} 元。原价多少元？`,`八折价是 ${39*n}＋${n}＝${40*n} 元，原价为 ${40*n} ÷ 80%＝${50*n} 元。`],
    [`某队获奖率从 ${10*n}% 变为 ${15*n}%，提高了几个百分点？相对原获奖率提高百分之几？`,`两率之差是 ${5*n} 个百分点。用差值除以原率，${5*n}% ÷ ${10*n}%＝50%。`])
  case 'PM6.5':
@@ -83,8 +83,8 @@ function practice(k,variant){
   return pick(
    [`用小方块拼正方形，每边 ${n} 块，一共多少块？`,`有 ${n} 行，每行 ${n} 块，所以 ${n} × ${n}＝${n*n} 块。`],
    [`把 ${n}×${n} 方阵扩成 ${d}×${d} 方阵，沿相邻两边补成 L 形，要补几块？说明如何避免重复。`,`新的一行 ${d} 块，再添一列时去掉共有的角，只添 ${n} 块，共 ${2*n+1} 块。`],
-   [`礼堂第一排 1 人，之后每排比前排多 2 人，一共有 ${n+2} 排。把人数看成逐层加大的正方形，共多少人？`,`每排人数正好是正方形新添的一层，${n+2} 层拼成边长 ${n+2} 的方阵，共 ${(n+2)**2} 人。`],
-   [`边长 ${n} 格的正方形扩到边长 ${d} 格，有人说要补 2×${d} 格。错在哪？`,`右下角被数了两遍，应减 1。要补 ${2*d}−1＝${2*n+1} 格。`],
+   [`礼堂第一排 1 人，之后每排比前排多 2 人，一共有 ${n+3} 排。把人数看成逐层加大的正方形，共多少人？`,`每排人数正好是正方形新添的一层，${n+3} 层拼成边长 ${n+3} 的方阵，共 ${(n+3)**2} 人。`],
+   [`边长 ${n+5} 格的正方形扩到边长 ${d+5} 格，有人说要补 2×${d+5} 格。错在哪？`,`右下角被数了两遍，应减 1。要补 ${2*(d+5)}−1＝${2*n+11} 格。`],
    [`${n}×${n} 方阵接连扩两次，每次边长增加 1 块。两次共补多少块？用两种方法核对。`,`逐层数为 ${2*n+1}＋${2*n+3}＝${4*d} 块，面积差为 ${(n+2)**2}−${n*n}＝${4*d} 块。`],
    [`从 1 开始的连续奇数相加，和为 ${(n+5)**2}，最后加的奇数是多少？`,`每加一项就扩一层。${n+5}×${n+5}＝${(n+5)**2}，最后一层有 ${n+5}＋${n+4}＝${2*n+9} 块。`])
  }
@@ -92,8 +92,8 @@ function practice(k,variant){
   return pick(
    [`一个圆的直径是 ${2*n} 厘米。它的半径是多少？`,`半径是直径的一半，${2*n}÷2＝${n} 厘米。`],
    [`圆上 A、B 两点和圆心 O 在同一直线上，A、B 不重合。OA 长 ${n} 厘米，AB 长多少？`,`AB 经过圆心，是直径。OA 与 OB 等长，AB＝2×${n}＝${2*n} 厘米。`],
-   [`用圆规画一个直径 ${4*n} 厘米的圆，针尖和笔尖的距离应是多少？`,`针尖在圆心，笔尖在圆周上，二者相距一个半径，即 ${4*n}÷2＝${2*n} 厘米。`],
-   [`从圆心到圆周画一条长 ${n} 厘米的线段。小青把它叫作直径，对吗？直径多长？`,`这条线段是半径，直径的两个端点都在圆周上，长 ${2*n} 厘米。`],
+   [`用圆规画一个直径 ${2*n+12} 厘米的圆，针尖和笔尖的距离应是多少？`,`针尖在圆心，笔尖在圆周上，二者相距一个半径，即 ${2*n+12}÷2＝${n+6} 厘米。`],
+   [`从圆心到圆周画一条长 ${n+9} 厘米的线段。小青把它叫作直径，对吗？直径多长？`,`这条线段是半径，直径的两个端点都在圆周上，长 ${2*(n+9)} 厘米。`],
    [`同心的两个圆半径相差 ${n} 厘米，小圆直径是 ${6*n} 厘米。大圆直径多长？`,`小圆半径 ${3*n} 厘米，大圆半径 ${3*n}＋${n}＝${4*n} 厘米，直径为 ${8*n} 厘米。`],
    [`把三个半径 ${n} 厘米的相同圆片平放排成一行，圆心共线，相邻圆片外切。最左端到最右端有多远？`,`沿圆心所在直线，三个直径首尾相连，总长 3×2×${n}＝${6*n} 厘米。`])
  case 'PM8.8':
@@ -136,7 +136,7 @@ function practice(k,variant){
    [`从 ${n+1} 个不同人物中选一人当主持人，再选另一人当记者。为什么第二步只有 ${n} 种选法？共几种安排？`,`主持人不能兼任记者，已选的一人不能再选，两职不同，共 ${n+1}×${n}＝${n*(n+1)} 种。`],
    [`必须经过 B 从 A 去 C，A 到 B 有 ${n} 条路，B 到 C 有 4 条路，各段任选一条，共几种走法？`,`每条前段道路都可搭配 4 条后段道路，共 ${n}×4＝${4*n} 种。`],
    [`${n+2} 个人，每两人握手一次。小明算出 ${(n+2)*(n+1)} 次，哪里重复了？应为几次？`,`两人互相握手只算一次，原算法把每对数了两遍。应为 ${(n+2)*(n+1)}÷2＝${(n+2)*(n+1)/2} 次。`],
-   [`一位老师发消息，每轮开始时已知消息的每人都通知一名不同的未知情同学。${n+1} 轮后最多多少名同学知道？人数足够。`,`含老师的知情人数每轮翻倍，${n+1} 轮后是 ${2**(n+1)} 人，减老师得 ${2**(n+1)-1} 名同学。`],
+   [`一位老师发消息，每轮开始时已知消息的每人都通知一名不同的未知情同学。${n+2} 轮后最多多少名同学知道？人数足够。`,`含老师的知情人数每轮翻倍，${n+2} 轮后是 ${2**(n+2)} 人，减老师得 ${2**(n+2)-1} 名同学。`],
    [`用数字 0 到 ${n+1} 写两位数，两个数位不能相同，共能写几个？`,`十位不能为 0，有 ${n+1} 种选法，个位可选 0 但要避开十位，也有 ${n+1} 种。共 ${(n+1)**2} 个。`])
  case 'JM3.1':
   return pick(
@@ -161,12 +161,12 @@ function practice(k,variant){
    [`沿直线单向行驶 ${30*n} 米用时 10 秒，平均速度是多少？`,`平均速度等于路程除以时间，${30*n}÷10＝${3*n} 米/秒。`],
    [`时速 ${18*n} 千米换成米/秒是多少？为什么要除以 3.6？`,`1 千米是 1000 米，1 小时是 3600 秒，故 ${18*n}×1000÷3600＝${5*n} 米/秒。`],
    [`以 ${n} 米/秒沿直线匀速运动 3 分钟，路程多少米？`,`3 分钟等于 180 秒，速度乘时间得 ${n}×180＝${180*n} 米。`],
-   [`沿直线单向走 ${60*n} 米，用 50 秒，随后休息 10 秒。把全程 60 秒的平均速度算成 ${60*n}÷50 米/秒对吗？`,`不对，休息也占时间。全程平均速度为 ${60*n}÷60＝${n} 米/秒。`],
+   [`沿直线单向走 ${30*n} 米，用 50 秒，随后休息 10 秒。把全程 60 秒的平均速度算成 ${30*n}÷50 米/秒对吗？`,`不对，休息也占时间。全程平均速度为 ${30*n}÷60＝${n/2} 米/秒。`],
    [`沿直线同向，先以 ${n} 米/秒走 20 秒，再以 ${n+3} 米/秒走 10 秒。全程平均速度是多少？`,`总路程为 ${20*n}＋${10*(n+3)}＝${30*n+30} 米，总时间 30 秒，平均速度为 ${n+1} 米/秒。`],
    [`全程 ${120*n} 米，直线单向。前一半路程速度为 ${3*n} 米/秒，后一半为 ${6*n} 米/秒，求全程平均速度。`,`每段 ${60*n} 米，两段各用 20 秒、10 秒。总路程除以总时间得 ${120*n}÷30＝${4*n} 米/秒。`])
  case 'JQ3.3':
   return pick(
-   [`200 克糖水中含糖 ${4*n} 克，糖的质量分数是多少？`,`糖质量除以糖水总质量，${4*n}÷200＝${2*n}%。`],
+   [`200 克糖水中含糖 ${4*n+2} 克，糖的质量分数是多少？`,`糖质量除以糖水总质量，${4*n+2}÷200＝${2*n+1}%。`],
    [`${n} 克糖完全溶于 ${9*n} 克水。为什么算糖的质量分数时要先相加？结果是多少？`,`分母是糖水总质量 ${n}＋${9*n}＝${10*n} 克，因此质量分数为 ${n}÷${10*n}＝10%。`],
    [`质量分数为 5% 的糖水有 ${100*n} 克，其中含糖多少克？`,`糖的质量等于糖水的质量乘质量分数，${100*n} × 5%＝${5*n} 克。`],
    [`${4*n} 克糖完全溶于 ${100-4*n} 克水，用 ${4*n}÷${100-4*n} 表示糖的质量分数，对吗？`,`分母误用水的质量，应改为糖水总质量 100 克。质量分数为 ${4*n}%。`],
@@ -190,7 +190,7 @@ function practice(k,variant){
    [`沿直线运动，前 2 s 平均速度为正向 ${3*n} m/s。要让前 5 s 的平均速度为负向 ${n} m/s，后 3 s 需要怎样的位移？`,`前段位移为 ＋${6*n} m，总位移要达到 −${5*n} m。后段位移须为 −${5*n}−${6*n}＝−${11*n} m。`])
  case 'HQ1.4':
   return pick(
-   [`溶液体积为 500 mL，含某溶质 ${n/10} mol。求该溶质的物质的量浓度。`,`500 mL＝0.5 L。用溶质的物质的量除以溶液体积，得 ${n/10}÷0.5＝${n/5} mol/L。`],
+   [`溶液体积为 400 mL，含某溶质 ${n/10} mol。求该溶质的物质的量浓度。`,`400 mL＝0.4 L。用溶质的物质的量除以溶液体积，得 ${n/10}÷0.4＝${n/4} mol/L。`],
    [`两份溶液均含溶质 X 各 ${n/10} mol，体积分别为 1 L 和 2 L。哪份 X 的物质的量浓度较大？为什么？`,`第一份是 ${n/10} mol/L，第二份是 ${n/20} mol/L。溶质的物质的量相同，第一份体积减半，浓度加倍。`],
    [`在一道模拟计算题中，250 mL 均匀溶液里 X 的物质的量浓度为 ${n/5} mol/L，求 X 的物质的量。`,`体积换成 0.25 L，用 n＝cV，得 ${n/5}×0.25＝${n/20} mol。`],
    [`题设有 ${n/10} mol 溶质 X，溶剂的体积为 0.5 L，没给溶液体积。可以直接报出 ${n/5} mol/L 吗？`,`不可以。浓度公式的分母是溶液的总体积，题中只有溶剂体积，不能直接代入。`],
@@ -373,6 +373,192 @@ function practice(k,variant){
    [`小文说“${animal}吃${plant}，所以应该画成${animal} → ${plant}”。按食物链的能量方向纠正。`,`应是${plant} → ${animal}。箭头指向获得能量的一方。`],
    [`简化模型中，${animal}与${other}都吃${plant}，捕食者甲吃这两类动物。只看所给关系，写出从${plant}到甲的全部食物链。`,`共两条，${plant} → ${animal} → 甲，以及${plant} → ${other} → 甲。`],
    [`简化食物网里，${animal}和${other}都吃${plant}。如果${animal}减少，能断定${other}一定增加吗？还要考虑什么？`,`不能。食物竞争可能减轻，但还要考虑${other}的天敌、环境条件以及食物本身的数量。`])
+ }
+ case 'PM5.4':{
+  const d=n+1;
+  return pick(
+   [`计算 1/${n}＋1/${d}，结果写成最简分数。`,`通分后有 ${d} 份和 ${n} 份，每份是 1/${n*d}。和是 ${f(n+d,n*d)}。`],
+   [`${n}/${d}−1/${2*d} 中，把两个分数都换成几分之一来计数最方便？算出差。`,`每份取 1/${2*d}，前一个分数是 ${2*n} 份，减去 1 份得 ${f(2*n-1,2*d)}。`],
+   [`一条步道，上午铺了全长的 ${n}/11，下午又铺了全长的 1/4。共铺了全长的几分之几？`,`两次都以全长为单位“1”。通分得 ${4*n}/44＋11/44＝${f(4*n+11,44)}。`],
+   [`小航把 ${n}/7＋1/3 写成“分子相加，分母也相加”。请指出问题并算出正确结果。`,`七分之一和三分之一大小不同。通分后相加，${3*n}/21＋7/21＝${f(3*n+7,21)}。`],
+   [`一张纸剪下整张的 ${n}/13，又从余下部分剪下原来整张的 1/4。最后还剩整张的几分之几？`,`两次剪下的份数都相对于整张纸。52/52−${4*n}/52−13/52＝${f(39-4*n,52)}。`],
+   [`一道加法题的和是 ${n}/5。一个加数是 1/6，另一个加数是多少？怎样验算？`,`用和减去已知加数，得 ${6*n}/30−5/30＝${f(6*n-5,30)}。加回 5/30，正好是 ${n}/5。`])
+ }
+ case 'JM3.3':
+  return pick(
+   [`解方程组 x＋y＝${3*n+1}，x−y＝${n+1}。`,`两式相加消去 y，2x＝${4*n+2}。解得 x＝${2*n+1}，代回第一式得 y＝${n}。`],
+   [`已知 y＝x＋2，2x＋y＝${3*n+2}。怎样把第二式改写成只含 x 的方程？求出 x、y。`,`用 x＋2 替换 y，得 2x＋(x＋2)＝${3*n+2}。所以 x＝${n}，y＝${n+2}。`],
+   [`成人票每张 8 元，儿童票每张 5 元。买这两种票共 8 张，花了 ${43+3*n} 元。各买几张？`,`设成人票 x 张，儿童票 y 张。x＋y＝8，8x＋5y＝${43+3*n}。第二式减去第一式的 5 倍，得 3x＝${3*(n+1)}。成人票 ${n+1} 张，儿童票 ${7-n} 张。`],
+   [`x＋2y＝${5+2*n}，x−y＝${5-n}。有人用第一式减第二式，左边只剩 y。漏了哪一步？求出两数。`,`应减去整个左式，2y−(−y)＝3y。于是 3y＝${3*n}，y＝${n}，x＝5。`],
+   [`解方程组 2x＋3y＝${5*n+5}，3x＋2y＝${5*n+10}，并验证。`,`两式相加得 x＋y＝${2*n+3}，第二式减第一式得 x−y＝5。所以 x＝${n+4}，y＝${n-1}。代回两式左边分别得 ${5*n+5} 和 ${5*n+10}，都符合。`],
+   [`x＋y＝${n+6}，2x＋2y＝${2*(n+6)}。能唯一确定 x、y 吗？请用具体数对说明。`,`不能。第二式是第一式的 2 倍，没有提供新条件。如 (1，${n+5}) 和 (2，${n+4}) 都是解。`])
+ case 'JP4.2':
+  return pick(
+   [`两盏灯串联，流过第一盏灯的电流为 ${70*n} mA。流过第二盏灯的电流是多少安？`,`串联电路各处电流相同。${70*n} mA＝${70*n/1000} A。`],
+   [`只有两条支路并联，干路电流是 0.9 A，一条支路是 ${10*n} mA。另一条支路电流多大？为什么？`,`支路电流之和等于干路电流。另一条支路电流是 900−${10*n}＝${900-10*n} mA。`],
+   [`模型车只有电机和车灯两条并联支路。同时工作时，电机电流为 0.12 A，车灯电流为 ${10*n} mA。电源输出电流是多少毫安？`,`0.12 A＝120 mA。干路电流为 120＋${10*n}＝${120+10*n} mA。`],
+   [`两条并联支路的干路电流为 420 mA。第一条支路测得 ${120+20*n} mA。小乐说另一条也一定这么大。用数据检验。`,`并联不一定均分电流。另一条电流为 420−${120+20*n}＝${300-20*n} mA，与第一条不同。`],
+   [`三条支路并联，干路电流为 0.8 A。第一条支路的两盏灯串联，其中一盏通过 ${50*n} mA。第二条支路通过 250 mA。第三条支路电流多大？`,`第一条支路内没有分流，只算一次 ${50*n} mA。第三条电流是 800−${50*n}−250＝${550-50*n} mA。`],
+   [`两条支路并联，干路电流为 ${300+60*n} mA。断开甲支路后，乙支路电流保持不变，此时干路为 300 mA。求原来两条支路的电流。`,`断开后只有乙支路，故原来乙为 300 mA。原来甲为 ${300+60*n}−300＝${60*n} mA。`])
+ case 'JQ1.4':{
+  const [p,e]=[[12,10],[13,10],[17,18],[8,10],[19,18]][n-2];
+  const [z,m]=[[6,7],[7,8],[10,12],[15,16],[18,22]][n-2];
+  const [a,b]=[[9,10],[20,18],[3,2],[16,18],[35,36]][n-2];
+  const [u,v,t]=[[7,9,10],[16,20,18],[3,4,2]][n-2]||[];
+  return pick(
+   [`一个单原子离子含 ${p} 个质子、${e} 个电子。带几个单位的哪种电荷？`,`用质子数减电子数，${p}−${e}＝${p-e}。带 ${Math.abs(p-e)} 个单位${p>e?'正':'负'}电荷。`],
+   [`一个中性原子含 ${z} 个质子和 ${m} 个中子。核外有多少个电子？中子数是否参与计算？`,`中子不带电。原子整体中性，电子数等于质子数，为 ${z}。`],
+   [`某原子含 ${a} 个质子，形成单原子离子后有 ${b} 个电子。原子是得到还是失去电子？几个？`,`中性时有 ${a} 个电子，变为 ${b} 个，说明${b>a?'得到':'失去'}了 ${Math.abs(a-b)} 个电子。`],
+   [`一个中性原子失去 ${n-1} 个电子。有人据此认为它的质子数也会减少。判断并说明所得粒子的电性。`,`失去电子不改变质子数。正电荷比负电荷多 ${n-1} 个单位，得到带 ${n-1} 个单位正电荷的阳离子。`],
+   [`甲、乙两个单原子离子都有 ${t} 个电子，质子数分别为 ${u} 和 ${v}。它们属于同种元素吗？分别带多少个单位的电荷？`,`质子数不同，属于不同元素。以元电荷为单位，甲为 ${u}−${t}＝${u-t}，乙为 ${v}−${t}＝${v-t}。`],
+   [`一个水分子含两个氢原子和一个氧原子，氢、氧的质子数分别为 1、8。${n} 个中性水分子共有多少个质子、多少个电子？`,`每个水分子有 2×1＋8＝10 个质子，电子数也为 10。${n} 个水分子共有 ${10*n} 个质子、${10*n} 个电子。`])
+ }
+ case 'JP4.4':
+  return pick(
+   [`一个 10 Ω 的定值电阻两端电压为 ${n+1} V。通过它的电流多大？`,`I＝U/R＝${n+1}÷10＝${(n+1)/10} A。`],
+   [`某定值电阻的电流原为 40 mA。温度不变，两端电压变为原来的 ${n} 倍，电流变为多少？说明理由。`,`电阻不变时，电流与两端电压成正比。新电流为 40×${n}＝${40*n} mA。`],
+   [`某传感器两端电压为 12 V，通过的电流为 ${50*n} mA。它此时的电阻是多少欧？`,`先换算 ${50*n} mA＝${n/20} A。R＝U/I＝12÷${n/20}＝${240/n} Ω。`],
+   [`电源电压 9 V，两个电阻串联。甲电阻为 ${5*n+1} Ω，两端电压为 ${n+1} V。小雨用 9÷${5*n+1} 求甲的电流，错在哪里？求正确电流。`,`电源电压加在两个电阻上。甲两端只有 ${n+1} V，通过甲的电流为 ${n+1}÷${5*n+1}＝${f(n+1,5*n+1)} A。`],
+   [`原来一个 20 Ω 电阻两端电压为 4 V。换成 ${20*n} Ω 的电阻，并将两端电压调为 8 V。两次电流各多大？新电流是原来的几倍？`,`原电流 4÷20＝1/5 A，新电流 8÷${20*n}＝${f(8,20*n)} A。新电流是原来的 ${f(2,n)} 倍。`],
+   [`两个定值电阻各自测量。甲两端 ${2*n} V 时通过 0.2 A，乙两端 9 V 时通过 0.3 A。若各自两端的电压都改为 5 V，两者电流各多大？假设温度不变。`,`先求电阻，甲为 ${10*n} Ω，乙为 30 Ω。5 V 下，甲的电流为 5÷${10*n}＝${f(5,10*n)} A，乙为 5÷30＝1/6 A。`])
+ case 'JM1.2':
+  return pick(
+   [`数轴上点 A 表示 −${n+5}。它到原点的距离是多少？写成绝对值算式。`,`距离非负，|−${n+5}|＝${n+5}，即 ${n+5} 个单位。`],
+   [`在数轴上标出 −${n} 与 −${n+2}。哪个数更大？哪个离原点更远？`,`−${n} 更靠右，数值更大。−${n+2} 的绝对值是 ${n+2}，比 ${n} 大，所以它离原点更远。`],
+   [`以车站为原点，向东为正。书店在 −${n} 千米处，公园在 ＋${n+1} 千米处。沿这条直路从书店到公园有多远？`,`两地分居原点两侧，路程为 ${n}＋${n+1}＝${2*n+1} 千米。`],
+   [`有人说“|x|＝${n+6} 只有一个解，因为距离不能为负”。请用数轴说明。`,`距离非负，坐标却可正可负。离原点 ${n+6} 个单位的点有两个，x＝−${n+6} 或 x＝${n+6}。`],
+   [`从数轴上的 −${2*n+1} 出发，先向右走 ${3*n+2} 个单位，再向左走 1 个单位。终点表示什么数？它与起点相比离原点近了多少？`,`先到 ${n+1}，再到 ${n}。到原点的距离从 ${2*n+1} 变为 ${n}，近了 ${n+1} 个单位。`],
+   [`数轴上到 −${2*n} 和 ${4*n} 这两个点距离相等的点在哪里？用两个绝对值算式验算。`,`等距点在两点正中间。两点相距 ${6*n} 个单位，从 −${2*n} 向右走 ${3*n} 个单位到 ${n}。验算 |${n}＋${2*n}|＝${3*n}，|${n}−${4*n}|＝${3*n}。`])
+ case 'PC3.6':{
+  const [clue,thought]=[
+   ['门外一响，我就跳起来。看清是送报的，我又坐回去','可能在等另一个人。听到响声马上起身，看到送报人却又坐下'],
+   ['小何伸手去拿最后一块饼，瞧瞧还没吃早饭的弟弟，又把盘子推到他跟前','可能想把饼留给弟弟。本来想拿，注意到弟弟没吃早饭后改变了动作'],
+   ['台上叫到我的名字，我的手心出了汗，排练过的第一句话怎么也想不起来','可能有些紧张。手心出汗和突然忘词都能支持这种推测'],
+   ['放学铃响了，他却留在座位上，把刚写完的作文又读了一遍，拿起了橡皮','可能还想修改作文。重读后拿起橡皮，说明他可能发现了需要改动的地方'],
+   ['雨停了，小文把伞甩干，走到楼下又折回去，把爷爷晾在外面的鞋搬到了太阳底下','可能想帮爷爷晒干鞋子。雨后特意折返，又把鞋放到阳光下']
+  ][n-2];
+  const [scene,action,infer]=[
+   ['图书角有人趴在桌上睡着了','我把椅子轻轻抬起，没在地上拖','不想吵醒睡着的人'],
+   ['小树的枝条被风吹得直往一边倒','我找来一根竹竿，把树干松松绑在上面','想给小树一个支撑'],
+   ['风把桌上的稿纸吹散了一次','我把石头压在收好的稿纸上','想防止稿纸再次被吹散'],
+   ['同桌摘下眼镜，使劲眯着眼看黑板','我把抄好的板书推到他面前','想让同桌看清板书'],
+   ['小猫刚从雨里钻进屋，不住地发抖','我找来干毛巾，轻轻裹住它','想帮小猫擦干或取暖']
+  ][n-2];
+  const [thing,verb,reason]=[
+   ['画纸','卷好塞进防水袋','防止画纸被雨打湿'],
+   ['球衣','从晾衣绳上收进屋','防止球衣被淋湿'],
+   ['木凳','从露天院子搬到屋檐下','给木凳避雨'],
+   ['窗户','一扇扇关好','防止雨飘进屋里'],
+   ['摊位上的书','用塑料布盖严','防止书被雨淋湿']
+  ][n-2];
+  const [story,guess,bound]=[
+   ['她盯着成绩单，深深吸了一口气，把它折好放进口袋','她考了第一名','她很在意这张成绩单。文中没说具体名次'],
+   ['他在车站望了好几次钟，又踮脚往路口看','他已经迟到了','他可能在着急等车或等人。文中没说约定时间'],
+   ['小林看了看空空的鸟笼，在阳台上撒下一把小米','鸟已经飞回来了','小林可能盼着鸟回来。撒米不能证明鸟已经回来']
+  ][(n-2)%3];
+  const [before,after,change]=[
+   ['刚才还把报名表攥在手里，站在门外不动','听到老师说可以两人一组，他拉着同桌走进去，交了表','从犹豫到愿意报名。先停在门外，后来有了同伴就主动交表'],
+   ['起初她每读一句就抬头看老师，声音细得几乎听不见','同学们给她鼓掌后，她合上书，响亮地背完了最后一段','可能从不自信变得更有信心。先声音小、频频看老师，后来能大声脱稿背诵'],
+   ['小舟出发前跑在队伍最前面，一个劲儿催大家快走','发现后面的小妹妹一瘸一拐，他放慢了脚步，走到她身边','从急着赶路到顾及同伴。最初催促，看到妹妹走路不便便放慢脚步陪她']
+  ][(n-2)%3];
+  const [start,end,first,second]=[
+   ['一盘草莓端上来，小禾把手缩了回去','她拉过水盆，认真洗起手来','可能不爱吃，也可能想先洗手','想先洗手'],
+   ['比赛结束了，小杰还留在操场上','他捡起看台下的空瓶，一个个放进回收箱','可能在等人，也可能想清理场地','想清理场地']
+  ][n%2];
+  return pick(
+   [`“${clue}。”主人公可能在想什么或有什么感受？说出依据。`,`${thought}。有其他符合上下文的推断也可。`],
+   [`“${scene}。${action}。”结合前一句，推测“我”这样做的用意。`,`可能${infer}。把“${scene}”和后面的动作联系起来看。`],
+   [`“天边黑云滚滚，雷声越来越近。小雨赶快把${thing}${verb}。”联系天气和动作，替小雨补一句心里话。`,`示例“眼看就要下雨了，我得${reason}。”能说清天气和行动的关系即可。`],
+   [`“${story}。”有人读后断定“${guess}”。这个推断站得住吗？说说你的理由。`,`证据不足。较稳妥的推测是${bound}。`],
+   [`“${before}。${after}。”人物的心态或打算可能有什么变化？前后各找一处依据。`,`${change}。其他能解释前后两处细节的说法也可以。`],
+   [`先读“${start}”，提出两种可能的解释。再读“${end}”，哪种解释更有依据？`,`例如${first}。补充的动作更支持“${second}”，仍不能完全排除别的动机。`])
+ }
+ case 'JC3.4':{
+  const [item,unit,place,group,activity]=[
+   ['雨伞','把','服务台','摄影组','拍校园风景'],
+   ['跳绳','根','器材室','美术组','画人物速写'],
+   ['词典','本','图书角','英语组','读英文故事'],
+   ['画板','块','美术室','戏剧组','排练短剧'],
+   ['球拍','支','体育馆','合唱团','练习合唱']
+  ][n-2];
+  const count=5*n,yes=[6,7,10,16,12][n-2];
+  const loan=`本周${place}共借出${count} ${unit}${item}。`,buy=`本周${place}新购${count+7} ${unit}${item}。`;
+  const first=n%2===0;
+  return pick(
+   [`甲“${first?loan:buy}”乙“${first?buy:loan}”要说明本周实际外借数量，选哪条？摘出关键字和数据。`,`选${first?'甲':'乙'}。“借出”对应外借数量，数据为 ${count} ${unit}。另一条说的是新购数量。`],
+   [`${group}共 ${count+8} 人，今天到场的组员共 ${count} 人，到场者中 ${yes} 人希望下次${activity}。要判断“到场者中过半数支持该活动”，该用哪两个数据？结论如何？`,`看支持人数 ${yes} 和到场人数 ${count}，将支持人数翻倍，${2*yes}${2*yes>count?'＞':2*yes===count?'＝':'＜'}${count}，${2*yes>count?'确实超过':2*yes===count?'刚好是':'未达到'}一半，${2*yes>count?'能':'不能'}支持该说法。不能把全组人数作分母。`],
+   [`${place}周一借出${item} ${n+4} ${unit}，周二借出 ${2*n+5} ${unit}。周二另有 ${n} 名志愿者值班。写一句有数据支撑的比较，说明两天外借数量的变化。`,`例如“周二比周一多借出 ${2*n+5}−${n+4}＝${n+1} ${unit}${item}。”值班人数不参与外借数量的比较。`],
+   [`${group}全组共 ${count} 人。上月组内共有 ${count+n} 人次参加周末活动。编辑写“每名组员至少参加过一次”。依据充分吗？还缺什么信息？`,`不充分。同一人多次参加会重复计入。应查去重后的组员名单，看是否覆盖全部 ${count} 人。`],
+   [`甲“周五开门时，${place}可借的${item}有 ${10*n} ${unit}。”乙“当天借出 ${3*n} ${unit}，归还 ${n} ${unit}，归还的均可再借，无其他变化。”能否支持“关门时可借数量低于开门时”？请列出证据。`,`能。关门时有 ${10*n}−${3*n}＋${n}＝${8*n} ${unit}，比开门时少 ${2*n} ${unit}。只看借出数会忽略归还。`],
+   [`${group}本学期开始在周末发活动提醒。上学期平均每场到场 ${4*n} 人，本学期为 ${n===2?10:9} 人。写出数据直接支持的结论，再举一个要核实的因素，判断能否把变化全归功于提醒。`,`本学期平均每场${n===2?'多 2':'少 3'} 人。还应核实两学期组员总数、活动内容等是否相同，仅凭前后对比不能断定全是提醒的作用。`])
+ }
+ case 'PE4.3':{
+  const [text,ask,answer,why]=[
+   ['Ben has a red cap. Tina has a blue hat.','What colour is Ben’s cap?','Red.','先找 Ben 和 cap，blue 说的是另一顶帽子'],
+   ['My dog is under the table. My cat is on the chair.','Where is the cat?','On the chair.','找 cat 所在的句子，不能取小狗的位置'],
+   ['It is Tuesday. Jack has a swimming lesson at four.','What time is Jack’s swimming lesson?','At four.','what time 问钟点，Tuesday 是星期'],
+   ['We have five ducks and two cows on our farm.','How many ducks are there?','Five.','five 紧跟的名词是 ducks，two 修饰 cows'],
+   ['Anna walks to school. Her dad goes to work by bus.','How does Anna go to school?','On foot.','walks 表明步行，by bus 说的是爸爸'],
+   ['Sam likes pears. His sister likes grapes.','Who likes grapes?','Sam’s sister.','His sister 与 likes grapes 在同一句中，His 指 Sam'],
+   ['Lucy gets up at seven and has breakfast at eight.','When does Lucy have breakfast?','At eight.','has breakfast 后的 at eight 才是早餐时间'],
+   ['I have a bag for school and a box for my toys.','What do I use for my toys?','A box.','a box 后紧跟 for my toys'],
+   ['We play outside on sunny days. When it rains, we read at home.','Where do we read on rainy days?','At home.','When it rains 对应 rainy days，地点在 read 后面'],
+   ['Ella can dance, but she cannot skate. Mark can skate.','Who can skate?','Mark.','Ella 那句有 cannot，Mark 那句才是肯定句'],
+   ['The show is on Saturday. Come to the hall at ten.','星期、到场地点和到场时间','Saturday, the hall, ten.','星期在第一句，第二句给出地点和钟点'],
+   ['The green bag is for Dad. Put the yellow bag on Mum’s desk.','要放在桌上的包的颜色和桌子的主人','Yellow, Mum.','按 Put 所在的句子找 yellow bag 和 Mum’s desk'],
+   ['Please bring two eggs for the cake. We have enough milk.','要带的东西及数量','Two eggs.','bring 后给出数量和物品，牛奶已经够了'],
+   ['Take Bus 8 to the park. Bus 6 goes to the zoo.','去公园的公交车号和目的地','Bus 8, the park.','第一句里 Bus 8 与 the park 相连'],
+   ['The book is due on Friday. Give it back to Ms Lee.','还书的截止日和收书的人','Friday, Ms Lee.','due 给出截止日，give it back to 引出收书人'],
+   ['The shop opens at nine and closes at six.','The shop opens at six.','The shop opens at nine.','six 对应 closes，opens 后面是 at nine'],
+   ['Paul puts the keys in his bag and the map in his pocket.','The keys are in Paul’s pocket.','The keys are in Paul’s bag.','in his pocket 是地图的位置'],
+   ['Jane draws a bird on Monday. She colours it in on Friday.','Jane draws the bird on Friday.','Jane draws the bird on Monday.','draws 对应 Monday，colours it in 对应 Friday'],
+   ['Leo and Max play football on Monday. Leo swims on Tuesday. Max plays football again on Tuesday.','Who plays football on both days?','Max.','周一两人都踢球，周二只有 Max 再次踢球'],
+   ['We need bread and juice for lunch. Kim brings the bread. Sue brings the juice.','Who brings each kind of food or drink?','Kim brings bread. Sue brings juice.','第二句给出面包由谁带，第三句给出果汁由谁带'],
+   ['The birds are in the tree in the morning. At noon they fly to the lake.','Where are the birds in the morning and where do they fly at noon?','In the tree in the morning and to the lake at noon.','按两个时段依次定位，they 指鸟'],
+   ['We meet at the gate at eight. Our bus leaves at nine.','集合时间和到达目的地的时间','We meet at eight.','九点是发车时间，文中没有到达时间'],
+   ['May takes three books to class. Dan takes some books too.','May 和 Dan 各带了几本书','May takes three books.','some 只说有一些，无法确定 Dan 的具体本数']
+  ][variant];
+  return pick(
+   [`${text} ${ask}`,`${answer} ${why}。`],
+   [`${text} ${ask} 找出文中的依据。`,`${answer} ${why}。`],
+   [`${text} 做张英文便条，摘录${ask}。`,`例如 ${answer} ${why}。`],
+   [`${text} 同学写下“${ask}”，请按原文改正并说明依据。`,`${answer} ${why}。`],
+   [`${text} ${ask} 结合前后两条线索回答。`,`${answer} ${why}。`],
+   [`${text} 要填写${ask}。能确定的用英文写出，不能确定的说明缺什么。`,`${answer} ${why}。`])
+ }
+ case 'JE4.3':{
+  const [text,idea,detail]=[
+   ['Twenty students met on Saturday. They planted flowers beside the road to give bees more food.','学生在路边种花，为蜜蜂提供食物','to give bees more food'],
+   ['Rain often filled the playground with water. The school built a small garden to collect the rainwater.','学校建小花园收集雨水，缓解操场积水问题','to collect the rainwater'],
+   ['Our class had many old storybooks. We opened a book corner so that everyone could share them.','班级设立图书角共享旧故事书','so that everyone could share them'],
+   ['New students often got lost. Two girls drew maps of the school to help them find their classrooms.','两名女生绘制校园地图，帮助新生找到教室','to help them find their classrooms'],
+   ['Last winter the lake froze. The villagers put food out for birds that could no longer catch fish there.','湖面结冰后，村民投喂无法在湖里捕鱼的鸟','put food out for birds'],
+   ['The science group met every Monday. Members tested different kinds of paper to find out which was strongest.','科学小组测试不同纸张的强度','every Monday 只说明活动频率'],
+   ['Ten children made signs in two languages. They put them up so visitors could find the museum more easily.','孩子们设置双语标牌，方便游客找到博物馆','Ten 只说明参与人数'],
+   ['The team used a red box. Students put spare pencils in it for classmates who needed one.','同学们把多余的铅笔放进盒子供有需要的同学取用','red 只说明盒子的颜色'],
+   ['The show lasted twenty minutes. Its songs taught children how to save water at home.','演出通过歌曲教孩子在家节水','twenty minutes 只说明时长'],
+   ['In June, students interviewed their grandparents. They turned these stories into a book about the history of their town.','学生采访祖辈，将故事编成记录小镇历史的书','In June 只说明时间'],
+   ['Many people left bottles on the beach. Local runners started picking them up during their morning runs.','Runners Help Clean the Beach','picking them up 指捡起海滩上的瓶子'],
+   ['Our school had no music room. A local library let us use its hall for band practice after class.','A New Place for Band Practice','use its hall for band practice 说明图书馆提供了排练场所'],
+   ['The lunch line was too long. Now each grade eats at a different time, and students spend less time waiting.','Shorter Lunch Lines','each grade eats at a different time 表明年级错开了用餐时间'],
+   ['The school store used to give out plastic bags. Now students can borrow cloth bags and bring them back later.','A Bag Borrowing Program','borrow cloth bags 和 bring them back 说明可以借还布袋'],
+   ['Our class learned about planets from a book. We then built a model to show how the planets move around the sun.','Learning About Planets with a Model','built a model 表明全班通过制作模型学习行星运动'],
+   ['The class made three short films about local animals. Next month, the students plan to show them to younger children.','学生已经向低年级孩子放映了三部短片','已完成的是制作三部介绍本地动物的短片。plan to show 表示放映仍是计划'],
+   ['Some students brought lunch from home to avoid wasting food. Others chose smaller meals at school for the same reason.','全体学生都从家里带饭','主题是学生以不同方式减少食物浪费。Some 和 Others 表明两组做法不同'],
+   ['A few families tried growing vegetables on their balconies. They hope to spend less money on food this summer.','参加的家庭今年夏天都已经省了钱','家庭尝试在阳台种菜，希望减少食品支出。hope to 表示愿望，文中未给实际开销'],
+   ['Several trees lost their name tags in a storm. Students used a guidebook to identify the trees and made new tags.','学生为树木补做标牌','风暴损坏了标牌，学生借助手册识别树木后制作新牌'],
+   ['Some readers found the print too small. Volunteers recorded the stories so that readers could listen to them instead.','志愿者录制故事，帮助阅读小字有困难的人','有读者觉得字太小，志愿者让他们可以改听录音'],
+   ['People often missed the last bus because the timetable was hard to read. The station replaced it with a simpler one.','车站简化时刻表，方便乘客查看班次','旧表难懂，乘客常错过末班车，车站换了更易读的新表'],
+   ['The school café threw away lots of fruit. Students offered smaller portions and weighed the leftovers each day. After a month, the amount of wasted fruit fell by half.','学校尝试用小份水果减少浪费，每天称重，一个月后浪费量减半','weighed the leftovers each day 表明跟踪方法，fell by half 是观察到的结果'],
+   ['The art club wanted more students to see its work. Members put pictures in the lunch hall and counted visitors. The number of visitors grew from 40 to 70 in one week.','美术社为让更多学生看到作品，在餐厅展出画作，一周内参观人数从 40 人增至 70 人','put pictures in the lunch hall 是做法，grew from 40 to 70 是观察到的结果']
+  ][variant];
+  return pick(
+   [`${text} 用一句中文概括主要行动和目的或原因。`,`例如“${idea}”。关键线索是 ${detail}。`],
+   [`${text} 概括中心内容，再从第一句找一个可略去的细节并说明理由。`,`可概括为“${idea}”。${detail}，略去后仍能交代中心内容。`],
+   [`${text} 为这段话拟一个英文标题，并用原文中的一处细节说明理由。`,`标题示例“${idea}”。${detail}。能概括主要内容的其他标题也可。`],
+   [`${text} 同学把这段话概括为“${idea}”。用文中词语指出问题，并改写。`,`${detail}。据此改写，意思相符即可。`],
+   [`${text} 用一句话概括主旨，再分别找出问题和对应的解决办法。`,`例如“${idea}”。依据是${detail}。`],
+   [`${text} 请压缩成一句中文简讯，交代目的、做法和实际结果。哪一处证据最能说明变化？`,`例如“${idea}”。${detail}。这些观察还不足以排除其他因素。`])
  }
  default:return null
  }

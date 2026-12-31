@@ -22,6 +22,11 @@
 #principle{margin-top:16px}#principle summary{cursor:pointer;color:#096151;font-weight:600}
 #investigate .panel{margin-bottom:10px}#record{border-top:1px dashed #cadfd8;padding-top:10px;margin-top:15px}
 @media(max-width:720px){#investigate .grid{grid-template-columns:minmax(0,1fr);gap:15px;margin:14px 0}#studio .row{padding:10px 14px}#studio select{width:100%}#studio label{flex-basis:100%}#numbersLab{font-size:16px;padding:10px}#viewLab{padding:1px 0}}
+#priceStart .modes,#transfer .modes,#transfer .row,#circleModes{margin:14px 0}
+#transfer label{flex:1 1 180px;min-width:0}
+#transfer input{display:block;width:100%;padding:9px;border:1px solid #729991;border-radius:9px}
+#baseHint,#transferNote{color:#805215}#guideBack:disabled{cursor:default;opacity:.5}
+#intro{min-height:3.4em}
 </style>
 </head>
 <body data-start="circle">
@@ -31,18 +36,47 @@
 <button id="restore">恢复初始条件</button></header>
 <section class="panel">
 <h2 id="mission"></h2>
+<div id="priceStart" hidden>
+<div id="predict">
+<p>一本书原价 100 元，先涨价 20%，再打八折。最后的售价比原价……</p>
+<div class="modes" role="group" aria-label="预测最后的价格">
+<button id="guessHigh">更高</button><button id="guessSame">一样</button><button id="guessLow">更低</button>
+</div></div>
+<div id="selectBase" hidden>
+<p id="prediction"></p>
+<p>涨价后标价是 100 ＋ 20 ＝ 120 元。接下来打八折，商店要从哪个价格里减掉 20%？</p>
+<div class="modes" role="group" aria-label="选择打折的基准价">
+<button id="baseOld">100 元</button><button id="baseNew">120 元</button>
+</div><p id="baseHint" role="status"></p></div>
+<button id="skipPrice">直接动手探索</button>
+</div>
+<div id="transfer" hidden>
+<p>一件外套原价 80 元，先涨价 25%，再降价 25%。请独立计算并解释，第二次的 25% 是按哪个价算的？</p>
+<div class="row">
+<label>第二次降了多少元<input id="decrease" inputmode="decimal" autocomplete="off"></label>
+<label>最后卖多少元<input id="finalPrice" inputmode="decimal" autocomplete="off"></label>
+</div>
+<div class="modes"><button id="checkTransfer" class="main">核对计算</button><button id="backExplore">返回实验</button></div>
+<p id="transferNote" role="status"></p>
+</div>
+<div id="workbench">
 <p>先猜结果，再只改一个条件。看图和读数，检验自己的想法。</p>
 <div class="grid"><div id="viewLab"><svg id="picture" viewBox="0 0 360 224" role="img" aria-labelledby="labName numbersLab"></svg></div><div id="handles"></div></div>
 <div id="numbersLab" role="status"></div>
 <details id="principle"><summary>看看背后的原理</summary><p id="reason"></p></details>
-<div id="record" class="row"><button id="keep">记下本次读数</button><button id="nextLab" class="main">换一个实验 →</button></div><p id="baseline" role="status"></p>
+<div id="record" class="row"><button id="keep">记下本次读数</button><button hidden id="takeTest">关图自己试</button><button id="nextLab" class="main">换一个实验 →</button></div><p id="baseline" role="status"></p>
+</div>
 </section><footer>教学模型 · 读数仅供对照，不计成绩。切换或重置实验即清除对照。</footer>
 </main><main id="original">
 <header><div><div class="badge">mini　/　数学实验室</div><h1>从一条圆周，到一片面积</h1></div>
 <nav aria-label="选择实验"><button id="flat" aria-pressed="true">扇形拼图</button><button id="solid" aria-pressed="false">圆柱观察</button></nav></header>
 <section class="panel">
 <h2 id="headline">把圆剪开，再把每一片拼回来</h2>
-<p id="intro">试着增加等分数。拼图的上下两边有什么变化？</p>
+<div class="row" id="circleModes">
+<div class="modes" role="group" aria-label="拼圆方式"><button id="walkthrough" aria-pressed="true">跟着推导</button><button id="freeExplore" aria-pressed="false">自由探索</button></div>
+<div class="modes" id="guideNav"><button id="guideBack">上一步</button><button id="guideNext" class="main">下一步 →</button></div>
+</div>
+<p id="intro" aria-live="polite">试着增加等分数。拼图的上下两边有什么变化？</p>
 <div class="diagram">
 <svg viewBox="0 0 324 255" role="img" aria-label="分成等大扇形的圆，标出半径" id="disc"></svg>
 <svg viewBox="0 0 443 255" role="img" aria-label="扇形交错重排图" id="model"></svg>
@@ -70,12 +104,32 @@
 <script>
 'use strict';
 const $=s=>document.getElementById(s), pi=Math.PI, teal='#50bbab', gold='#ffbd60';
-let n=16, solid=false, q=4;
+let pieces=16, solid=false, q=4, step=0, guided=true;
+const journey=[
+ '把圆等分成 8 片。先猜一猜，金色和绿色的扇形交错排开，会像什么形状？',
+ '把 8 片交错拼好，面积变了吗？想一想，若切成 64 片，上下两边的弧线会怎样？',
+ '切成 64 片后，拼图更像长方形了。上边只用了金色的弧，是整个圆周的几分之几？',
+ '上边分到一半圆周。切得越细，底越接近 πr，高越接近 r。把底和高相乘，能推出什么公式？'
+];
+$('freeExplore').onclick=()=>{guided=false;draw()};
+$('walkthrough').onclick=()=>{guided=true;draw()};
+$('guideBack').onclick=()=>{step=Math.max(0,step-1);draw()};
+$('guideNext').onclick=()=>{step=(step+1)%journey.length;draw()};
 const path=(d,c)=>`<path d="${d}" fill="${c}" stroke="white" stroke-width=".75"/>`;
 const txt=(x,y,s)=>`<text text-anchor="middle" x="${x}" y="${y}">${s}</text>`;
 const line=(x,y,x2,y2)=>`<line x1="${x}" y1="${y}" x2="${x2}" y2="${y2}" stroke="#194941" stroke-width="2"/>`;
 const measure=(title,v,unit)=>`<div><small>${title}</small><b>${v}π ${unit}</b>≈ ${(v*pi).toFixed(2)} ${unit}</div>`;
 function draw(){
+ const walk=guided&&!solid,n=walk?(step<2?8:64):pieces;
+ $('circleModes').hidden=solid;$('guideNav').hidden=!walk;
+ $('walkthrough').setAttribute('aria-pressed',guided);$('freeExplore').setAttribute('aria-pressed',!guided);
+ $('guideBack').disabled=step===0;
+ $('guideNext').textContent=step===journey.length-1?'再来一次':step===0?'拼起来 →':step===1?'切成 64 片 →':'看推导 →';
+ $('intro').textContent=solid?'保持半径不变，把高度从 5 cm 调到 10 cm。体积怎样变化？':walk?
+   (step+1)+' / '+journey.length+'　'+journey[step]:'试着增加等分数。拼图的上下两边有什么变化？';
+ $('slice').hidden=solid||walk;
+ $('numbers').hidden=$('explain').hidden=walk&&step<journey.length-1;
+ $('model').setAttribute('aria-label',solid?'可调高度和俯视角的直圆柱正投影':walk&&step===0?'等待预测后重排':n+' 片扇形交错重排图');
  const r=+$('radius').value,h=+$('height').value,R=(solid?9:10)*r;
  $('rr').textContent=r+' cm';$('hh').textContent=h+' cm';
  let disc='',model='';
@@ -92,7 +146,9 @@ function draw(){
    model+=path(`M${x+a} ${oy}l${a} ${b}a${R} ${R} 0 0 1 ${-2*a} 0Z`,teal);
    model+=path(`M${x+2*a} ${oy+b}l${-a} ${-b}a${R} ${R} 0 0 1 ${2*a} 0Z`,gold);
   }
-  model+=txt(221,29,`上沿的弧长合计 ${r}π cm`)+txt(221,225,`${n} 片 · 每条直边长 ${r} cm`);
+  if(walk&&step===0)model=txt(221,118,'先在脑中拼一下，再点「拼起来」');
+  else if(walk&&step<3)model+=txt(221,29,n+' 片 · 原来的扇形全用上了');
+  else model+=txt(221,29,`上沿的弧长合计 ${r}π cm`)+txt(221,225,`${n} 片 · 每条直边长 ${r} cm`);
  }else{
   const deg=+$('tilt').value,theta=deg*pi/180;
   const ry=R*Math.sin(theta),H=9*h*Math.cos(theta),x=205,y=114-H/2,k=x+R+14;
@@ -107,14 +163,13 @@ function draw(){
 }
 function mode(on){
  solid=on;$('flat').setAttribute('aria-pressed',!on);$('solid').setAttribute('aria-pressed',on);
- $('depth').hidden=$('view').hidden=!on;$('slice').hidden=on;
+ $('depth').hidden=$('view').hidden=!on;
  $('disc').setAttribute('aria-label',on?'圆柱的圆形底面，标出半径':'分成等大扇形的圆，标出半径');
- $('model').setAttribute('aria-label',on?'可调高度和俯视角的直圆柱正投影':'扇形交错重排图');
  $('headline').textContent=on?'同样的圆，一层一层往上叠':'把圆剪开，再把每一片拼回来';
- $('intro').textContent=on?'保持半径不变，把高度从 5 cm 调到 10 cm。体积怎样变化？':'试着增加等分数。拼图的上下两边有什么变化？';draw();
+ draw();
 }
 $('flat').onclick=()=>mode(false);$('solid').onclick=()=>mode(true);
-for(const el of document.querySelectorAll('[data-n]'))el.onclick=()=>{n=+el.dataset.n;for(const b of document.querySelectorAll('[data-n]'))b.setAttribute('aria-pressed',b===el);draw()};
+for(const el of document.querySelectorAll('[data-n]'))el.onclick=()=>{pieces=+el.dataset.n;for(const b of document.querySelectorAll('[data-n]'))b.setAttribute('aria-pressed',b===el);draw()};
 $('radius').oninput=$('height').oninput=$('tilt').oninput=draw;
 function challenge(i,r){
  const a=r*r,d=2*r,b=(r+2)**2;
@@ -164,6 +219,52 @@ lab('PM5.1','分饼挑战','每张饼切得一样。拿 6 块，怎样让它们�
   return [svg,`每块占一张的 1/${n}，共取 ${m}/${n} 张。`,whole+'拿的块数不变时，每张切得越细，拿到的饼就越少。'];
 });
 
+lab('PM6.4','折扣里的秘密','涨跌的百分数相同，金额也相同吗？',
+  [['原价',50,300,25,100,'元'],['先涨后降，各',10,40,10,20,'%']],([price,rate])=>{
+  const up=price*rate/100,high=price+up,down=high*rate/100,end=high-down;
+  const width=v=>v*302/high;
+  function bar(y,label,value,color){
+    return txt(26,y,label,'#183449',13,'start')+txt(328,y,num(value)+' 元',color,14,'end')+
+      `<rect x="26" y="${y+9}" width="302" height="17" fill="#e1ebec" rx="4"/>
+       <rect x="26" y="${y+9}" width="${width(value)}" height="17" fill="${color}" rx="4"/>`;
+  }
+  const svg=bar(26,'① 原价',price,'#365bb5')+
+    bar(89,`② 涨 ${rate}%  ·  加 ${num(up)} 元`,high,'#08746b')+
+    bar(152,`③ 降 ${rate}%  ·  减 ${num(down)} 元`,end,'#ad4721')+
+    `<path d="M${26+width(price)} 31V185" stroke="#153c7a" stroke-dasharray="3 3"/>`+
+    txt(180,208,'虚线标出原价，三条从同一个零点起算。','#465d69',12);
+  return [svg,`先加 ${num(up)} 元，再减 ${num(down)} 元，最后 ${num(end)} 元，比原价低 ${num(price-end)} 元。`,
+    `第一次以 ${price} 元为基准，第二次以 ${num(high)} 元为基准。基准变大了，第二次的 ${rate}% 对应更多的钱。试试只改原价，差额会怎样变？`];
+});
+function priceView(step){
+  for(const name of ['priceStart','workbench','transfer'])el(name).hidden=name!==step;
+  el('takeTest').hidden=pick.value!=='PM6.4';
+}
+for(const guess of el('predict').querySelectorAll('button'))guess.onclick=()=>{
+  el('prediction').textContent='你预测的结果是“'+guess.textContent+'”。'+(guess.id==='guessSame'?'要抵消，先加的钱和后减的钱必须一样多。':'我们先检查两次计算的基准。');
+  el('predict').hidden=true;el('selectBase').hidden=false;el('baseOld').focus();
+};
+el('baseOld').onclick=()=>{
+  el('baseHint').textContent='100 元是涨价前的价钱。打折时，收银员看的是刚换上的新价签。再选一次。';
+};
+el('baseNew').onclick=el('skipPrice').onclick=el('backExplore').onclick=()=>{
+  priceView('workbench');el('parameter0').focus();
+};
+el('takeTest').onclick=()=>{
+  priceView('transfer');el('decrease').value=el('finalPrice').value=el('transferNote').textContent='';
+  el('decrease').focus();
+};
+el('checkTransfer').onclick=()=>{
+  const values=['decrease','finalPrice'].map(id=>el(id).value.trim().normalize('NFKC'));
+  const [drop,last]=values.map(Number);
+  el('transferNote').textContent=values.some(v=>!/^\d+(?:\.\d+)?$/.test(v))?'两处都请填写金额，只填数字。':
+    drop===20?'你算的是原价的四分之一。先求涨价后的标价，再算它的四分之一。':
+    drop!==25?'先给 80 元增加四分之一，再算新价的四分之一。':
+    last!==75?'降价金额对了。从涨价后的标价减去这笔钱，再算一次。':
+    '两个金额都对。80 元先涨到 100 元，再降 25 元，最后是 75 元。试着说说，为什么同样是 25%，两次的金额却不同？';
+};
+for(const id of ['decrease','finalPrice'])el(id).oninput=()=>{el('transferNote').textContent=''};
+
 lab('JM5.4','外角侦探','把外角固定在 125°，改变 ∠A。哪个内角会一直保持 55°？',
   [['B 处外角',100,145,1,125,'°'],['内角 A',35,65,1,53,'°']],([e,a])=>{
   const b=180-e,c=e-a,rad=Math.PI/180,u=1/Math.tan(a*rad),v=1/Math.tan(b*rad);
@@ -178,7 +279,8 @@ lab('JM5.4','外角侦探','把外角固定在 125°，改变 ∠A。哪个内�
     txt(x,196,`A · ${a}°`,'#087f77')+txt(w,196,`B · ${b}°`,'#bb4d20')+
     txt(z,y-h-12,`C · ${c}°`,'#365bb5')+txt(w+44,132,`外角 ${e}°`,'#604298');
   return [svg,`∠C = ${e}° − ${a}° = ${c}°，∠B = 180° − ${e}° = ${b}°。`,
-    '外角与 ∠B 合成平角，它又等于两个不相邻内角 ∠A 与 ∠C 的和。'];
+    '外角与 ∠B 合成平角。外角还等于两个不相邻内角 ∠A 与 ∠C 的和。'+
+    (e===125&&a===53?'若求 ∠C 却答了 55°，看棕色的 ∠B。你算到了与外角相邻的角。要求的是蓝色的 ∠C，等于 72°。':'')];
 });
 
 lab('PM7.6','方程天平','调节每个方块的重量让天平平衡。两边再同时拿走 6 克，会发生什么？',
@@ -510,6 +612,8 @@ function choose(){
  el('labNumber').textContent=subjects[id.slice(0,2)]+'  /  '+id;
  el('labName').textContent=t.title;el('mission').textContent=t.question;
  el('baseline').textContent='';el('principle').open=false;
+ priceView(id==='PM6.4'?'priceStart':'workbench');
+ el('predict').hidden=false;el('selectBase').hidden=true;el('baseHint').textContent='';
  const handles=el('handles');handles.replaceChildren();
  const controls=t.controls.map(([title,min,max,step,initial,unit],i)=>{
   const label=document.createElement('label'),choice=Array.isArray(unit),input=document.createElement(choice?'select':'input');
